@@ -3,16 +3,32 @@
 <channel>
   <title>neobank jobs · neobankbeat</title>
   <link>https://www.neobankbeat.com/jobs/</link>
-  <description>The newest roles at 61 hiring neobanks, pulled directly from official career APIs. Full board: neobankbeat.com/jobs — raw data: /jobs/data.json.</description>
+  <description>The newest roles at 58 hiring neobanks, pulled directly from official career APIs. Full board: neobankbeat.com/jobs — raw data: /jobs/data.json.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 28 Nov 2026 15:20:28 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 15:22:58 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title><![CDATA[Field Verification Officer — Moniepoint]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/moniepoint-4943441101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/moniepoint-4943441101/</guid>
+    <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+    <category>Onboarding &amp; KYC</category>
+    <description><![CDATA[Moniepoint · Abia, Nigeria; Osun, Nigeria · onsite]]></description>
+  </item>
   <item>
     <title><![CDATA[Product Manager II, Growth - Notifications — Coinbase]]></title>
     <link>https://www.neobankbeat.com/jobs/j/coinbase-8204571/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/coinbase-8204571/</guid>
     <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
     <category>Product</category>
+    <description><![CDATA[Coinbase · Remote - USA · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Product Designer — Coinbase]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/coinbase-8407169/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/coinbase-8407169/</guid>
+    <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+    <category>Design</category>
     <description><![CDATA[Coinbase · Remote - USA · remote]]></description>
   </item>
   <item>
@@ -467,22 +483,6 @@
     <title><![CDATA[Especialista DevOps | Technology Platform Engineering — C6 Bank]]></title>
     <link>https://www.neobankbeat.com/jobs/j/c6-bank-4733325005/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4733325005/</guid>
-    <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Especialista em Banco de Dados | DBRE — C6 Bank]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4732379005/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4732379005/</guid>
-    <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
-    <category>Other</category>
-    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Especialista em Engenharia de Plataforma com foco em GCP | SRE Experience — C6 Bank]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4739905005/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4739905005/</guid>
     <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>

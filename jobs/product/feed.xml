@@ -5,7 +5,7 @@
   <link>https://www.neobankbeat.com/jobs/product/</link>
   <description>The newest product roles at hiring neobanks, from official career APIs.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 28 Nov 2026 15:20:28 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 15:22:58 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/product/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title><![CDATA[Product Manager II, Growth - Notifications — Coinbase]]></title>
@@ -201,6 +201,14 @@
   </item>
   <item>
     <title><![CDATA[Senior Product Manager, Expenses — Brex]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/brex-8959595002/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8959595002/</guid>
+    <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
+    <category>Product</category>
+    <description><![CDATA[Brex · New York, New York, United States · $184–230K · hybrid]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Product Manager, Expenses — Brex]]></title>
     <link>https://www.neobankbeat.com/jobs/j/brex-8959593002/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8959593002/</guid>
     <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
@@ -214,14 +222,6 @@
     <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
     <category>Product</category>
     <description><![CDATA[Brex · Seattle, Washington, United States · $184–230K · hybrid]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Product Manager, Expenses — Brex]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/brex-8959595002/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8959595002/</guid>
-    <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
-    <category>Product</category>
-    <description><![CDATA[Brex · New York, New York, United States · $184–230K · hybrid]]></description>
   </item>
   <item>
     <title><![CDATA[Senior Product Manager, Money Movement Experiences — Robinhood]]></title>
@@ -241,6 +241,14 @@
   </item>
   <item>
     <title><![CDATA[Program Manager, OMX SOTO — Chime]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/chime-8948694002/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/chime-8948694002/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
+    <category>Product</category>
+    <description><![CDATA[Chime · San Francisco, CA, USA · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Program Manager, OMX SOTO — Chime]]></title>
     <link>https://www.neobankbeat.com/jobs/j/chime-8958817002/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/chime-8958817002/</guid>
     <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
@@ -254,14 +262,6 @@
     <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
     <category>Product</category>
     <description><![CDATA[Chime · Chicago, IL, USA · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Program Manager, OMX SOTO — Chime]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/chime-8948694002/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/chime-8948694002/</guid>
-    <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
-    <category>Product</category>
-    <description><![CDATA[Chime · San Francisco, CA, USA · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Senior Product Manager, Risk Intelligence Product — OKX]]></title>
@@ -289,19 +289,19 @@
   </item>
   <item>
     <title><![CDATA[Head of Product, Credit Outcome — Tide]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/tide-8047177003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8047177003/</guid>
-    <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
-    <category>Product</category>
-    <description><![CDATA[Tide · India, Delhi NCR · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Head of Product, Credit Outcome — Tide]]></title>
     <link>https://www.neobankbeat.com/jobs/j/tide-8047176003/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8047176003/</guid>
     <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
     <category>Product</category>
     <description><![CDATA[Tide · India, Bengaluru · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Head of Product, Credit Outcome — Tide]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/tide-8047177003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8047177003/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
+    <category>Product</category>
+    <description><![CDATA[Tide · India, Delhi NCR · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Lead Product Analyst — Tide]]></title>
