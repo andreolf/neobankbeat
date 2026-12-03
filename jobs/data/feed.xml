@@ -5,15 +5,39 @@
   <link>https://www.neobankbeat.com/jobs/data/</link>
   <description>The newest data &amp; ai roles at hiring neobanks, from official career APIs.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 01:52:58 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 06:48:29 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/data/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title><![CDATA[Data Scientist II, Applied ML — Brex]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/brex-8735070002/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8735070002/</guid>
-    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+    <title><![CDATA[Senior Data Scientist - Credit and Lending ML — Mercury]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/mercury-6248613004/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/mercury-6248613004/</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
     <category>Data &amp; AI</category>
-    <description><![CDATA[Brex · São Paulo, São Paulo, Brazil · onsite]]></description>
+    <description><![CDATA[Mercury · San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Staff Data Scientist - Credit and Lending ML — Mercury]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/mercury-6248646004/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/mercury-6248646004/</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Data &amp; AI</category>
+    <description><![CDATA[Mercury · San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Staff Data Scientist (People Analytics & Insights) — Robinhood]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/robinhood-8072766/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8072766/</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Data &amp; AI</category>
+    <description><![CDATA[Robinhood · Bellevue, WA; Chicago, IL; Menlo Park, CA; New York, NY · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Data Scientist — SoFi]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/sofi-8197871003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/sofi-8197871003/</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Data &amp; AI</category>
+    <description><![CDATA[SoFi · Cottonwood Heights, Utah, Jacksonville - FL · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Data Scientist II, Applied ML — Brex]]></title>
@@ -22,6 +46,14 @@
     <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
     <category>Data &amp; AI</category>
     <description><![CDATA[Brex · San Francisco, California, United States · $152–190K · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Data Scientist II, Applied ML — Brex]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/brex-8735070002/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8735070002/</guid>
+    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Data &amp; AI</category>
+    <description><![CDATA[Brex · São Paulo, São Paulo, Brazil · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Staff Product Designer, AI — Brex]]></title>
@@ -41,22 +73,6 @@
   </item>
   <item>
     <title><![CDATA[Senior Data Analyst - Fraud — Moniepoint]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/moniepoint-4943306101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/moniepoint-4943306101/</guid>
-    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Data &amp; AI</category>
-    <description><![CDATA[Moniepoint · Remote, Poland · remote]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Data Analyst - Fraud — Moniepoint]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/moniepoint-4912002101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/moniepoint-4912002101/</guid>
-    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Data &amp; AI</category>
-    <description><![CDATA[Moniepoint · Remote, Portugal · remote]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Data Analyst - Fraud — Moniepoint]]></title>
     <link>https://www.neobankbeat.com/jobs/j/moniepoint-4943297101/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/moniepoint-4943297101/</guid>
     <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
@@ -70,6 +86,22 @@
     <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
     <category>Data &amp; AI</category>
     <description><![CDATA[Moniepoint · Remote, Spain · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Data Analyst - Fraud — Moniepoint]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/moniepoint-4912002101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/moniepoint-4912002101/</guid>
+    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Data &amp; AI</category>
+    <description><![CDATA[Moniepoint · Remote, Portugal · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Data Analyst - Fraud — Moniepoint]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/moniepoint-4943306101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/moniepoint-4943306101/</guid>
+    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Data &amp; AI</category>
+    <description><![CDATA[Moniepoint · Remote, Poland · remote]]></description>
   </item>
   <item>
     <title><![CDATA[Senior Data Scientist — Monzo]]></title>
@@ -134,30 +166,6 @@
     <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
     <category>Data &amp; AI</category>
     <description><![CDATA[Chime · San Francisco, CA, USA · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Data Scientist - Credit and Lending ML — Mercury]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/mercury-6248613004/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/mercury-6248613004/</guid>
-    <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
-    <category>Data &amp; AI</category>
-    <description><![CDATA[Mercury · San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States · remote]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Staff Data Scientist - Credit and Lending ML — Mercury]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/mercury-6248646004/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/mercury-6248646004/</guid>
-    <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
-    <category>Data &amp; AI</category>
-    <description><![CDATA[Mercury · San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States · remote]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Data Scientist — SoFi]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/sofi-8197871003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/sofi-8197871003/</guid>
-    <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
-    <category>Data &amp; AI</category>
-    <description><![CDATA[SoFi · Cottonwood Heights, Utah, Jacksonville - FL · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Manager, AML Analytics — Tide]]></title>
@@ -337,19 +345,19 @@
   </item>
   <item>
     <title><![CDATA[Manager, Analytics, Fraud, UK — Tide]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/tide-7834726003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-7834726003/</guid>
-    <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
-    <category>Data &amp; AI</category>
-    <description><![CDATA[Tide · Bulgaria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Manager, Analytics, Fraud, UK — Tide]]></title>
     <link>https://www.neobankbeat.com/jobs/j/tide-7655326003/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-7655326003/</guid>
     <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
     <category>Data &amp; AI</category>
     <description><![CDATA[Tide · India, Hyderabad · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Manager, Analytics, Fraud, UK — Tide]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/tide-7834726003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-7834726003/</guid>
+    <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
+    <category>Data &amp; AI</category>
+    <description><![CDATA[Tide · Bulgaria · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Senior Manager, Fraud Analytics, OM, UK/EU — Tide]]></title>
@@ -438,14 +446,6 @@
     <pubDate>Thu, 19 Nov 2026 09:00:00 +0000</pubDate>
     <category>Data &amp; AI</category>
     <description><![CDATA[OKX · San Jose, California, United States · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Sr Director, Head of Enterprise Applied AI — SoFi]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/sofi-7921209003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/sofi-7921209003/</guid>
-    <pubDate>Thu, 19 Nov 2026 09:00:00 +0000</pubDate>
-    <category>Data &amp; AI</category>
-    <description><![CDATA[SoFi · CA - San Francisco · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Lead Machine Learning Scientist, Business Banking — Monzo]]></title>
