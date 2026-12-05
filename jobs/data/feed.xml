@@ -5,7 +5,7 @@
   <link>https://www.neobankbeat.com/jobs/data/</link>
   <description>The newest data &amp; ai roles at hiring neobanks, from official career APIs.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 04 Dec 2026 14:36:45 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 15:27:10 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/data/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title><![CDATA[AI Product Manager — Bybit]]></title>
@@ -48,12 +48,28 @@
     <description><![CDATA[Bybit · Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
   </item>
   <item>
+    <title><![CDATA[Senior Analytics Manager - Head of Credit Policy UK — Klarna]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/klarna-51b9877c-24fa-4f1c-804c-59e861b24535/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/klarna-51b9877c-24fa-4f1c-804c-59e861b24535/</guid>
+    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Data &amp; AI</category>
+    <description><![CDATA[Klarna · London · onsite]]></description>
+  </item>
+  <item>
     <title><![CDATA[Marketing Data Scientist — SoFi]]></title>
     <link>https://www.neobankbeat.com/jobs/j/sofi-8002649003/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/sofi-8002649003/</guid>
-    <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
     <category>Data &amp; AI</category>
     <description><![CDATA[SoFi · United States · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Data Analyst - CRM Analytics — Wise]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/wise-744000165302566/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000165302566/</guid>
+    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Data &amp; AI</category>
+    <description><![CDATA[Wise · London, GB · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Lead Data Scientist - KYC/onboarding — Wise]]></title>
@@ -470,22 +486,6 @@
     <pubDate>Mon, 16 Nov 2026 09:00:00 +0000</pubDate>
     <category>Data &amp; AI</category>
     <description><![CDATA[Mercury · San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States · remote]]></description>
-  </item>
-  <item>
-    <title><![CDATA[AI・次世代業務システム開発リード（マネージャー候補） — PayPay]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/paypay-5704642004/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/paypay-5704642004/</guid>
-    <pubDate>Mon, 16 Nov 2026 09:00:00 +0000</pubDate>
-    <category>Data &amp; AI</category>
-    <description><![CDATA[PayPay · Hybrid · hybrid]]></description>
-  </item>
-  <item>
-    <title><![CDATA[エンタープライズシステム開発／テックリード（生成AI活用・内製開発） — PayPay]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/paypay-5298429004/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/paypay-5298429004/</guid>
-    <pubDate>Mon, 16 Nov 2026 09:00:00 +0000</pubDate>
-    <category>Data &amp; AI</category>
-    <description><![CDATA[PayPay · Hybrid · hybrid]]></description>
   </item>
 </channel>
 </rss>
