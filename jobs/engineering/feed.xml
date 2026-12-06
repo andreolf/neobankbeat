@@ -5,8 +5,32 @@
   <link>https://www.neobankbeat.com/jobs/engineering/</link>
   <description>The newest engineering roles at hiring neobanks, from official career APIs.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 05 Dec 2026 15:27:10 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 15:29:35 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/engineering/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title><![CDATA[Platform Product Manager — Bybit]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-4944372101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4944372101/</guid>
+    <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Bybit · Abu Dhabi, UAE; Kuala Lumpur, Malaysia · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior iOS Engineer — Trust Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/trust-bank-7987657003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/trust-bank-7987657003/</guid>
+    <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Trust Bank · Singapore · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Principal - AI Strategy Engineer — Bybit]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-4987105101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4987105101/</guid>
+    <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Bybit · Abu Dhabi, UAE; Kuala Lumpur, Malaysia · onsite]]></description>
+  </item>
   <item>
     <title><![CDATA[Senior Software Engineer, Data Platform — Chime]]></title>
     <link>https://www.neobankbeat.com/jobs/j/chime-8840193002/</link>
@@ -32,20 +56,20 @@
     <description><![CDATA[Coinbase · Remote - USA · remote]]></description>
   </item>
   <item>
+    <title><![CDATA[Sr Platform Engineer I - Cloud Foundation — Wise]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/wise-744000165390489/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000165390489/</guid>
+    <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Wise · London, GB · £88–111K · hybrid]]></description>
+  </item>
+  <item>
     <title><![CDATA[APAC Regional Information Security Officer — Wise]]></title>
     <link>https://www.neobankbeat.com/jobs/j/wise-744000165374159/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000165374159/</guid>
     <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Wise · Singapore, SG · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[GTM Systems Lead — Brex]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/brex-8971763002/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8971763002/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Brex · San Francisco, California, United States · $155–193K · hybrid]]></description>
   </item>
   <item>
     <title><![CDATA[GTM Systems Lead — Brex]]></title>
@@ -57,11 +81,11 @@
   </item>
   <item>
     <title><![CDATA[GTM Systems Lead — Brex]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/brex-8972921002/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8972921002/</guid>
+    <link>https://www.neobankbeat.com/jobs/j/brex-8971763002/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8971763002/</guid>
     <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
-    <description><![CDATA[Brex · Seattle, Washington, United States · $155–193K · hybrid]]></description>
+    <description><![CDATA[Brex · San Francisco, California, United States · $155–193K · hybrid]]></description>
   </item>
   <item>
     <title><![CDATA[GTM Systems Lead — Brex]]></title>
@@ -72,12 +96,12 @@
     <description><![CDATA[Brex · Vancouver, British Columbia, Canada · hybrid]]></description>
   </item>
   <item>
-    <title><![CDATA[AI Agent Architect — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5035675101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5035675101/</guid>
+    <title><![CDATA[GTM Systems Lead — Brex]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/brex-8972921002/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8972921002/</guid>
     <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
+    <description><![CDATA[Brex · Seattle, Washington, United States · $155–193K · hybrid]]></description>
   </item>
   <item>
     <title><![CDATA[AI Agent Architect — Bybit]]></title>
@@ -86,6 +110,14 @@
     <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Bybit · Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[AI Agent Architect — Bybit]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-5035675101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5035675101/</guid>
+    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Bybit · Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[AI Engineering Productivity Engineer — Bybit]]></title>
@@ -145,14 +177,6 @@
   </item>
   <item>
     <title><![CDATA[Data Warehouse Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5039767101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5039767101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Data Warehouse Engineer — Bybit]]></title>
     <link>https://www.neobankbeat.com/jobs/j/bybit-4866313101/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4866313101/</guid>
     <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
@@ -166,6 +190,14 @@
     <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Data Warehouse Engineer — Bybit]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-5039767101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5039767101/</guid>
+    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Bybit · Abu Dhabi, UAE · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[[EU] ICT Risk Management Engineer — Bybit]]></title>
@@ -272,20 +304,12 @@
     <description><![CDATA[Bybit · Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
   </item>
   <item>
-    <title><![CDATA[Platform Product Manager — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4944372101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4944372101/</guid>
+    <title><![CDATA[Principal Backend Development Engineer — Bybit]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-4936076101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4936076101/</guid>
     <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Principal - AI Strategy Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4987105101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4987105101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE; Kuala Lumpur, Malaysia · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Principal Backend Development Engineer — Bybit]]></title>
@@ -302,14 +326,6 @@
     <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Bybit · Abu Dhabi, UAE · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Principal Backend Development Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4936076101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4936076101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Principal Backend Development Engineer — Bybit]]></title>
@@ -353,16 +369,16 @@
   </item>
   <item>
     <title><![CDATA[Principal DevOps Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4905676101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4905676101/</guid>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-5015356101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5015356101/</guid>
     <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Principal DevOps Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5015356101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5015356101/</guid>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-4905676101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4905676101/</guid>
     <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
@@ -467,22 +483,6 @@
     <title><![CDATA[Security Compliance Engineer — Bybit]]></title>
     <link>https://www.neobankbeat.com/jobs/j/bybit-5019120101/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5019120101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Dubai, UAE · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Security Management  Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5019129101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5019129101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Dubai, UAE · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Security Operations Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5019167101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5019167101/</guid>
     <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Bybit · Dubai, UAE · onsite]]></description>

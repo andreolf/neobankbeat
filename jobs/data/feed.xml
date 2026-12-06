@@ -5,15 +5,23 @@
   <link>https://www.neobankbeat.com/jobs/data/</link>
   <description>The newest data &amp; ai roles at hiring neobanks, from official career APIs.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 05 Dec 2026 15:27:10 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 15:29:35 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/data/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title><![CDATA[AI Product Manager — Bybit]]></title>
     <link>https://www.neobankbeat.com/jobs/j/bybit-4958451101/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4958451101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
     <category>Data &amp; AI</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
+    <description><![CDATA[Bybit · Abu Dhabi, UAE; Kuala Lumpur, Malaysia · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Data Scientist — Trust Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/trust-bank-7792231003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/trust-bank-7792231003/</guid>
+    <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Data &amp; AI</category>
+    <description><![CDATA[Trust Bank · Singapore · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Principal AI Product Expert — Bybit]]></title>
@@ -478,14 +486,6 @@
     <pubDate>Wed, 18 Nov 2026 09:00:00 +0000</pubDate>
     <category>Data &amp; AI</category>
     <description><![CDATA[Wise · London, GB · hybrid]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Data Analyst - Reconciliation — Mercury]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/mercury-6186428004/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/mercury-6186428004/</guid>
-    <pubDate>Mon, 16 Nov 2026 09:00:00 +0000</pubDate>
-    <category>Data &amp; AI</category>
-    <description><![CDATA[Mercury · San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States · remote]]></description>
   </item>
 </channel>
 </rss>

@@ -5,8 +5,16 @@
   <link>https://www.neobankbeat.com/jobs/finance/</link>
   <description>The newest finance &amp; treasury roles at hiring neobanks, from official career APIs.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 05 Dec 2026 15:27:10 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 15:29:35 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/finance/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title><![CDATA[Payments & Settlement Lead — Trust Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/trust-bank-8221997003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/trust-bank-8221997003/</guid>
+    <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Finance &amp; Treasury</category>
+    <description><![CDATA[Trust Bank · Singapore · onsite]]></description>
+  </item>
   <item>
     <title><![CDATA[[EU] (Senior) Treasury Operations Manager — Bybit]]></title>
     <link>https://www.neobankbeat.com/jobs/j/bybit-4878932101/</link>
@@ -30,14 +38,6 @@
     <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
     <category>Finance &amp; Treasury</category>
     <description><![CDATA[SoFi · United States · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Treasury Operations Specialist — Wise]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/wise-744000165164829/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000165164829/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Finance &amp; Treasury</category>
-    <description><![CDATA[Wise · Singapore, SG · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Analyst II, Treasury Operations — Coinbase]]></title>
@@ -110,14 +110,6 @@
     <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
     <category>Finance &amp; Treasury</category>
     <description><![CDATA[SoFi · Cottonwood Heights, UT · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Payments & Settlement Lead — Trust Bank]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/trust-bank-8221997003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/trust-bank-8221997003/</guid>
-    <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Finance &amp; Treasury</category>
-    <description><![CDATA[Trust Bank · Singapore · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Trust & Treasury Officer — Digital Asset Custody — Crypto.com]]></title>
@@ -486,6 +478,14 @@
     <pubDate>Thu, 15 Oct 2026 09:00:00 +0000</pubDate>
     <category>Finance &amp; Treasury</category>
     <description><![CDATA[Greenlight · Atlanta (Remote Friendly) · $120–160K · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Tax Manager — Wise]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/wise-744000155808150/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000155808150/</guid>
+    <pubDate>Thu, 15 Oct 2026 09:00:00 +0000</pubDate>
+    <category>Finance &amp; Treasury</category>
+    <description><![CDATA[Wise · Austin, US · hybrid]]></description>
   </item>
 </channel>
 </rss>
