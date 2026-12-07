@@ -147,6 +147,27 @@
   <p>Three entries contradicted themselves. <a href="/n/xplace/">XPlace</a>, <a href="/n/allscale/">AllScale</a> and <a href="/n/kontigo/">Kontigo</a> were recorded as custodial while their own licence line described a product where the user holds the keys. We went back to each company's terms and all three are now self-custodial. A sweep of all 398 entries for the same kind of contradiction found three more: <a href="/n/nagad/">Nagad</a> and <a href="/n/bkash/">bKash</a> were filed as licensed banks while running on mobile-money licences, and <a href="/n/plutus/">Plutus</a>, an e-money card, was filed as self-custodial software.</p>
   <p>Six corrections, shipped the same day and logged in the <a href="/changelog/">changelog</a>. A test now fails our build if an entry's custody and licence text disagree. In a 60-entry sample, about one in fifteen had an error our own checks had missed.</p>
 
+  <h2>Added later: the same test on a laptop</h2>
+  <p>The custody question is now a public <a href="https://www.kaggle.com/benchmarks/tasks/neobankbeat/who-holds-your-money" target="_blank" rel="noopener">Kaggle Benchmarks task ↗</a>, so anyone can run it on another model. We ran it on one hosted model and on three open models running on a MacBook Pro (M5 Max, 36 GB), one after another, with nothing sent to a server.</p>
+  <table>
+    <tr><th scope="col">Model</th><th scope="col">Where it ran</th><th scope="col">Right</th><th scope="col">Wrong</th><th scope="col">Unsure</th></tr>
+    <tr><td>Gemini 3.8 Flash</td><td>Kaggle, hosted</td><td>82%</td><td>8%</td><td>10%</td></tr>
+    <tr><td>Gemma 4 31B (4-bit)</td><td>Laptop, MLX</td><td>80%</td><td>15%</td><td>5%</td></tr>
+    <tr><td>Qwen3 30B-A3B</td><td>Laptop, Ollama</td><td>73%</td><td>20%</td><td>7%</td></tr>
+    <tr><td>Qwen3.5 4B</td><td>Laptop, Ollama</td><td>68%</td><td>20%</td><td>12%</td></tr>
+  </table>
+  <p>The pattern from the first run holds. Across the three laptop models, 3 of 75 answers about traditional neobanks were wrong, against 22 of 57 about web3-native apps. A model small enough to run offline is confidently wrong about who holds your money at a wallet-and-card app more than one time in three.</p>
+  <p>What it cost to ask 60 questions. Tokens are the ones the model wrote, reasoning included. The laptop cost is electricity; the hosted cost is the list price.</p>
+  <table>
+    <tr><th scope="col">Model</th><th scope="col">Time</th><th scope="col">Tokens</th><th scope="col">Energy</th><th scope="col">Cost</th></tr>
+    <tr><td>Gemini 3.8 Flash</td><td>4 min</td><td>18,510</td><td>n/a</td><td>$0.07</td></tr>
+    <tr><td>Gemma 4 31B</td><td>28 min</td><td>20,426</td><td>22.6 Wh</td><td>&lt; 1 cent</td></tr>
+    <tr><td>Qwen3 30B-A3B</td><td>5 min</td><td>23,649</td><td>4.7 Wh</td><td>&lt; 1 cent</td></tr>
+    <tr><td>Qwen3.5 4B</td><td>35 min</td><td>152,378</td><td>25.7 Wh</td><td>&lt; 1 cent</td></tr>
+  </table>
+  <p>The smallest model was the slowest and the least accurate. It wrote about 2,500 tokens of reasoning for each one-line answer, six times more than the others. The best laptop score, from Gemma, took 28 minutes at 12 tokens a second, against more than 70 for the two Qwen models, and about as much electricity as a phone charge and a half.</p>
+  <p class="nbnote" style="font-size:12px">Laptop runs on 7 December 2026, one run each, against the 60 neobanks of the original sample and the current dataset. Energy is the whole machine's power draw over the run, screen included, sampled every two seconds; at €0.30 per kWh the largest figure is 0.8 euro cents. The hosted cost came out of Kaggle's free allowance. Each runtime used its own default sampling settings, so these are not strictly comparable with the first run, which fixed temperature at 0. A fourth laptop model, Qwen4 35B, was too slow on this machine to finish.</p>
+
   <h2>What to do with this</h2>
   <p>If you ask an AI about a money app, ask it where the answer comes from, and treat the newest and most crypto-flavoured apps with the most suspicion. Then check the one line that matters. Every profile here states custody at the top, with the licence behind it, and the <a href="/regulation/self-custodial-neobanks/">self-custodial apps</a> are listed on one page.</p>
   <p>If you build with AI, the cheap fix is to hand the model the record. The data is <a href="/data/">free and MIT-licensed</a>, and the answers from this test now ship with it as <code>model-answers.csv</code>.</p>
