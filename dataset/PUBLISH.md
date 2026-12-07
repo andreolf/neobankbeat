@@ -94,7 +94,7 @@ after any material data change.
   To fill them in, generate the text and paste it in the UI:
 
   ```sh
-  node tests/dataset-export.mjs --card    # 4 file + 38 column descriptions
+  node tests/dataset-export.mjs --card    # 5 file + 48 column descriptions (both CSVs)
   ```
 
   Column descriptions live in `COLUMNS` in `tests/dataset-export.mjs`, which is

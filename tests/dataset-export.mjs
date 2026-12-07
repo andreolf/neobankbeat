@@ -154,6 +154,14 @@ if (cardMode) {
   for (const c of COLUMNS) {
     console.log(`| \`${c.name}\` | ${c.description.replace(/\|/g, "\\|")} |`);
   }
+  if (answers) {
+    console.log("\n## Column descriptors for `model-answers.csv`\n");
+    console.log("| Column | Description |");
+    console.log("| --- | --- |");
+    for (const c of ANSWER_COLUMNS) {
+      console.log(`| \`${c.name}\` | ${c.description.replace(/\|/g, "\\|")} |`);
+    }
+  }
   process.exit(0);
 }
 
