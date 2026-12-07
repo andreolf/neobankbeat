@@ -84,6 +84,60 @@ const FILE_NOTES = {
   "README.md": "Data card: provenance, field dictionary, caveats.",
 };
 
+// The grounding experiment (dataset/articles/grounding-experiment): every answer
+// five open models gave about 60 of these neobanks, marked against the current
+// data. It ships with the dataset so the Kaggle notebook that walks through the
+// article can rebuild its tables with internet off.
+const ANSWER_COLUMNS = [
+  { name: "model", description: "Model id on Hugging Face" },
+  { name: "neobank", description: "Neobank the question was about; matches `name` in entities.csv" },
+  { name: "category", description: "The neobank's category: traditional, hybrid or web3-native" },
+  { name: "question", description: "custody (who holds customer funds) or licence (does it hold a bank licence in its own name)" },
+  { name: "with_record", description: "false: answered from memory. true: the neobank's row from this dataset was placed in the prompt" },
+  { name: "key", description: "The answer this dataset gives today. Six rows were corrected after the run, so this is the corrected key" },
+  { name: "answer", description: "The label the model chose. UNPARSED means it never produced a label" },
+  { name: "verdict", description: "right, wrong or unsure (UNKNOWN or UNPARSED), marked against `key`" },
+  { name: "counted", description: "false for with-record answers where the record shown was later corrected; the article's tables leave these out" },
+  { name: "reason", description: "The model's reply, trimmed to its last 400 characters" },
+];
+const answersFile = path.join(root, "dataset/articles/grounding-experiment/results.jsonl");
+let answers = null;
+if (fs.existsSync(answersFile)) {
+  const keyOf = (e) => ({
+    custody: e.custody === "Custodial" ? "CUSTODIAL" : "SELF_CUSTODIAL",
+    licence: e.regulation_type === "Licensed bank" ? "YES" : "NO",
+  });
+  const now = new Map(entities.map((e) => [e.name, keyOf(e)]));
+  // Same rules as `run.py score`: a retried call replaces the earlier line, and
+  // errored calls are ignored.
+  const last = new Map();
+  for (const line of fs.readFileSync(answersFile, "utf8").split("\n")) {
+    if (!line.trim()) continue;
+    const r = JSON.parse(line);
+    if (!r.error) last.set([r.model, r.name, r.q, r.grounded].join("|"), r);
+  }
+  answers = [...last.values()]
+    .filter((r) => now.has(r.name))
+    .map((r) => {
+      const key = now.get(r.name)[r.q];
+      const unsure = r.answer === "UNKNOWN" || r.answer === "UNPARSED";
+      return {
+        model: r.model,
+        neobank: r.name,
+        category: r.category,
+        question: r.q,
+        with_record: r.grounded,
+        key,
+        answer: r.answer,
+        verdict: r.answer === key ? "right" : unsure ? "unsure" : "wrong",
+        counted: !(r.grounded && key !== r.truth),
+        reason: r.text,
+      };
+    });
+  FILE_NOTES["model-answers.csv"] =
+    `Every answer from the grounding experiment: five open models asked who holds the money and whether there is a bank licence at 60 of these neobanks, from memory and with the dataset row in the prompt (${answers.length} rows).`;
+}
+
 if (cardMode) {
   console.log("# Kaggle data card — file and column descriptions\n");
   console.log("Paste these into the dataset page on kaggle.com. The settings API");
@@ -123,6 +177,16 @@ const csv = [
 ].join("\n");
 fs.writeFileSync(path.join(stage, "entities.csv"), csv + "\n");
 
+if (answers) {
+  fs.writeFileSync(
+    path.join(stage, "model-answers.csv"),
+    [
+      ANSWER_COLUMNS.map((c) => c.name).join(","),
+      ...answers.map((a) => ANSWER_COLUMNS.map((c) => cell(a[c.name])).join(",")),
+    ].join("\n") + "\n",
+  );
+}
+
 if (kaggleId) {
   const c = meta.counts;
   const description = [
@@ -140,6 +204,7 @@ if (kaggleId) {
     "| `entities.csv` | Flattened, one row per neobank — start here |",
     "| `entities.jsonl` | Same data, one JSON object per line, nested fields intact |",
     "| `data.json` | Source of truth for the site: `{ meta, entities }` |",
+    answers && "| `model-answers.csv` | What five open models answered about 60 of these neobanks, with and without the dataset row in the prompt |",
     "",
     "## What makes it different",
     "",
@@ -171,6 +236,14 @@ if (kaggleId) {
     })),
   };
 
+  const answerSchema = {
+    fields: ANSWER_COLUMNS.map((c) => ({
+      name: c.name,
+      description: c.description,
+      type: c.name === "with_record" || c.name === "counted" ? "boolean" : "string",
+    })),
+  };
+
   const sizeOf = (f) => {
     try {
       return fs.statSync(path.join(stage, f)).size;
@@ -187,6 +260,7 @@ if (kaggleId) {
     description,
     totalBytes: sizeOf(file),
     ...(file === "entities.csv" ? { columns: schema.fields } : {}),
+    ...(file === "model-answers.csv" ? { columns: answerSchema.fields } : {}),
   }));
 
   fs.writeFileSync(
@@ -210,6 +284,7 @@ if (kaggleId) {
           path: file,
           description,
           ...(file === "entities.csv" ? { schema } : {}),
+          ...(file === "model-answers.csv" ? { schema: answerSchema } : {}),
         })),
         data,
       },

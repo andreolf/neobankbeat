@@ -44,6 +44,7 @@ A verified, machine-readable directory of **398 active neobanks** — traditiona
 | `entities.jsonl` | One neobank per line — this is what the dataset viewer and `load_dataset` read. Nested fields (`fx_markup`, `reported_users`, `volume`, `investors`) keep their source and as-of detail. |
 | `entities.csv` | The same rows flattened to 38 plain columns, with the nested fields split out (`fx_markup`, `fx_markup_as_of`, `fx_markup_source`, …). Easiest for spreadsheets and pandas. |
 | `data.json` | The canonical file as served by the site: `{ meta, entities }`, with counts, field notes and methodology in `meta`. |
+| `model-answers.csv` | Every answer from the [grounding experiment](https://huggingface.co/blog/andreolf/we-asked-five-open-models-who-holds-your-money-at): five open models asked who holds the money, and whether there is a bank licence, at 60 of these neobanks, from memory and with the dataset row in the prompt. Not part of the directory itself. |
 
 ## What's in it
 
