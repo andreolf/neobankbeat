@@ -56,6 +56,9 @@ const plainOf = subj => (PLAIN.find(([re]) => re.test(subj)) || [])[1] || humani
    whole language). The dataset section below is generated; this list is
    maintained by hand. Newest first; dates are the ship (merge) date. */
 const RELEASES = [
+  { date: '2026-12-07', tag: 'new', title: 'The custody test, re-run on a laptop and published as a Kaggle task',
+    body: 'The question from the model test is now a public Kaggle Benchmarks task anyone can run on another model. The post adds four new results: a hosted model at 82% right, and three open models running offline on a laptop at 80%, 73% and 68%, with the time, tokens and energy each one took for 60 questions.',
+    links: [['/blog/ai-models-who-holds-your-money/', 'the post'], ['https://www.kaggle.com/benchmarks/tasks/neobankbeat/who-holds-your-money', 'the Kaggle task']] },
   { date: '2026-12-07', tag: 'new', title: 'What five AI models get wrong about who holds your money',
     body: 'A new post reports the test behind last month\'s six corrections. Five open AI models were asked whether the company or the user holds the money at 60 of the neobanks. From memory they were right 69% of the time and confidently wrong 15%, rising to 34% wrong for web3-native apps. With one row of our data in the prompt, all five got every answer right. Every answer now ships with the dataset on Hugging Face and Kaggle as model-answers.csv, and a Kaggle notebook rebuilds the tables.',
     links: [['/blog/ai-models-who-holds-your-money/', 'the post'], ['/data/', 'the dataset']] },

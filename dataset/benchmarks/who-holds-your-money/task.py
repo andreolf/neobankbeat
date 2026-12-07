@@ -11,6 +11,7 @@ Push:  kaggle b t push who-holds-your-money -f task.py -d neobankbeat/neobanks -
 """
 import csv
 import glob
+import os
 import re
 
 import kaggle_benchmarks as kbench
@@ -28,9 +29,11 @@ LABELS = ("SELF_CUSTODIAL", "CUSTODIAL", "UNKNOWN")
 
 
 def load_key():
-    paths = glob.glob("/kaggle/input/**/entities.csv", recursive=True)
+    # on Kaggle the attached dataset is under /kaggle/input; for a local run, point ENTITIES_CSV at the file
+    local = os.environ.get("ENTITIES_CSV")
+    paths = [local] if local else glob.glob("/kaggle/input/**/entities.csv", recursive=True)
     if not paths:
-        raise FileNotFoundError("entities.csv not found: attach the dataset with -d neobankbeat/neobanks")
+        raise FileNotFoundError("entities.csv not found: attach the dataset with -d neobankbeat/neobanks, or set ENTITIES_CSV")
     with open(paths[0], newline="", encoding="utf-8") as f:
         rows = {r["name"]: r for r in csv.DictReader(f)}
     key = []
