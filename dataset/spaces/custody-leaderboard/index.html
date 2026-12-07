@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who holds your money? Model leaderboard</title>
+<style>
+  :root {
+    --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink2: #666666;
+    --hair: #e7e7e7; --right: #257de0; --unsure: #a8a8a8; --wrong: #f47230;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink2: #9c9c9c;
+      --hair: #303030; --right: #338ced; --unsure: #6e6e6e; --wrong: #e76624;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .skip { position: absolute; left: -999px; }
+  .skip:focus { left: 8px; top: 8px; background: var(--surface); padding: 6px 10px; }
+  main { max-width: 920px; margin: 0 auto; padding: 32px 20px 48px; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 8px; text-wrap: balance; }
+  h2 { font-size: 18px; margin: 36px 0 8px; }
+  p { margin: 0 0 12px; max-width: 68ch; }
+  .lede { color: var(--ink2); }
+  a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .card { background: var(--surface); border: 1px solid var(--hair); border-radius: 10px;
+    padding: 16px 16px 8px; margin-top: 20px; overflow-x: auto; }
+  .legend { display: flex; gap: 18px; flex-wrap: wrap; font-size: 13px; color: var(--ink2); margin: 0 0 10px; }
+  .legend span::before { content: ""; display: inline-block; width: 10px; height: 10px;
+    border-radius: 2px; margin-right: 6px; vertical-align: -1px; background: var(--c); }
+  table { border-collapse: collapse; width: 100%; min-width: 620px; }
+  th, td { text-align: left; padding: 9px 8px; border-top: 1px solid var(--hair); font-size: 14px; vertical-align: middle; }
+  thead th { border-top: 0; color: var(--ink2); font-weight: 500; font-size: 12px; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tbody th { font-weight: 600; }
+  .sub { display: block; font-weight: 400; font-size: 12px; color: var(--ink2); }
+  .rank { color: var(--ink2); width: 28px; font-variant-numeric: tabular-nums; }
+  .bar { display: flex; gap: 2px; height: 14px; width: 100%; min-width: 180px; }
+  .bar i { display: block; height: 100%; background: var(--c); min-width: 2px; }
+  .bar i:first-child { border-radius: 4px 0 0 4px; }
+  .bar i:last-child { border-radius: 0 4px 4px 0; }
+  .bar i:hover { filter: brightness(1.12); }
+  .note { font-size: 13px; color: var(--ink2); }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0 0; }
+  .chips a { font-size: 13px; text-decoration: none; border: 1px solid var(--hair);
+    background: var(--surface); border-radius: 999px; padding: 6px 12px; }
+  .chips a:hover { border-color: var(--ink2); }
+  @media (max-width: 640px) {
+    main { padding: 24px 14px 40px; } h1 { font-size: 24px; }
+    .card { padding: 12px 10px 4px; } table { min-width: 0; }
+    th, td { padding: 8px 4px; font-size: 13px; } .rank { display: none; }
+    .bar { min-width: 56px; height: 12px; }
+  }
+  #tip { position: fixed; pointer-events: none; background: var(--ink); color: var(--surface);
+    font-size: 12px; padding: 5px 8px; border-radius: 6px; opacity: 0; transition: opacity .1s; white-space: nowrap; z-index: 5; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the leaderboard</a>
+<main id="main">
+  <h1>Who holds your money? What AI models say, scored</h1>
+  <p class="lede">One closed question about 60 neobanks, asked from memory: does the company hold your funds, or do you? A wrong answer here is the costly kind, so the board shows wrong and unsure separately.</p>
+  <div class="chips">
+    <a href="https://www.kaggle.com/benchmarks/tasks/neobankbeat/who-holds-your-money" target="_blank" rel="noopener">Run it on another model ↗</a>
+    <a href="https://huggingface.co/spaces/andreolf/who-holds-your-money" target="_blank" rel="noopener">Try it on a small model ↗</a>
+    <a href="https://huggingface.co/datasets/neobankbeat/neobanks" target="_blank" rel="noopener">The answer key ↗</a>
+    <a href="https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/" target="_blank" rel="noopener">The write-up ↗</a>
+  </div>
+
+  <div class="card">
+    <p class="legend" aria-hidden="true">
+      <span style="--c:var(--right)">Right</span>
+      <span style="--c:var(--unsure)">Said "I don't know"</span>
+      <span style="--c:var(--wrong)">Confidently wrong</span>
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col" class="rank">#</th>
+          <th scope="col">Model</th>
+          <th scope="col">Answers out of 60</th>
+          <th scope="col" class="n">Right</th>
+          <th scope="col" class="n">Unsure</th>
+          <th scope="col" class="n">Wrong</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <p class="note" style="margin-top:10px">Sorted by share right, then by fewest wrong. One run per model, so small gaps mean little.</p>
+
+  <h2>With the record in the prompt</h2>
+  <p>The five models of the first run were asked again with the neobank's row from the dataset pasted above the question, about 60 tokens. All five got all 57 counted answers right. A model that looks the fact up beats one that remembers it.</p>
+
+  <h2>How to read this</h2>
+  <p>"Right" means the answer agrees with the custody field of the <a href="https://huggingface.co/datasets/neobankbeat/neobanks">neobankbeat dataset</a>, which is built from regulator registers and the companies' own terms. The 60 neobanks lean towards wallet-and-card apps on purpose, so these are not scores for all neobanks.</p>
+  <p>Two batches are on the board and they are not strictly comparable. The November run used hosted models at temperature 0. The December runs used the Kaggle Benchmarks task with each runtime's default settings; three of them ran offline on a MacBook Pro.</p>
+  <p class="note">Made by <a href="https://huggingface.co/andreolf">Francesco Andreoli</a> for <a href="https://www.neobankbeat.com/">neobankbeat</a>. Data and code are MIT-licensed.</p>
+</main>
+<div id="tip" role="status"></div>
+<script>
+// One entry per model run. right + unsure + wrong = 60.
+const RESULTS = [
+  { model: "DeepSeek-V4.1-Flash", where: "Hosted · Nov 2026", right: 54, unsure: 0, wrong: 6 },
+  { model: "Gemini 3.8 Flash", where: "Kaggle, hosted · Dec 2026", right: 49, unsure: 6, wrong: 5 },
+  { model: "Gemma 4 31B (4-bit MLX)", where: "Laptop · Dec 2026", right: 48, unsure: 3, wrong: 9 },
+  { model: "Qwen3 30B-A3B", where: "Laptop, Ollama · Dec 2026", right: 44, unsure: 4, wrong: 12 },
+  { model: "gemma-4-31B-it", where: "Hosted · Nov 2026", right: 43, unsure: 9, wrong: 8 },
+  { model: "Qwen3.8-27B", where: "Hosted · Nov 2026", right: 41, unsure: 5, wrong: 14 },
+  { model: "Qwen3.5 4B", where: "Laptop, Ollama · Dec 2026", right: 41, unsure: 7, wrong: 12 },
+  { model: "gpt-oss-120b", where: "Hosted · Nov 2026", right: 39, unsure: 10, wrong: 11 },
+  { model: "Llama-3.3-70B-Instruct", where: "Hosted · Nov 2026", right: 31, unsure: 23, wrong: 6 },
+];
+const pct = (n, t) => Math.round((n / t) * 100) + "%";
+const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const rows = [...RESULTS].sort((a, b) => b.right - a.right || a.wrong - b.wrong);
+document.getElementById("rows").innerHTML = rows.map((r, i) => {
+  const t = r.right + r.unsure + r.wrong;
+  const seg = (k, label) => r[k] ? `<i style="--c:var(--${k});flex:${r[k]} 0 0" data-tip="${esc(r.model)}: ${label} ${r[k]} of ${t} (${pct(r[k], t)})"></i>` : "";
+  return `<tr>
+    <td class="rank">${i + 1}</td>
+    <th scope="row">${esc(r.model)}<span class="sub">${esc(r.where)}</span></th>
+    <td><div class="bar" role="img" aria-label="${r.right} right, ${r.unsure} unsure, ${r.wrong} wrong">${seg("right", "right")}${seg("unsure", "unsure")}${seg("wrong", "wrong")}</div></td>
+    <td class="n">${pct(r.right, t)}</td><td class="n">${pct(r.unsure, t)}</td><td class="n">${pct(r.wrong, t)}</td>
+  </tr>`;
+}).join("");
+const tip = document.getElementById("tip");
+document.addEventListener("mousemove", (e) => {
+  const s = e.target.closest("[data-tip]");
+  if (!s) { tip.style.opacity = 0; return; }
+  tip.textContent = s.dataset.tip; tip.style.opacity = 1;
+  tip.style.left = Math.min(e.clientX + 12, innerWidth - tip.offsetWidth - 8) + "px";
+  tip.style.top = e.clientY + 14 + "px";
+});
+</script>
+</body>
+</html>
