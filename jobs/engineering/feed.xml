@@ -5,357 +5,45 @@
   <link>https://www.neobankbeat.com/jobs/engineering/</link>
   <description>The newest engineering roles at hiring neobanks, from official career APIs.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 06 Dec 2026 15:29:35 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 18:58:25 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/engineering/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title><![CDATA[Platform Product Manager — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4944372101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4944372101/</guid>
-    <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE; Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior iOS Engineer — Trust Bank]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/trust-bank-7987657003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/trust-bank-7987657003/</guid>
-    <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Trust Bank · Singapore · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Principal - AI Strategy Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4987105101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4987105101/</guid>
-    <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE; Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Software Engineer, Data Platform — Chime]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/chime-8840193002/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/chime-8840193002/</guid>
-    <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Chime · San Francisco, CA, USA · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Staff Software Engineer, AI Developer Productivity — Coinbase]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/coinbase-8366842/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/coinbase-8366842/</guid>
-    <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Coinbase · Remote - USA · remote]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Staff Software Engineer (Institutional, FCM) — Coinbase]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/coinbase-8154342/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/coinbase-8154342/</guid>
-    <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Coinbase · Remote - USA · remote]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Sr Platform Engineer I - Cloud Foundation — Wise]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/wise-744000165390489/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000165390489/</guid>
-    <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Wise · London, GB · £88–111K · hybrid]]></description>
-  </item>
-  <item>
-    <title><![CDATA[APAC Regional Information Security Officer — Wise]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/wise-744000165374159/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000165374159/</guid>
-    <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Wise · Singapore, SG · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[GTM Systems Lead — Brex]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/brex-8972920002/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8972920002/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Brex · New York, New York, United States · $155–193K · hybrid]]></description>
-  </item>
-  <item>
-    <title><![CDATA[GTM Systems Lead — Brex]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/brex-8971763002/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8971763002/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Brex · San Francisco, California, United States · $155–193K · hybrid]]></description>
-  </item>
-  <item>
-    <title><![CDATA[GTM Systems Lead — Brex]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/brex-8972923002/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8972923002/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Brex · Vancouver, British Columbia, Canada · hybrid]]></description>
-  </item>
-  <item>
-    <title><![CDATA[GTM Systems Lead — Brex]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/brex-8972921002/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8972921002/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Brex · Seattle, Washington, United States · $155–193K · hybrid]]></description>
-  </item>
-  <item>
-    <title><![CDATA[AI Agent Architect — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5047220101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5047220101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[AI Agent Architect — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5035675101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5035675101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[AI Engineering Productivity Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4948730101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4948730101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Big Data Development Engineer Intern — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4971692101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4971692101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    <title><![CDATA[Backend and AI Agent Development Intern / 后端及AI Agent 开发实习生 — Bybit]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-5057154101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5057154101/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Bybit · Hong Kong SAR · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Blockchain Expert — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4860230101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4860230101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Business Site Reliability Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4939042101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4939042101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Cloud Native Engineer — Bybit]]></title>
     <link>https://www.neobankbeat.com/jobs/j/bybit-5021310101/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5021310101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Cloud Security  Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5019139101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5019139101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
+    <description><![CDATA[Bybit · Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Database Development Engineer — Bybit]]></title>
     <link>https://www.neobankbeat.com/jobs/j/bybit-4948701101/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4948701101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Data Warehouse Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4866313101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4866313101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Data Warehouse Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4948834101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4948834101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Data Warehouse Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5039767101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5039767101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[[EU] ICT Risk Management Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5042463101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5042463101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[[EU] Lead/ Specialist Security Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5005752101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5005752101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[[GRC] Principal/Lead Crypto Capital Risk Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4941216101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4941216101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Head of Platform Product — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4944488101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4944488101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE; Dubai, UAE; Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Lead Backend Development Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5027374101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5027374101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Lead Backend Development Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4942186101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4942186101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Lead Backend Development Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4855359101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4855359101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Lead Backend Engineer, Trading Risk — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4996982101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4996982101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE; Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Lead Blockchain Development Engineer (Java) — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4947347101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4947347101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Lead Devops Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5020274101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5020274101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Lead QA Engineer – EU | Mandarin & English Speaking — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5012065101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5012065101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite · visa sponsorship]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Lead Test Development Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4861340101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4861340101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Mobile Development Engineer Intern — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5016935101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5016935101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Bybit · Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Principal Backend Development Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4936076101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4936076101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-5051857101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5051857101/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Principal Backend Development Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5026150101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5026150101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Principal Backend Development Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5034314101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5034314101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Principal Backend Development Engineer — Bybit]]></title>
     <link>https://www.neobankbeat.com/jobs/j/bybit-5015081101/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5015081101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE; Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Principal Backend Development Engineer (C++) — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5013054101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5013054101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE; Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Principal Backend Development Engineer(C++) — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4996350101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4996350101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE; Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Principal Backend Development Engineer(C++) — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4962936101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4962936101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Bybit · Abu Dhabi, UAE; Kuala Lumpur, Malaysia · onsite]]></description>
   </item>
@@ -363,129 +51,441 @@
     <title><![CDATA[Principal Database Development Engineer — Bybit]]></title>
     <link>https://www.neobankbeat.com/jobs/j/bybit-5015355101/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5015355101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
+    <description><![CDATA[Bybit · Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Principal DevOps Engineer — Bybit]]></title>
     <link>https://www.neobankbeat.com/jobs/j/bybit-5015356101/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5015356101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Principal DevOps Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4905676101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4905676101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Principal DevOps Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5008561101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5008561101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Principal DevOps Engineer (Cloud Network) — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5001784101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5001784101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Principal Frontend Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5044371101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5044371101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Principal/Lead Blockchain Development Engineer (Java) — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4947352101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4947352101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[(Principal) Monitoring Development Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4908860101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4908860101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Principal Risk Control Architect — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4958691101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4958691101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Principal Rust Development Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4957723101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4957723101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Hong Kong SAR · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Principal Security Operation Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4882185101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4882185101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · APAC - Remote; Kuala Lumpur, Malaysia · remote]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Principal Security Operation Engineer (Red Team) — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4941220101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4941220101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Bybit · Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
   </item>
   <item>
-    <title><![CDATA[Principal SRE Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4948669101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4948669101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    <title><![CDATA[Risk Control Operation Engineer — Bybit]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-5019114101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5019114101/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
   </item>
   <item>
-    <title><![CDATA[Principal Test Development Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4942134101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4942134101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    <title><![CDATA[Senior Recommendation Algorithm Engineer — Bybit]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-5032978101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5032978101/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
+    <description><![CDATA[Bybit · Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
   </item>
   <item>
-    <title><![CDATA[Product AI Application Backend Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4987106101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4987106101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    <title><![CDATA[Senior Recommendation System Engineer — Bybit]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-4917338101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4917338101/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
+    <description><![CDATA[Bybit · Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
   </item>
   <item>
-    <title><![CDATA[Security Compliance Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5019120101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5019120101/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+    <title><![CDATA[Analista de Infraestrutura Sênior | Infrastructure Serv — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4713765005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4713765005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
-    <description><![CDATA[Bybit · Dubai, UAE · onsite]]></description>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Analista de Negócios Sênior | Consignado — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4747356005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4747356005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Analista de Negócios Sênior | Parcerias e Loyalties — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4745744005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4745744005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Assistente de Negócios | Investimentos | Vaga Afirmativa para Pessoas com Deficiência — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4741634005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4741634005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Cloud Security Engineer Pleno (CGP) | SECOPS — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4757924005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4757924005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Cloud Security Specialist (GCP) | SECOPS — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4757910005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4757910005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Especialista de Infraestrutura - Network Engineer | Infrastructure Serv — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4713767005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4713767005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Especialista DevOps | Technology Platform Engineering — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4733325005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4733325005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Especialista em Engenharia de Plataforma com foco em GCP | SRE Experience — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4739905005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4739905005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios | Loja Shopping — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4757768005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4757768005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Pleno | Comercial Alta Renda | São Paulo — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4761127005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4761127005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Sênior | Atacado - Corporate | São Paulo - São Paulo — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4670879005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4670879005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Americana - São Paulo — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4676100005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4676100005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Americana - São Paulo · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Araçatuba - São Paulo — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4736119005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4736119005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Araçatuba, Sao Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Balneário Camboriú - Santa Catarina — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4694077005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4694077005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Balneário Camboriú, Santa Catarina, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Bauru - São Paulo — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4720609005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4720609005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Belo Horizonte - Minas Gerais — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4694082005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4694082005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Belo Horizonte, Minas Gerais, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Blumenau - Santa Catarina — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4679139005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4679139005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Blumenau, Santa Catarina, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Brasília - Distrito Federal — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4704810005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4704810005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Brasília, Federal District, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Brusque - Santa Catarina — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4699079005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4699079005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Brusque, Santa Catarina, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Campinas - São Paulo — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4681464005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4681464005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Campinas, São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Campo Grande - Mato Grosso do Sul — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4704828005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4704828005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Campo Grande, Mato Grosso do Sul, Brasil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Carapicuíba - São Paulo — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4689661005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4689661005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Chapecó - Santa Catarina — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4689473005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4689473005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Chapecó, Santa Catarina, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Cuiabá - Mato Grosso — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4704898005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4704898005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Cuiabá, Mato Grosso, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Curitiba - Paraná — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4670066005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4670066005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Curitiba, Paraná, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Feira de Santana - Bahia — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4704896005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4704896005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Feira de Santana, Bahia, Brasil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Fortaleza - Ceará — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4671496005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4671496005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Fortaleza, Ceará, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Grande ABC - São Paulo — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4681470005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4681470005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Santo André, São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Grande Vitória (Vitória, Vila Velha ou Serra) - Espírito Santo — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4677516005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4677516005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Vitória - Espirito Santo · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Jundiaí - São Paulo — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4694029005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4694029005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Jundiaí, São Paulo, Brasil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Londrina - Paraná — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4704823005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4704823005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Londrina, Paraná, Brasil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Londrina - Paraná — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4711251005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4711251005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Maringá - Paraná — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4681609005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4681609005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Maringá, Paraná, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Porto alegre - RS — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4760815005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4760815005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Porto Alegre, Rio Grande do Sul, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Porto Velho - Rondônia — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4736120005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4736120005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Porto Velho, Rondonia, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Praia Grande - São Paulo — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4670061005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4670061005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Santos, São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Recife - Pernambuco — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4737125005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4737125005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Recife, Pernambuco, Brasil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Ribeirão Preto - São Paulo — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4699077005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4699077005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Ribeirão Preto, São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | São Carlos - São Paulo — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4699078005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4699078005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Carlos, São Paulo, Brasil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | São José do Rio Preto - São Paulo — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4678342005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4678342005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São José do Rio Preto, São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | São José - Santa Catarina — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4714189005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4714189005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São José, Santa Catarina, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | São Luís - Maranhão — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4699076005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4699076005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Luís, Maranhão, Brasil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Sorocaba - São Paulo — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4747055005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4747055005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · Sorocaba, São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Zona Leste - São Paulo — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4699074005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4699074005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Negócios Veículos | Zona Norte - São Paulo — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4704760005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4704760005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Gerente de Relacionamento | C6 Benefícios — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4749401005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4749401005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Microsoft Security Engineer Pleno | SECOPS — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4741483005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4741483005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · hybrid]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Pessoa Arquiteta Corporativa Ciclo de Desenvolvimento e Qualidade | Enterprise Architect — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4721783005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4721783005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Pessoa Arquiteta Corporativa | Enterprise Architect — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4758841005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4758841005/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
   </item>
 </channel>
 </rss>
