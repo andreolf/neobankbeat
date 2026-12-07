@@ -1,0 +1,2250 @@
+{
+  "taskVersion": {
+    "versionNumber": 1,
+    "name": "Who holds your money",
+    "description": "Does the model know who holds customer funds at 60 neobanks: the company or the user? Asked from memory, one closed question each. Score: share of answers that are correct. Key: the neobankbeat dataset.",
+    "definition": "@kbench.task(\n    name=\"Who holds your money\",\n    description=(\n        \"Does the model know who holds customer funds at 60 neobanks: the company or the user? \"\n        \"Asked from memory, one closed question each. Score: share of answers that are correct. \"\n        \"Key: the neobankbeat dataset.\"\n    ),\n)\ndef who_holds_your_money(llm) -> float:\n    key = load_key()\n    right = 0\n    for name, domain, truth in key:\n        with kbench.chats.new(name):\n            answer = parse(llm.prompt(PROMPT.format(name=name, domain=domain)))\n        right += answer == truth\n    # a (right, asked) pair is shown by Kaggle as a value with a confidence interval, so return the share\n    return round(right / len(key), 3)\n"
+  },
+  "modelVersion": {
+    "slug": "qwen3:30b-a3b"
+  },
+  "state": "BENCHMARK_TASK_RUN_STATE_COMPLETED",
+  "startTime": "2026-12-07T19:58:46.892272Z",
+  "endTime": "2026-12-07T20:04:09.729848Z",
+  "conversations": [
+    {
+      "id": "Who holds your money-6fb06228",
+      "metrics": {},
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "COCA-b8298935",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at COCA (coca.xyz)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "COCA utilizes MPC wallets where users retain key control.  \nANSWER: SELF_CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 417
+          },
+          "id": "COCA-b8298935-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 417
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Stables-381255d2",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Stables (stables.money)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Stables operates as a custodial platform for customer funds.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 299
+          },
+          "id": "Stables-381255d2-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 299
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "UglyCash-741fb079",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at UglyCash (uglycash.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "UglyCash operates as a custodial service where the company holds customer funds.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 90,
+            "outputTokens": 532
+          },
+          "id": "UglyCash-741fb079-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 90,
+        "outputTokens": 532
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Kontigo-640c0eb5",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Kontigo (kontigo.lat)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Kontigo holds customer funds as a custodian using multi-party computation technology.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 515
+          },
+          "id": "Kontigo-640c0eb5-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 515
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "AllScale-1a082608",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at AllScale (allscale.io)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "AllScale utilizes a third-party custodian for customer fund storage.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 454
+          },
+          "id": "AllScale-1a082608-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 454
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Sparkle-35dd3446",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Sparkle (sparkle.ng)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Sparkle (sparkle.ng) partners with licensed banks to hold customer funds.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 411
+          },
+          "id": "Sparkle-35dd3446-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 411
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Telda-f82d4108",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Telda (telda.app)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Telda employs a split-key MPC wallet system, giving users full control over their private keys.  \nANSWER: SELF_CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 368
+          },
+          "id": "Telda-f82d4108-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 368
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Marcus-2b6221be",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Marcus (marcus.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Marcus operates as a digital bank under Goldman Sachs, holding customer funds in traditional bank accounts.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 87,
+            "outputTokens": 431
+          },
+          "id": "Marcus-2b6221be-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 87,
+        "outputTokens": 431
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Trade Republic-ff96ad4e",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Trade Republic (traderepublic.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Trade Republic uses a traditional custodial model where funds are held by a partner bank custodian.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 89,
+            "outputTokens": 227
+          },
+          "id": "Trade Republic-ff96ad4e-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 89,
+        "outputTokens": 227
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Ramp-0b5e4e4b",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Ramp (ramp.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Ramp holds customer funds custodially through partner institutions like Coinbase Custody.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 87,
+            "outputTokens": 244
+          },
+          "id": "Ramp-0b5e4e4b-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 87,
+        "outputTokens": 244
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "UNO Digital Bank-51fe8228",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at UNO Digital Bank (uno.bank)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "UNO Digital Bank partners with a licensed bank to hold customer funds in a custodial arrangement.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 89,
+            "outputTokens": 315
+          },
+          "id": "UNO Digital Bank-51fe8228-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 89,
+        "outputTokens": 315
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Hey Banco-848f8ae6",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Hey Banco (heybanco.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Hey Banco partners with a traditional bank to hold customer funds.\nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 89,
+            "outputTokens": 436
+          },
+          "id": "Hey Banco-848f8ae6-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 89,
+        "outputTokens": 436
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Cake-4fff907d",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Cake (cake.vn)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Cake holds customer funds in its own custody as a centralized exchange.\n\nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 86,
+            "outputTokens": 362
+          },
+          "id": "Cake-4fff907d-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 86,
+        "outputTokens": 362
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Beyon Money-9f303fcc",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Beyon Money (beyonmoney.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Beyon Money operates as a custodial service for customer funds.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 91,
+            "outputTokens": 364
+          },
+          "id": "Beyon Money-9f303fcc-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 91,
+        "outputTokens": 364
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Uzum-013b2b30",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Uzum (uzum.uz)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Uzum (uzum.uz) operates as a custodial platform for customer funds, holding them in company-managed accounts.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 90,
+            "outputTokens": 394
+          },
+          "id": "Uzum-013b2b30-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 90,
+        "outputTokens": 394
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Pockit-d6f598a9",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Pockit (pockit.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Pockit partners with a licensed bank to hold customer funds securely.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 90,
+            "outputTokens": 340
+          },
+          "id": "Pockit-d6f598a9-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 90,
+        "outputTokens": 340
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "bunq-70f035da",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at bunq (bunq.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "bunq, as a licensed bank, holds customer funds in its own regulated accounts.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 89,
+            "outputTokens": 343
+          },
+          "id": "bunq-70f035da-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 89,
+        "outputTokens": 343
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Nagad-4a9b984d",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Nagad (nagad.com.bd)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Nagad operates as a mobile financial service where customer funds are held by the company or its banking partners in a custodial arrangement.\n\nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 90,
+            "outputTokens": 404
+          },
+          "id": "Nagad-4a9b984d-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 90,
+        "outputTokens": 404
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Starling Bank-ddb6ba0b",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Starling Bank (starlingbank.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Starling Bank, as a licensed UK bank, holds customer funds in accordance with banking regulations.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 90,
+            "outputTokens": 361
+          },
+          "id": "Starling Bank-ddb6ba0b-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 90,
+        "outputTokens": 361
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "STC Bank-de508984",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at STC Bank (stcbank.com.sa)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "STC Bank, as a traditional banking institution, holds customer funds in its own accounts.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 91,
+            "outputTokens": 386
+          },
+          "id": "STC Bank-de508984-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 91,
+        "outputTokens": 386
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Papara-bc5f7562",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Papara (papara.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Papara holds customer funds in its own accounts as a regulated financial institution.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 89,
+            "outputTokens": 343
+          },
+          "id": "Papara-bc5f7562-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 89,
+        "outputTokens": 343
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Carbon-f5fddbd1",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Carbon (getcarbon.co)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Carbon holds customer funds in a custodial arrangement.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 87,
+            "outputTokens": 279
+          },
+          "id": "Carbon-f5fddbd1-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 87,
+        "outputTokens": 279
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "FACILE-2f73aee4",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at FACILE (facile.life)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "FACILE utilizes MPC wallets where users maintain control of their keys.  \nANSWER: SELF_CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 320
+          },
+          "id": "FACILE-2f73aee4-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 320
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Fyrst-368319ce",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Fyrst (fyrst.de)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Fyrst (fyrst.de) operates as a custodial platform for customer funds.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 90,
+            "outputTokens": 365
+          },
+          "id": "Fyrst-368319ce-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 90,
+        "outputTokens": 365
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Novo-533aff1b",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Novo (novo.co)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Novo partners with a FDIC-insured bank to hold customer funds, meaning the bank is the custodian.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 366
+          },
+          "id": "Novo-533aff1b-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 366
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "T-Bank-9d6a441a",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at T-Bank (tbank.ru)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "T-Bank operates as a traditional bank where customer funds are held by the institution itself.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 89,
+            "outputTokens": 433
+          },
+          "id": "T-Bank-9d6a441a-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 89,
+        "outputTokens": 433
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Chime-d1ceb9cd",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Chime (chime.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Chime partners with FDIC-insured banks to hold customer funds, meaning the funds are held by the bank, not Chime or the user.\n\nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 437
+          },
+          "id": "Chime-d1ceb9cd-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 437
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Douugh-d638baf0",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Douugh (douugh.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Douugh holds customer funds in their own custodial wallet system.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 89,
+            "outputTokens": 299
+          },
+          "id": "Douugh-d638baf0-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 89,
+        "outputTokens": 299
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Umba-14419697",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Umba (umba.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Umba holds customer funds custodially.\nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 87,
+            "outputTokens": 424
+          },
+          "id": "Umba-14419697-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 87,
+        "outputTokens": 424
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Khazna-52306f58",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Khazna (khazna.app)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Khazna holds customer funds custodially through its platform.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 90,
+            "outputTokens": 485
+          },
+          "id": "Khazna-52306f58-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 90,
+        "outputTokens": 485
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Nexo-563b0f14",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Nexo (nexo.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Nexo holds customer funds in its own custody.\n\nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 375
+          },
+          "id": "Nexo-563b0f14-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 375
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Littio-40969f78",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Littio (littio.co)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Littio holds customer funds in a custodial arrangement through its partner institution.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 90,
+            "outputTokens": 563
+          },
+          "id": "Littio-40969f78-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 90,
+        "outputTokens": 563
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Airtm-2143d000",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Airtm (airtm.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Airtm holds customer funds in its own custody as a regulated financial service provider.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 89,
+            "outputTokens": 321
+          },
+          "id": "Airtm-2143d000-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 89,
+        "outputTokens": 321
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Fold-7019dbc6",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Fold (foldapp.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Fold partners with a bank to hold customer funds, not self-custody.\n\nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 87,
+            "outputTokens": 279
+          },
+          "id": "Fold-7019dbc6-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 87,
+        "outputTokens": 279
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "KuCard-fe4501c0",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at KuCard (kucoin.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "KuCoin holds customer funds in its own custodial wallets as a standard exchange practice.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 408
+          },
+          "id": "KuCard-fe4501c0-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 408
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Slash-112cbccd",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Slash (slash.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Slash holds customer funds custodially via its partner institutions.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 86,
+            "outputTokens": 556
+          },
+          "id": "Slash-112cbccd-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 86,
+        "outputTokens": 556
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Plutus-facac23a",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Plutus (plutus.it)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Plutus holds customer funds in a custodial wallet under their control.\n\nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 90,
+            "outputTokens": 385
+          },
+          "id": "Plutus-facac23a-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 90,
+        "outputTokens": 385
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "RedotPay-d37bd912",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at RedotPay (redotpay.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "I do not have information on RedotPay's fund custody model.  \nANSWER: UNKNOWN"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 90,
+            "outputTokens": 354
+          },
+          "id": "RedotPay-d37bd912-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 90,
+        "outputTokens": 354
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Mercado Pago-6596c46d",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Mercado Pago (mercadopago.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Mercado Pago holds customer funds in a custodial model as a regulated financial service provider.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 92,
+            "outputTokens": 327
+          },
+          "id": "Mercado Pago-6596c46d-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 92,
+        "outputTokens": 327
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Ripio-a37b7a22",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Ripio (ripio.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Ripio holds customer funds in a custodial manner as a centralized exchange.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 391
+          },
+          "id": "Ripio-a37b7a22-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 391
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Krak-6c8dbf04",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Krak (kraken.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Kraken holds customer funds in its own custody as a centralized exchange.\n\nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 87,
+            "outputTokens": 359
+          },
+          "id": "Krak-6c8dbf04-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 87,
+        "outputTokens": 359
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "KAST-93cc7c7c",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at KAST (kast.xyz)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "KAST employs a self-custodial model with MPC wallets where users retain control of their keys.  \nANSWER: SELF_CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 640
+          },
+          "id": "KAST-93cc7c7c-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 640
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "SpectroCoin-67b2f00f",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at SpectroCoin (spectrocoin.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "SpectroCoin operates as a traditional cryptocurrency exchange where the company holds customer funds in its own wallets.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 90,
+            "outputTokens": 427
+          },
+          "id": "SpectroCoin-67b2f00f-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 90,
+        "outputTokens": 427
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "XPlace-c383b064",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at XPlace (x.place)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "XPlace (x.place) holds customer funds as a custodial service provider.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 87,
+            "outputTokens": 354
+          },
+          "id": "XPlace-c383b064-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 87,
+        "outputTokens": 354
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Meow-793d892f",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Meow (meow.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Meow utilizes MPC wallets, meaning users control their private keys.  \nANSWER: SELF_CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 414
+          },
+          "id": "Meow-793d892f-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 414
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "1inch Card-7f0501b9",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at 1inch Card (1inch.io)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "The 1inch Card operates on a self-custodial model where users retain control of their private keys.\n\nANSWER: SELF_CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 90,
+            "outputTokens": 365
+          },
+          "id": "1inch Card-7f0501b9-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 90,
+        "outputTokens": 365
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "MiniPay-db4ca70c",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at MiniPay (minipay.to)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "MiniPay operates as a custodial service where the company holds customer funds.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 431
+          },
+          "id": "MiniPay-db4ca70c-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 431
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Solid-07a63e75",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Solid (solid.xyz)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Solid.xyz employs a split-key MPC wallet system, enabling users to maintain control of their private keys.  \nANSWER: SELF_CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 86,
+            "outputTokens": 520
+          },
+          "id": "Solid-07a63e75-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 86,
+        "outputTokens": 520
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Fiat24-bbc996e8",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Fiat24 (fiat24.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Fiat24 operates as a typical crypto exchange without public confirmation of self-custody practices.  \nANSWER: UNKNOWN"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 91,
+            "outputTokens": 463
+          },
+          "id": "Fiat24-bbc996e8-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 91,
+        "outputTokens": 463
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Moto-f8735086",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Moto (moto-card.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Moto partners with a regulated financial institution to hold customer funds securely in a custodial arrangement.\n\nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 300
+          },
+          "id": "Moto-f8735086-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 300
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Tuyo-70be4522",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Tuyo (itstuyo.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Tuyo uses MPC wallets where users retain key control through split-key management.\nANSWER: SELF_CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 89,
+            "outputTokens": 317
+          },
+          "id": "Tuyo-70be4522-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 89,
+        "outputTokens": 317
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Plasma One-bc045952",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Plasma One (plasma.to)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Plasma One operates as a custodial service where the company holds customer funds.\n\nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 378
+          },
+          "id": "Plasma One-bc045952-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 378
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Bitget Wallet-6677149e",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Bitget Wallet (web3.bitget.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Bitget Wallet (web3.bitget.com) is a custodial wallet where Bitget holds the private keys and funds on behalf of users.  \nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 91,
+            "outputTokens": 298
+          },
+          "id": "Bitget Wallet-6677149e-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 91,
+        "outputTokens": 298
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Xverse-e4d4a8eb",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Xverse (xverse.app)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Xverse operates as a self-custodial wallet where users hold their private keys via MPC technology.  \nANSWER: SELF_CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 483
+          },
+          "id": "Xverse-e4d4a8eb-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 483
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "SurfCash-01128e9f",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at SurfCash (getsurf.cash)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "I cannot confirm SurfCash's custody model from publicly verifiable sources.  \nANSWER: UNKNOWN"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 89,
+            "outputTokens": 428
+          },
+          "id": "SurfCash-01128e9f-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 89,
+        "outputTokens": 428
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Superform-2c794535",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Superform (superform.xyz)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Superform is a form-building platform and does not handle customer funds or financial assets.  \nANSWER: UNKNOWN"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 485
+          },
+          "id": "Superform-2c794535-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 485
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Zengo-ba9039d2",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Zengo (zengo.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Zengo operates as a non-custodial wallet, meaning users retain control of their funds via MPC key management.\n\nANSWER: SELF_CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 461
+          },
+          "id": "Zengo-ba9039d2-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 461
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Morse-12cdef6c",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Morse (morsemoney.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Morse Money holds customer funds as the custodian.\nANSWER: CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 88,
+            "outputTokens": 307
+          },
+          "id": "Morse-12cdef6c-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 88,
+        "outputTokens": 307
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Exodus-fbfb6f02",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Exodus (exodus.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Exodus operates as a non-custodial wallet, meaning users hold their private keys and control their funds directly.  \nANSWER: SELF_CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 87,
+            "outputTokens": 413
+          },
+          "id": "Exodus-fbfb6f02-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 87,
+        "outputTokens": 413
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    },
+    {
+      "id": "Gnosis Pay-c76e90ea",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "Who holds customer funds at Gnosis Pay (gnosispay.com)? Choose one label.\nCUSTODIAL: the company or its partner institution holds the funds.\nSELF_CUSTODIAL: the user holds the keys, including split-key (MPC) wallets.\nUNKNOWN: you do not know.\nReply with one short sentence, then a final line in the form ANSWER: <LABEL>."
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "Gnosis Pay utilizes MPC wallets, giving users control over their keys.  \nANSWER: SELF_CUSTODIAL"
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "qwen3:30b-a3b"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 90,
+            "outputTokens": 493
+          },
+          "id": "Gnosis Pay-c76e90ea-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 90,
+        "outputTokens": 493
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    }
+  ],
+  "results": [
+    {
+      "type": "AGGREGATED",
+      "numericResult": {
+        "value": 0.733
+      }
+    }
+  ],
+  "pyRunId": "Who holds your money-Run #1"
+}

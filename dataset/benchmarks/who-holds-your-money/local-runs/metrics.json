@@ -1,0 +1,47 @@
+{
+ "note": "60 questions per model, one run, 7 December 2026, MacBook Pro M5 Max 36 GB. wh and avg_w are whole-machine power in, sampled every 2 s. tps is output tokens over wall time.",
+ "models": {
+  "qwen35-4b": {
+   "n": 60,
+   "right": 41,
+   "wrong": 12,
+   "unsure": 7,
+   "unparsed": 0,
+   "secs": 2072,
+   "tok_in": 5546,
+   "tok_out": 152378,
+   "avg_w": 44.6,
+   "peak_w": 49.82,
+   "wh": 25.67,
+   "tps": 73.5
+  },
+  "qwen3-30b": {
+   "n": 60,
+   "right": 44,
+   "wrong": 12,
+   "unsure": 4,
+   "unparsed": 0,
+   "secs": 327,
+   "tok_in": 5318,
+   "tok_out": 23649,
+   "avg_w": 52.0,
+   "peak_w": 60.521,
+   "wh": 4.72,
+   "tps": 72.3
+  },
+  "gemma4-31b": {
+   "n": 60,
+   "right": 48,
+   "wrong": 9,
+   "unsure": 3,
+   "unparsed": 0,
+   "secs": 1658,
+   "tok_in": 5958,
+   "tok_out": 20426,
+   "avg_w": 49.0,
+   "peak_w": 85.799,
+   "wh": 22.56,
+   "tps": 12.3
+  }
+ }
+}
