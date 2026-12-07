@@ -56,6 +56,9 @@ const plainOf = subj => (PLAIN.find(([re]) => re.test(subj)) || [])[1] || humani
    whole language). The dataset section below is generated; this list is
    maintained by hand. Newest first; dates are the ship (merge) date. */
 const RELEASES = [
+  { date: '2026-12-07', tag: 'new', title: 'What five AI models get wrong about who holds your money',
+    body: 'A new post reports the test behind last month\'s six corrections. Five open AI models were asked whether the company or the user holds the money at 60 of the neobanks. From memory they were right 69% of the time and confidently wrong 15%, rising to 34% wrong for web3-native apps. With one row of our data in the prompt, all five got every answer right. Every answer now ships with the dataset on Hugging Face and Kaggle as model-answers.csv, and a Kaggle notebook rebuilds the tables.',
+    links: [['/blog/ai-models-who-holds-your-money/', 'the post'], ['/data/', 'the dataset']] },
   { date: '2026-11-25', tag: 'fix', title: 'Six entries corrected after a model test',
     body: 'We asked five open AI models who holds the money at 60 of the neobanks, with and without our own record in front of them. Reading where they disagreed with us turned up entries that contradicted themselves. XPlace, AllScale and Kontigo were recorded as custodial while their own terms say the user holds the keys; all three are now self-custodial. Nagad and bKash were counted as licensed banks, but both run on a mobile money licence (Nagad was granted a digital bank licence in June 2024 that was suspended that August), so they are now payment institutions. Plutus was filed under self-custodial software and is an e-money card. The charts moved with them: 339 custodial and 58 with the keys left to the user, and 139 licensed banks.',
     links: [['/#datasec', 'the charts'], ['/n/xplace/', 'XPlace'], ['/n/allscale/', 'AllScale'], ['/n/kontigo/', 'Kontigo']] },

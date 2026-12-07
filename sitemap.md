@@ -85,6 +85,7 @@
 - [neobank hiring index](https://www.neobankbeat.com/blog/neobank-hiring-index/) (2026-11-04)
 - [neobank licences by region](https://www.neobankbeat.com/blog/neobank-licences-by-region/) (2026-11-11)
 - [us neobank charter wave](https://www.neobankbeat.com/blog/us-neobank-charter-wave/) (2026-11-18)
+- [ai models who holds your money](https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/) (2026-12-07)
 
 ## Neobank profiles (398)
 
