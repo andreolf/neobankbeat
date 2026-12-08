@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Who holds your money? Model leaderboard</title>
+<title>Neobank facts: what AI models know, scored</title>
 <style>
   :root {
     --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink2: #666666;
@@ -48,6 +48,14 @@
   .chips a { font-size: 13px; text-decoration: none; border: 1px solid var(--hair);
     background: var(--surface); border-radius: 999px; padding: 6px 12px; }
   .chips a:hover { border-color: var(--ink2); }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 28px 0 10px; }
+  .tabs button { font: inherit; font-size: 14px; color: var(--ink); background: var(--surface); cursor: pointer;
+    border: 1px solid var(--hair); border-radius: 8px; padding: 8px 14px; }
+  .tabs button:hover { border-color: var(--ink2); }
+  .tabs button[aria-pressed="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+  .tabs button:focus-visible { outline: 2px solid var(--right); outline-offset: 2px; }
+  .about { margin: 0; }
+  .about + .card { margin-top: 12px; }
   @media (max-width: 640px) {
     main { padding: 24px 14px 40px; } h1 { font-size: 24px; }
     .card { padding: 12px 10px 4px; } table { min-width: 0; }
@@ -61,14 +69,21 @@
 <body>
 <a class="skip" href="#main">Skip to the leaderboard</a>
 <main id="main">
-  <h1>Who holds your money? What AI models say, scored</h1>
-  <p class="lede">One closed question about 60 neobanks, asked from memory: does the company hold your funds, or do you? A wrong answer here is the costly kind, so the board shows wrong and unsure separately.</p>
+  <h1>What AI models know about neobanks, scored</h1>
+  <p class="lede">Three questions, each put to a model about 60 neobanks, from memory. A wrong answer is the costly kind, so every board shows wrong and unsure separately.</p>
   <div class="chips">
-    <a href="https://www.kaggle.com/benchmarks/tasks/neobankbeat/who-holds-your-money" target="_blank" rel="noopener">Run it on another model ↗</a>
+    <a href="https://www.kaggle.com/benchmarks/neobankbeat/neobank-facts" target="_blank" rel="noopener">The Kaggle benchmark ↗</a>
     <a href="https://huggingface.co/spaces/andreolf/who-holds-your-money" target="_blank" rel="noopener">Try it on a small model ↗</a>
     <a href="https://huggingface.co/datasets/neobankbeat/neobanks" target="_blank" rel="noopener">The answer key ↗</a>
     <a href="https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/" target="_blank" rel="noopener">The write-up ↗</a>
   </div>
+
+  <div class="tabs" role="group" aria-label="Question">
+    <button type="button" data-task="custody" aria-pressed="true">Who holds your money?</button>
+    <button type="button" data-task="bank" aria-pressed="false">Is it a bank?</button>
+    <button type="button" data-task="hq" aria-pressed="false">Where is it based?</button>
+  </div>
+  <p id="about" class="about"></p>
 
   <div class="card">
     <p class="legend" aria-hidden="true">
@@ -90,44 +105,91 @@
       <tbody id="rows"></tbody>
     </table>
   </div>
-  <p class="note" style="margin-top:10px">Sorted by share right, then by fewest wrong. One run per model, so small gaps mean little.</p>
+  <p class="note" style="margin-top:10px">Sorted by share right, then by fewest wrong. One run per model, so small gaps mean little. <a id="tasklink" href="#" target="_blank" rel="noopener">Run this question on another model ↗</a></p>
 
   <h2>With the record in the prompt</h2>
-  <p>The five models of the first run were asked again with the neobank's row from the dataset pasted above the question, about 60 tokens. All five got all 57 counted answers right. A model that looks the fact up beats one that remembers it.</p>
+  <p>On the custody question, the five models of the first run were asked again with the neobank's row from the dataset pasted above the question, about 60 tokens. All five got all 57 counted answers right. A model that looks the fact up beats one that remembers it.</p>
 
   <h2>How to read this</h2>
-  <p>"Right" means the answer agrees with the custody field of the <a href="https://huggingface.co/datasets/neobankbeat/neobanks">neobankbeat dataset</a>, which is built from regulator registers and the companies' own terms. The 60 neobanks lean towards wallet-and-card apps on purpose, so these are not scores for all neobanks.</p>
-  <p>Two batches are on the board and they are not strictly comparable. The November run used hosted models at temperature 0. The December runs used the Kaggle Benchmarks task with each runtime's default settings; three of them ran offline on a MacBook Pro.</p>
+  <p>"Right" means the answer agrees with the <a href="https://huggingface.co/datasets/neobankbeat/neobanks">neobankbeat dataset</a>, which is built from regulator registers and the companies' own terms. Each question has its own fixed sample of 60, chosen to test the question and not to mirror the directory, so these are not scores for all neobanks.</p>
+  <p>On the custody board, two batches are not strictly comparable. The November run used hosted models at temperature 0. The December runs, on all three boards, used the Kaggle Benchmarks tasks with each runtime's default settings; the laptop rows ran offline on a MacBook Pro.</p>
   <p class="note">Made by <a href="https://huggingface.co/andreolf">Francesco Andreoli</a> for <a href="https://www.neobankbeat.com/">neobankbeat</a>. Data and code are MIT-licensed.</p>
 </main>
 <div id="tip" role="status"></div>
 <script>
-// One entry per model run. right + unsure + wrong = 60.
-const RESULTS = [
-  { model: "DeepSeek-V4.1-Flash", where: "Hosted · Nov 2026", right: 54, unsure: 0, wrong: 6 },
-  { model: "Gemini 3.8 Flash", where: "Kaggle, hosted · Dec 2026", right: 49, unsure: 6, wrong: 5 },
-  { model: "Gemma 4 31B (4-bit MLX)", where: "Laptop · Dec 2026", right: 48, unsure: 3, wrong: 9 },
-  { model: "Qwen3 30B-A3B", where: "Laptop, Ollama · Dec 2026", right: 44, unsure: 4, wrong: 12 },
-  { model: "gemma-4-31B-it", where: "Hosted · Nov 2026", right: 43, unsure: 9, wrong: 8 },
-  { model: "Qwen3.8-27B", where: "Hosted · Nov 2026", right: 41, unsure: 5, wrong: 14 },
-  { model: "Qwen3.5 4B", where: "Laptop, Ollama · Dec 2026", right: 41, unsure: 7, wrong: 12 },
-  { model: "gpt-oss-120b", where: "Hosted · Nov 2026", right: 39, unsure: 10, wrong: 11 },
-  { model: "Llama-3.3-70B-Instruct", where: "Hosted · Nov 2026", right: 31, unsure: 23, wrong: 6 },
-  { model: "GPT-6.2 Sol", where: "Kaggle, hosted · Dec 2026", right: 51, unsure: 7, wrong: 2 },
-  { model: "Gemini 3.5 Flash-Lite", where: "Kaggle, hosted · Dec 2026", right: 51, unsure: 1, wrong: 8 },
-  { model: "Claude Opus 5.5", where: "Kaggle, hosted · Dec 2026", right: 48, unsure: 10, wrong: 2 },
-  { model: "gemma-4-31b-it", where: "Kaggle, hosted · Dec 2026", right: 47, unsure: 5, wrong: 8 },
-  { model: "Gemini 4 Argon", where: "Kaggle, hosted · Dec 2026", right: 46, unsure: 11, wrong: 3 },
-  { model: "Claude Sonnet 5.5", where: "Kaggle, hosted · Dec 2026", right: 45, unsure: 11, wrong: 4 },
-  { model: "Grok 4.7", where: "Kaggle, hosted · Dec 2026", right: 44, unsure: 13, wrong: 3 },
-  { model: "Claude Haiku 5.5", where: "Kaggle, hosted · Dec 2026", right: 37, unsure: 21, wrong: 2 },
-  { model: "gpt-oss-120b", where: "Kaggle, hosted · Dec 2026", right: 36, unsure: 18, wrong: 6 },
-  { model: "GPT-5.4 nano", where: "Kaggle, hosted · Dec 2026", right: 24, unsure: 33, wrong: 3 },
-];
+// One board per question. In each entry, right + unsure + wrong = 60.
+const TASKS = {
+  custody: {
+    about: "Does the company hold your funds, or do you? The sample leans towards wallet-and-card apps on purpose, which is where models go wrong.",
+    link: "https://www.kaggle.com/benchmarks/tasks/neobankbeat/who-holds-your-money",
+    results: [
+    { model: "DeepSeek-V4.1-Flash", where: "Hosted · Nov 2026", right: 54, unsure: 0, wrong: 6 },
+    { model: "Gemini 3.8 Flash", where: "Kaggle, hosted · Dec 2026", right: 49, unsure: 6, wrong: 5 },
+    { model: "Gemma 4 31B (4-bit MLX)", where: "Laptop · Dec 2026", right: 48, unsure: 3, wrong: 9 },
+    { model: "Qwen3 30B-A3B", where: "Laptop, Ollama · Dec 2026", right: 44, unsure: 4, wrong: 12 },
+    { model: "gemma-4-31B-it", where: "Hosted · Nov 2026", right: 43, unsure: 9, wrong: 8 },
+    { model: "Qwen3.8-27B", where: "Hosted · Nov 2026", right: 41, unsure: 5, wrong: 14 },
+    { model: "Qwen3.5 4B", where: "Laptop, Ollama · Dec 2026", right: 41, unsure: 7, wrong: 12 },
+    { model: "gpt-oss-120b", where: "Hosted · Nov 2026", right: 39, unsure: 10, wrong: 11 },
+    { model: "Llama-3.3-70B-Instruct", where: "Hosted · Nov 2026", right: 31, unsure: 23, wrong: 6 },
+    { model: "GPT-6.2 Sol", where: "Kaggle, hosted · Dec 2026", right: 51, unsure: 7, wrong: 2 },
+    { model: "Gemini 3.5 Flash-Lite", where: "Kaggle, hosted · Dec 2026", right: 51, unsure: 1, wrong: 8 },
+    { model: "Claude Opus 5.5", where: "Kaggle, hosted · Dec 2026", right: 48, unsure: 10, wrong: 2 },
+    { model: "gemma-4-31b-it", where: "Kaggle, hosted · Dec 2026", right: 47, unsure: 5, wrong: 8 },
+    { model: "Gemini 4 Argon", where: "Kaggle, hosted · Dec 2026", right: 46, unsure: 11, wrong: 3 },
+    { model: "Claude Sonnet 5.5", where: "Kaggle, hosted · Dec 2026", right: 45, unsure: 11, wrong: 4 },
+    { model: "Grok 4.7", where: "Kaggle, hosted · Dec 2026", right: 44, unsure: 13, wrong: 3 },
+    { model: "Claude Haiku 5.5", where: "Kaggle, hosted · Dec 2026", right: 37, unsure: 21, wrong: 2 },
+    { model: "gpt-oss-120b", where: "Kaggle, hosted · Dec 2026", right: 36, unsure: 18, wrong: 6 },
+    { model: "GPT-5.4 nano", where: "Kaggle, hosted · Dec 2026", right: 24, unsure: 33, wrong: 3 },
+  ],
+  },
+  bank: {
+    about: "Is it a licensed bank, or does it rely on a partner bank or another licence? Half the sample is banks. Weaker models tend to say a neobank is never a bank.",
+    link: "https://www.kaggle.com/benchmarks/tasks/neobankbeat/is-it-a-bank",
+    results: [
+    { model: "Gemini 3.8 Flash", where: "Kaggle, hosted · Dec 2026", right: 58, unsure: 0, wrong: 2 },
+    { model: "GPT-6.2 Sol", where: "Kaggle, hosted · Dec 2026", right: 56, unsure: 3, wrong: 1 },
+    { model: "Claude Sonnet 5.5", where: "Kaggle, hosted · Dec 2026", right: 55, unsure: 4, wrong: 1 },
+    { model: "gemma-4-31b-it", where: "Kaggle, hosted · Dec 2026", right: 55, unsure: 0, wrong: 5 },
+    { model: "Gemini 3.5 Flash-Lite", where: "Kaggle, hosted · Dec 2026", right: 55, unsure: 0, wrong: 5 },
+    { model: "Grok 4.7", where: "Kaggle, hosted · Dec 2026", right: 54, unsure: 5, wrong: 1 },
+    { model: "Gemini 4 Argon", where: "Kaggle, hosted · Dec 2026", right: 54, unsure: 6, wrong: 0 },
+    { model: "Claude Opus 5.5", where: "Kaggle, hosted · Dec 2026", right: 53, unsure: 5, wrong: 2 },
+    { model: "Qwen3 30B-A3B", where: "Laptop, Ollama · Dec 2026", right: 43, unsure: 0, wrong: 17 },
+    { model: "Claude Haiku 5.5", where: "Kaggle, hosted · Dec 2026", right: 41, unsure: 18, wrong: 1 },
+    { model: "gpt-oss-120b", where: "Kaggle, hosted · Dec 2026", right: 39, unsure: 12, wrong: 9 },
+    { model: "GPT-5.4 nano", where: "Kaggle, hosted · Dec 2026", right: 28, unsure: 30, wrong: 2 },
+    ],
+  },
+  hq: {
+    about: "Which country is it headquartered in? Answered as a country code. Models know the famous names and guess on the rest, sometimes from the name alone.",
+    link: "https://www.kaggle.com/benchmarks/tasks/neobankbeat/where-is-it-based",
+    results: [
+    { model: "GPT-6.2 Sol", where: "Kaggle, hosted · Dec 2026", right: 48, unsure: 2, wrong: 10 },
+    { model: "Claude Opus 5.5", where: "Kaggle, hosted · Dec 2026", right: 45, unsure: 6, wrong: 9 },
+    { model: "Gemini 3.5 Flash-Lite", where: "Kaggle, hosted · Dec 2026", right: 45, unsure: 0, wrong: 15 },
+    { model: "Grok 4.7", where: "Kaggle, hosted · Dec 2026", right: 44, unsure: 8, wrong: 8 },
+    { model: "Gemini 4 Argon", where: "Kaggle, hosted · Dec 2026", right: 44, unsure: 6, wrong: 10 },
+    { model: "Gemini 3.8 Flash", where: "Kaggle, hosted · Dec 2026", right: 43, unsure: 4, wrong: 13 },
+    { model: "Claude Sonnet 5.5", where: "Kaggle, hosted · Dec 2026", right: 40, unsure: 8, wrong: 12 },
+    { model: "gemma-4-31b-it", where: "Kaggle, hosted · Dec 2026", right: 36, unsure: 12, wrong: 12 },
+    { model: "Claude Haiku 5.5", where: "Kaggle, hosted · Dec 2026", right: 34, unsure: 17, wrong: 9 },
+    { model: "Qwen3 30B-A3B", where: "Laptop, Ollama · Dec 2026", right: 32, unsure: 4, wrong: 24 },
+    { model: "gpt-oss-120b", where: "Kaggle, hosted · Dec 2026", right: 27, unsure: 20, wrong: 13 },
+    { model: "GPT-5.4 nano", where: "Kaggle, hosted · Dec 2026", right: 26, unsure: 23, wrong: 11 },
+    ],
+  },
+};
 const pct = (n, t) => Math.round((n / t) * 100) + "%";
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const rows = [...RESULTS].sort((a, b) => b.right - a.right || a.wrong - b.wrong);
-document.getElementById("rows").innerHTML = rows.map((r, i) => {
+function show(key) {
+  const task = TASKS[key] || TASKS.custody;
+  document.getElementById("about").textContent = task.about;
+  document.getElementById("tasklink").href = task.link;
+  document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-pressed", String(TASKS[b.dataset.task] === task)));
+  const rows = [...task.results].sort((a, b) => b.right - a.right || a.wrong - b.wrong);
+  document.getElementById("rows").innerHTML = rows.map((r, i) => {
   const t = r.right + r.unsure + r.wrong;
   const seg = (k, label) => r[k] ? `<i style="--c:var(--${k});flex:${r[k]} 0 0" data-tip="${esc(r.model)}: ${label} ${r[k]} of ${t} (${pct(r[k], t)})"></i>` : "";
   return `<tr>
@@ -136,7 +198,14 @@ document.getElementById("rows").innerHTML = rows.map((r, i) => {
     <td><div class="bar" role="img" aria-label="${r.right} right, ${r.unsure} unsure, ${r.wrong} wrong">${seg("right", "right")}${seg("unsure", "unsure")}${seg("wrong", "wrong")}</div></td>
     <td class="n">${pct(r.right, t)}</td><td class="n">${pct(r.unsure, t)}</td><td class="n">${pct(r.wrong, t)}</td>
   </tr>`;
-}).join("");
+  }).join("");
+}
+document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => {
+  // the address is only a convenience for sharing a board; some embeds do not allow changing it
+  try { history.replaceState(null, "", "#" + b.dataset.task); } catch (e) {}
+  show(b.dataset.task);
+}));
+show(location.hash.slice(1));
 const tip = document.getElementById("tip");
 document.addEventListener("mousemove", (e) => {
   const s = e.target.closest("[data-tip]");
