@@ -56,6 +56,9 @@ const plainOf = subj => (PLAIN.find(([re]) => re.test(subj)) || [])[1] || humani
    whole language). The dataset section below is generated; this list is
    maintained by hand. Newest first; dates are the ship (merge) date. */
 const RELEASES = [
+  { date: '2026-12-08', tag: 'new', title: 'The model test, now three questions and eleven hosted models',
+    body: 'The post on what AI models know about neobanks gains a section on the two new questions. Across eleven hosted models, the closed ones included, 83% of answers were right on whether a neobank is a licensed bank, 72% on who holds the money and 65% on which country it is based in, where nearly one answer in five named the wrong country. The best model got 86% of all three right. Every score is on the leaderboard.',
+    links: [['/blog/ai-models-who-holds-your-money/', 'the post'], ['https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard', 'the leaderboard'], ['https://www.kaggle.com/benchmarks/neobankbeat/neobank-facts', 'the benchmark']] },
   { date: '2026-12-07', tag: 'new', title: 'Two more Kaggle tasks: is it a bank, and where is it based',
     body: 'The custody question now has company. Two new public Kaggle Benchmarks tasks ask a model, from memory, whether each of 60 neobanks is a licensed bank and which country each of another 60 is based in, with the directory as the answer key. On the first run a hosted model got 58 and 43 of 60 right; an open model on a laptop got 43 and 32, and every one of its 17 mistakes on the bank question was a real licensed bank called "not a bank". All three tasks sit in one public benchmark, Neobank facts.',
     links: [['https://www.kaggle.com/benchmarks/neobankbeat/neobank-facts', 'the benchmark'], ['https://www.kaggle.com/benchmarks/tasks/neobankbeat/is-it-a-bank', 'is it a bank'], ['https://www.kaggle.com/benchmarks/tasks/neobankbeat/where-is-it-based', 'where is it based']] },
