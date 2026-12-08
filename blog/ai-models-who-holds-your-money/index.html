@@ -28,7 +28,7 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-E3KE01L5DL"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());(function(){var s=screen.width+"x"+screen.height,go=function(){gtag("config","G-E3KE01L5DL")};if(navigator.webdriver||/^(800x600|1280x1200|1366x1366|1280x1600|1024x1024)$/.test(s))return;if(s=="1920x1080"&&/Linux/.test(navigator.platform)&&!/Android/.test(navigator.userAgent)&&!document.referrer){var e=["pointermove","keydown","wheel","touchstart"],h=function(){e.forEach(function(n){removeEventListener(n,h,true)});go()};e.forEach(function(n){addEventListener(n,h,true)});return}go()})()</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","headline":"We asked five AI models who holds your money. One answer in seven was confidently wrong.","description":"From memory the models were wrong 2% of the time for traditional neobanks and 34% for web3-native apps. With one row of our data in the prompt: 285 of 285 right.","datePublished":"2026-12-07","dateModified":"2026-12-07","author":{"@type":"Person","name":"Francesco Andreoli","url":"https://www.francesco-andreoli.com"},"publisher":{"@type":"Organization","name":"neobankbeat","url":"https://www.neobankbeat.com"},"image":"https://www.neobankbeat.com/og/blog/ai-models-who-holds-your-money.png","mainEntityOfPage":"https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/","isPartOf":{"@type":"Blog","@id":"https://www.neobankbeat.com/blog/#blog"},"about":{"@type":"Dataset","@id":"https://www.neobankbeat.com/data/#dataset"}}
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"We asked five AI models who holds your money. One answer in seven was confidently wrong.","description":"From memory the models were wrong 2% of the time for traditional neobanks and 34% for web3-native apps. With one row of our data in the prompt: 285 of 285 right.","datePublished":"2026-12-07","dateModified":"2026-12-08","author":{"@type":"Person","name":"Francesco Andreoli","url":"https://www.francesco-andreoli.com"},"publisher":{"@type":"Organization","name":"neobankbeat","url":"https://www.neobankbeat.com"},"image":"https://www.neobankbeat.com/og/blog/ai-models-who-holds-your-money.png","mainEntityOfPage":"https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/","isPartOf":{"@type":"Blog","@id":"https://www.neobankbeat.com/blog/#blog"},"about":{"@type":"Dataset","@id":"https://www.neobankbeat.com/data/#dataset"}}
 </script>
 <style>.asof{font-family:var(--mono);font-size:11.5px;line-height:1.7;color:var(--dim);border-left:2px solid var(--line);padding:2px 0 2px 12px;margin:18px 0}.asof b{color:var(--muted);font-weight:600}.asof a{color:var(--accent)}</style>
 
@@ -101,7 +101,7 @@
 <article>
   <div class="eyebrow">ai and your money</div>
   <h1>We asked five AI models who holds your money. <em>One answer in seven was confidently wrong.</em></h1>
-  <p class="meta"><b>December 7, 2026</b> · 5 min read · <a href="/blog/">← all posts</a> · <a href="/data/">the dataset</a></p>
+  <p class="meta"><b>December 7, 2026</b> · updated December 8 · 6 min read · <a href="/blog/">← all posts</a> · <a href="/data/">the dataset</a></p>
 
   <p>People now ask a chatbot before they open an account. So we asked five open AI models the question that matters most about a money app: <b>does the company hold your money, or do you?</b> We asked it about 60 of the 398 neobanks we track, and marked every answer against our own records.</p>
 
@@ -167,6 +167,34 @@
   </table>
   <p>The smallest model was the slowest and the least accurate. It wrote about 2,500 tokens of reasoning for each one-line answer, six times more than the others. The best laptop score, from Gemma, took 28 minutes at 12 tokens a second, against more than 70 for the two Qwen models, and about as much electricity as a phone charge and a half.</p>
   <p class="nbnote" style="font-size:12px">Laptop runs on 7 December 2026, one run each, against the 60 neobanks of the original sample and the current dataset. Energy is the whole machine's power draw over the run, screen included, sampled every two seconds; at €0.30 per kWh the largest figure is 0.8 euro cents. The hosted cost came out of Kaggle's free allowance. Each runtime used its own default sampling settings, so these are not strictly comparable with the first run, which fixed temperature at 0. A fourth laptop model, Qwen4 35B, was too slow on this machine to finish.</p>
+
+  <h2>Added later: two more questions, eleven hosted models</h2>
+  <p>Custody is one fact. We added two more, each as a public Kaggle task with our directory as the answer key. <a href="https://www.kaggle.com/benchmarks/tasks/neobankbeat/is-it-a-bank" target="_blank" rel="noopener">Is it a bank ↗</a> asks whether the product comes from an institution that holds a banking licence itself. <a href="https://www.kaggle.com/benchmarks/tasks/neobankbeat/where-is-it-based" target="_blank" rel="noopener">Where is it based ↗</a> asks for the country of the head office. Each covers 60 neobanks, answered from memory. The three tasks sit in one benchmark, <a href="https://www.kaggle.com/benchmarks/neobankbeat/neobank-facts" target="_blank" rel="noopener">Neobank facts ↗</a>, and we ran all of them on eleven hosted models, this time including the closed ones most people use.</p>
+  <table>
+    <tr><th scope="col">Model, share right</th><th scope="col">Who holds it</th><th scope="col">Is it a bank</th><th scope="col">Where is it based</th><th scope="col">All three</th></tr>
+    <tr><td>GPT-6.2 Sol</td><td>85%</td><td>93%</td><td>80%</td><td>86%</td></tr>
+    <tr><td>Gemini 3.5 Flash-Lite</td><td>85%</td><td>92%</td><td>75%</td><td>84%</td></tr>
+    <tr><td>Gemini 3.8 Flash</td><td>82%</td><td>97%</td><td>72%</td><td>83%</td></tr>
+    <tr><td>Claude Opus 5.5</td><td>80%</td><td>88%</td><td>75%</td><td>81%</td></tr>
+    <tr><td>Gemini 4 Argon</td><td>77%</td><td>90%</td><td>73%</td><td>80%</td></tr>
+    <tr><td>Grok 4.7</td><td>73%</td><td>90%</td><td>73%</td><td>79%</td></tr>
+    <tr><td>Claude Sonnet 5.5</td><td>75%</td><td>92%</td><td>67%</td><td>78%</td></tr>
+    <tr><td>gemma-4-31b-it</td><td>78%</td><td>92%</td><td>60%</td><td>77%</td></tr>
+    <tr><td>Claude Haiku 5.5</td><td>62%</td><td>68%</td><td>57%</td><td>62%</td></tr>
+    <tr><td>gpt-oss-120b</td><td>60%</td><td>65%</td><td>45%</td><td>57%</td></tr>
+    <tr><td>GPT-5.4 nano</td><td>40%</td><td>47%</td><td>43%</td><td>43%</td></tr>
+  </table>
+  <p>Across the eleven models, the split by question:</p>
+  <table>
+    <tr><th scope="col">Question</th><th scope="col">Right</th><th scope="col">Wrong</th><th scope="col">Unsure</th></tr>
+    <tr><td>Is it a bank</td><td>83%</td><td>4%</td><td>13%</td></tr>
+    <tr><td>Who holds your money</td><td>72%</td><td>7%</td><td>21%</td></tr>
+    <tr><td>Where is it based</td><td>65%</td><td><b>18%</b></td><td>16%</td></tr>
+  </table>
+  <p>The bank question is the easy one: only 4% of answers were wrong. The country is the hard one. Nearly one answer in five named the wrong country with no hedge, and no model got more than 80% right.</p>
+  <p>The models fail in two different ways. The small ones say "I don't know": GPT-5.4 nano declined about half of every task. Gemini 3.5 Flash-Lite almost never declines, so it ranks second overall and also gave the most wrong countries of any hosted model, 15 of 60. Which is better depends on whether anyone checks the answer.</p>
+  <p>One laptop model, Qwen3 30B-A3B, took the two new tasks as well: 72% on the bank question and 53% on the country. All 17 of its mistakes on the bank question went the same way, a licensed bank called "not a bank". Every score, with the right, wrong and unsure counts, is on the <a href="https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard" target="_blank" rel="noopener">leaderboard ↗</a>.</p>
+  <p class="nbnote" style="font-size:12px">Hosted runs on 7 December 2026 through Kaggle Benchmarks, one run each, on Kaggle's free allowance and each model's default settings. The three tasks use three different samples of 60, so a model's three scores are not about the same neobanks. "Right" means the answer agrees with our record; a company registered in one country and run from another has one country in our data.</p>
 
   <h2>What to do with this</h2>
   <p>If you ask an AI about a money app, ask it where the answer comes from, and treat the newest and most crypto-flavoured apps with the most suspicion. Then check the one line that matters. Every profile here states custody at the top, with the licence behind it, and the <a href="/regulation/self-custodial-neobanks/">self-custodial apps</a> are listed on one page.</p>
