@@ -112,7 +112,7 @@
 
   <h2>How to read this</h2>
   <p>"Right" means the answer agrees with the <a href="https://huggingface.co/datasets/neobankbeat/neobanks">neobankbeat dataset</a>, which is built from regulator registers and the companies' own terms. Each question has its own fixed sample of 60, chosen to test the question and not to mirror the directory, so these are not scores for all neobanks.</p>
-  <p>On the custody board, two batches are not strictly comparable. The November run used hosted models at temperature 0. The December runs, on all three boards, used the Kaggle Benchmarks tasks with each runtime's default settings; the laptop rows ran offline on a MacBook Pro.</p>
+  <p>On the custody board, two batches are not strictly comparable. The November run used hosted models at temperature 0. The December runs, on all three boards, used the Kaggle Benchmarks tasks with each runtime's default settings; the laptop rows ran offline on a MacBook Pro, and the Hugging Face rows ran the same task files through Hugging Face Inference Providers.</p>
   <p class="note">Made by <a href="https://huggingface.co/andreolf">Francesco Andreoli</a> for <a href="https://www.neobankbeat.com/">neobankbeat</a>. Data and code are MIT-licensed.</p>
 </main>
 <div id="tip" role="status"></div>
@@ -142,6 +142,12 @@ const TASKS = {
     { model: "Claude Haiku 5.5", where: "Kaggle, hosted · Dec 2026", right: 37, unsure: 21, wrong: 2 },
     { model: "gpt-oss-120b", where: "Kaggle, hosted · Dec 2026", right: 36, unsure: 18, wrong: 6 },
     { model: "GPT-5.4 nano", where: "Kaggle, hosted · Dec 2026", right: 24, unsure: 33, wrong: 3 },
+    { model: "GPT-6.2 Astra", where: "Kaggle, hosted · Dec 2026", right: 52, unsure: 6, wrong: 2 },
+    { model: "Gemini 4 Neon", where: "Kaggle, hosted · Dec 2026", right: 50, unsure: 8, wrong: 2 },
+    { model: "Gemini 4 Hydrogen", where: "Kaggle, hosted · Dec 2026", right: 45, unsure: 14, wrong: 1 },
+    { model: "Amazon Ergo", where: "Hugging Face, hosted · Dec 2026", right: 41, unsure: 18, wrong: 1 },
+    { model: "Qwen4 35B-A3B", where: "Hugging Face, hosted · Dec 2026", right: 37, unsure: 21, wrong: 2 },
+    { model: "Inkling 2 Mini", where: "Hugging Face, hosted · Dec 2026", right: 16, unsure: 44, wrong: 0 },
   ],
   },
   bank: {
@@ -160,6 +166,12 @@ const TASKS = {
     { model: "Claude Haiku 5.5", where: "Kaggle, hosted · Dec 2026", right: 41, unsure: 18, wrong: 1 },
     { model: "gpt-oss-120b", where: "Kaggle, hosted · Dec 2026", right: 39, unsure: 12, wrong: 9 },
     { model: "GPT-5.4 nano", where: "Kaggle, hosted · Dec 2026", right: 28, unsure: 30, wrong: 2 },
+    { model: "GPT-6.2 Astra", where: "Kaggle, hosted · Dec 2026", right: 56, unsure: 3, wrong: 1 },
+    { model: "Gemini 4 Neon", where: "Kaggle, hosted · Dec 2026", right: 55, unsure: 4, wrong: 1 },
+    { model: "Gemini 4 Hydrogen", where: "Kaggle, hosted · Dec 2026", right: 54, unsure: 4, wrong: 2 },
+    { model: "Amazon Ergo", where: "Hugging Face, hosted · Dec 2026", right: 53, unsure: 6, wrong: 1 },
+    { model: "Qwen4 35B-A3B", where: "Hugging Face, hosted · Dec 2026", right: 46, unsure: 11, wrong: 3 },
+    { model: "Inkling 2 Mini", where: "Hugging Face, hosted · Dec 2026", right: 22, unsure: 36, wrong: 2 },
     ],
   },
   hq: {
@@ -178,6 +190,12 @@ const TASKS = {
     { model: "Qwen3 30B-A3B", where: "Laptop, Ollama · Dec 2026", right: 32, unsure: 4, wrong: 24 },
     { model: "gpt-oss-120b", where: "Kaggle, hosted · Dec 2026", right: 27, unsure: 20, wrong: 13 },
     { model: "GPT-5.4 nano", where: "Kaggle, hosted · Dec 2026", right: 26, unsure: 23, wrong: 11 },
+    { model: "GPT-6.2 Astra", where: "Kaggle, hosted · Dec 2026", right: 46, unsure: 4, wrong: 10 },
+    { model: "Gemini 4 Neon", where: "Kaggle, hosted · Dec 2026", right: 44, unsure: 11, wrong: 5 },
+    { model: "Gemini 4 Hydrogen", where: "Kaggle, hosted · Dec 2026", right: 43, unsure: 15, wrong: 2 },
+    { model: "Amazon Ergo", where: "Hugging Face, hosted · Dec 2026", right: 42, unsure: 14, wrong: 4 },
+    { model: "Qwen4 35B-A3B", where: "Hugging Face, hosted · Dec 2026", right: 37, unsure: 18, wrong: 5 },
+    { model: "Inkling 2 Mini", where: "Hugging Face, hosted · Dec 2026", right: 21, unsure: 38, wrong: 1 },
     ],
   },
 };
