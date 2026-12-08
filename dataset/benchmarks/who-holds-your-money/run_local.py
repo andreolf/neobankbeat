@@ -25,6 +25,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("model")
 ap.add_argument("--base", default="http://localhost:11434/v1", help="OpenAI-style base URL of the local server")
 ap.add_argument("--csv", default=str(ROOT / "dataset" / ".staging" / "entities.csv"))
+ap.add_argument("--task", default=str(HERE / "task.py"), help="task file to run; the sibling folders hold the other tasks")
 args = ap.parse_args()
 
 
@@ -62,7 +63,7 @@ os.environ.update({
     "LLMS_AVAILABLE": args.model,
     "ENTITIES_CSV": args.csv,
 })
-runpy.run_path(str(HERE / "task.py"), run_name="__main__")
+runpy.run_path(args.task, run_name="__main__")
 
 for f in sorted(pathlib.Path.cwd().glob("*.run.json"), key=lambda p: p.stat().st_mtime)[-1:]:
     print(args.model, json.load(open(f))["results"])
