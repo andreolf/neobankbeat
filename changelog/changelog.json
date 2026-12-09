@@ -1,7 +1,20 @@
 {
- "generated": "2026-11-25",
+ "generated": "2026-12-09",
  "total": 398,
  "releases": [
+  {
+   "date": "2026-12-09",
+   "tag": "fix",
+   "title": "Five records corrected after the model test flagged them",
+   "body": "In the model test, most models disagreed with our record on five neobanks. We checked each against the company's own pages and the models were right. UR is not a licensed bank: it runs on a Swiss fintech licence and is based in Zurich. Fiat24, the same company, holds customers' deposits itself, so it is custodial. Félix is based in Miami, not Mexico City. Peanut is run by a London company, not one in Zug. Yellow Card is a US company, not a Nigerian one; recent press puts its head office in Atlanta. The published model scores were marked against the old records and have not been re-marked yet.",
+   "links": [
+    "/n/ur/",
+    "/n/fiat24/",
+    "/n/felix/",
+    "/n/peanut/",
+    "/n/yellow-card/"
+   ]
+  },
   {
    "date": "2026-12-09",
    "tag": "new",
@@ -443,6 +456,21 @@
   }
  ],
  "entries": [
+  {
+   "date": "2026-12-09",
+   "summary": "Fix(data): correct five records the model test disputed.",
+   "subject": "fix(data): correct five records the model test disputed",
+   "total": 398,
+   "added": [],
+   "removed": [],
+   "updated": [
+    "UR",
+    "Félix",
+    "Yellow Card",
+    "Peanut",
+    "Fiat24"
+   ]
+  },
   {
    "date": "2026-11-25",
    "summary": "Correct six entries whose custody or licence type contradicted their own record.",
