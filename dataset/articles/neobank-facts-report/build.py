@@ -102,6 +102,9 @@ for (t, nb), d in grid.items():
         hard.append((w, nb, LABEL[t].lower(), sum(v == "right" for v in d.values())))
 hard.sort(reverse=True)
 hard_txt = "; ".join(f"{nb} ({task}: {w} wrong, {r} right)" for w, nb, task, r in hard)
+worst = max(sum(v == "wrong" for v in d.values()) for d in grid.values())
+hard_now = (f"The questions still answered against the record by most models are {hard_txt}." if hard else
+            f"No question now has more than {worst} of the {len(models)} models answering against the record.")
 
 q3 = counts([r for r in laptop if r["model"] == "qwen330b-a3b"])
 q4 = (per["Qwen_Qwen4-35B-A3B"]["R"], per["Qwen_Qwen4-35B-A3B"]["U"], per["Qwen_Qwen4-35B-A3B"]["W"])
@@ -142,14 +145,14 @@ a {{ color: #111; }}
 </style></head><body>
 
 <h1>Neobank Facts: do language models know who holds your money?</h1>
-<p class="by">Francesco Andreoli · neobankbeat.com · Technical report, 9 December 2026 · not peer reviewed · DOI <a href="https://doi.org/10.5281/zenodo.25019581">10.5281/zenodo.25019581</a></p>
+<p class="by">Francesco Andreoli · neobankbeat.com · Technical report, version 2, 9 December 2026 · not peer reviewed · version 1: DOI <a href="https://doi.org/10.5281/zenodo.25019581">10.5281/zenodo.25019581</a></p>
 
 <p class="abs"><b>Abstract.</b> People ask chat assistants about money apps before opening an account. We test what
 {len(models)} hosted language models recall, without search, about three facts that matter for a neobank customer: who
 holds the funds, whether the provider is a licensed bank, and which country it is based in. Each question is closed, covers
-60 neobanks and is marked against an open, hand-maintained directory. Across {N:,} answers, {pct(R, N)} agree with the
+60 neobanks (59 for the licence question) and is marked against an open, hand-maintained directory. Across {N:,} answers, {pct(R, N)} agree with the
 record, {pct(U, N)} are "I don't know" and {pct(W, N)} are wrong with no hedge. Models with similar scores differ sharply
-in how they miss: the least cautious model is wrong {lite["W"]} times in 180 and the most cautious {low["W"]} times. Using
+in how they miss: the least cautious model is wrong {lite["W"]} times in 179 and the most cautious {low["W"]} times. Using
 the other models as a proxy for difficulty, we find that most models decline on questions the others also miss, while three
 decline about as often on easy questions as on hard ones. An earlier run found that putting the record in the prompt removed
 every error. All task code, answers and run files are public.</p>
@@ -168,7 +171,8 @@ a single accuracy figure hides.</p>
 <h2>2. Tasks and data</h2>
 <p>The answer key is the neobankbeat directory, an MIT-licensed dataset of 398 neobanks verified as active, each with a
 custody type, a regulation type and a head-office location. We define three tasks, each a fixed list of 60 neobanks. The
-three lists are different, so a model's three scores are not about the same companies.</p>
+three lists are different, so a model's three scores are not about the same companies. One neobank on the licence list, UR, was
+corrected after the runs to a licence type outside that task's two labels and is no longer scored, which leaves 59.</p>
 <p><b>Who holds the money.</b> The model picks <code>CUSTODIAL</code> (the company or a partner institution holds the
 funds), <code>SELF_CUSTODIAL</code> (the user holds the keys, split-key wallets included) or <code>UNKNOWN</code>. This list
 has 25 traditional, 15 hybrid and 15 crypto-native neobanks drawn at random, plus five hard cases added on purpose.
@@ -186,25 +190,25 @@ Providers. Every model ran once, at its default settings, on 7 and 8 December 20
 <tr><th>Question</th><th>Answers</th><th>Right</th><th>Unsure</th><th>Wrong</th><th>All {len(models)} models right</th><th>4 or fewer right</th></tr>
 {table2}
 </table>
-<p class="cap">Table 1. Outcomes by question across {len(models)} hosted models. The last two columns count neobanks, out of 60.</p>
+<p class="cap">Table 1. Outcomes by question across {len(models)} hosted models. The last two columns count neobanks, out of 60 (59 for the licence question).</p>
 <p>The licence question is the easiest and the country question the hardest. Wrong answers are rare on custody and licence
-and about three times as common on country, where a model can name a plausible country for a company it does not know. Each
+and several times as common on country, where a model can name a plausible country for a company it does not know. Each
 task also has a tail of neobanks almost no model gets right.</p>
 
 <table>
 <tr><th>Model</th><th>Money</th><th>Bank</th><th>Country</th><th>Right</th><th>Unsure</th><th>Wrong</th>
-<th>Of 180</th>
+<th>Of 179</th>
 <th>Right when answering</th><th>Others right, declined</th><th>Others right, answered</th><th>Declined, easy</th></tr>
 {table1}
 </table>
-<p class="cap">Table 2. Per-model results. The first three columns are answers right out of 60. Bars:<span class="key"><i style="background:#1f4e79"></i>right<i style="background:#c9ced6"></i>unsure<i style="background:#d9641e"></i>wrong.</span> "Right when answering" is
+<p class="cap">Table 2. Per-model results. The first three columns are answers right out of 60, 59 and 60. Bars:<span class="key"><i style="background:#1f4e79"></i>right<i style="background:#c9ced6"></i>unsure<i style="background:#d9641e"></i>wrong.</span> "Right when answering" is
 right / (right + wrong). "Others right" is the mean share of the other {len(models) - 1} models that answered the same
 question correctly, taken over the questions this model declined and over those it answered. "Declined, easy" counts
 declined questions that at least 80% of the other models got right.</p>
 
 <p><b>Similar scores, different misses.</b> The top five models are within {per[order[0]]["R"] - per[order[4]]["R"]} right
 answers of each other, yet their wrong answers range from {min(per[m]["W"] for m in order[:5])} to
-{max(per[m]["W"] for m in order[:5])}. Gemini 3.5 Flash-Lite declined once in 180 questions and was wrong {lite["W"]} times;
+{max(per[m]["W"] for m in order[:5])}. Gemini 3.5 Flash-Lite declined once in 179 questions and was wrong {lite["W"]} times;
 Gemini 4 Hydrogen declined {hyd["U"]} times and was wrong {hyd["W"]} times. For a reader who will not check the answer, the
 second profile is the safer one, and a ranking by share right puts it lower.</p>
 
@@ -217,21 +221,24 @@ the rate for questions in general. Inkling 2 Mini is the clearest case, with {lo
 easy questions, and {low["prec"]:.0%} right on the {low["R"] + low["W"]} it did answer. Its caution is real but not
 selective. {listing([NAMES[m] for m in order if m not in cal and m not in blanket])} sit between the two groups.</p>
 
-<p><b>Same family, one generation apart.</b> Qwen3 30B-A3B, run quantised on a laptop, got {q3[0]} of 180 right with
+<p><b>Same family, one generation apart.</b> Qwen3 30B-A3B, run quantised on a laptop, got {q3[0]} of 179 right with
 {q3[2]} wrong and {q3[1]} unsure. Qwen4 35B-A3B, on a hosted provider, got {q4[0]} right with {q4[2]} wrong and {q4[1]}
 unsure. The score barely moved; the wrong answers fell by a factor of five. The runtimes differ, so this is a first read,
 not a controlled comparison. On the custody task, where we have both, a 4-bit Gemma 4 31B on the laptop got {g_lap[0]} of
 60 right and the hosted model {g_host[0]}.</p>
 
 <p><b>Grounding.</b> In an earlier run (25 November 2026) five open-weight models answered the custody question for the
-same 60 neobanks twice: from memory, and with the neobank's record pasted into the prompt. From memory 69% of answers were
-right and 15% wrong, rising to 34% wrong for crypto-native apps. With the record, all 285 scored answers were right. The
-figure is 285 because three records were found to be faulty during the run and their grounded answers were dropped.</p>
+same 60 neobanks twice: from memory, and with the neobank's record pasted into the prompt. From memory 71% of answers were
+right and 14% wrong, rising to 29% wrong for crypto-native apps. With the record, all 280 scored answers were right. The
+figure is 280 because four records were found to be faulty, three during the run and one afterwards, and their grounded
+answers were dropped.</p>
 
 <h2>4. Limits</h2>
 <p><b>The key is ours.</b> "Right" means "agrees with the neobankbeat record". The first run exposed six records that
-contradicted their own sources, which we corrected. Some questions here may be in the same state: the neobanks most models
-answered against the record are {hard_txt}. We have not re-checked these. A company registered in one country and run from
+contradicted their own sources, which we corrected. The first version of this report named
+five more where most models answered against the record: Fiat24 (custody), UR (licence), and Félix, Peanut and Yellow Card
+(country). We checked each against the company's own terms or filings, and the record was wrong in all five. This version
+is marked against the corrected key. {hard_now} Other records may still be wrong where the models agree with them. A company registered in one country and run from
 another has a single country in the data.</p>
 <p><b>One run.</b> Each model ran once at default sampling settings, so a gap of a few answers between two models means
 little. With 60 questions, one answer is 1.7 points. <b>Small, uneven samples.</b> The custody list over-represents
@@ -243,11 +250,14 @@ assistants with web search were not tested. <b>The difficulty proxy is relative.
 <p>For this domain, share right is a poor single number. What separates models that are safe to ask from those that are
 not is how often they are wrong without saying so, and whether their refusals track difficulty. Both can be read from a
 three-way outcome on closed questions, with no confidence scores. Handing the model the record removed the errors we could
-measure. We plan to repeat runs to put intervals on these figures, re-check the disputed records and test assistants that
-search.</p>
+measure. We plan to repeat runs to put intervals on these figures and test assistants that search.</p>
+
+<h2>Changes in version 2</h2>
+<p>Five records in the answer key were corrected on 9 December 2026 and every answer was marked again; no model was
+re-run. Version 1 reported 72% right, 20% unsure and 8% wrong across 3,060 answers. The grouping of models by how they decline is unchanged.</p>
 
 <h2>Availability</h2>
-<p class="left">Answers and run files: <a href="https://huggingface.co/datasets/andreolf/neobank-facts-runs">huggingface.co/datasets/andreolf/neobank-facts-runs</a>, DOI <a href="https://doi.org/10.57967/hf/12332">10.57967/hf/12332</a>.
+<p class="left">Answers and run files: <a href="https://huggingface.co/datasets/andreolf/neobank-facts-runs">huggingface.co/datasets/andreolf/neobank-facts-runs</a>, DOI <a href="https://doi.org/10.57967/hf/12332">10.57967/hf/12332</a> (that DOI is the revision behind version 1; the current revision holds the re-marked answers).
 Answer key: <a href="https://huggingface.co/datasets/neobankbeat/neobanks">huggingface.co/datasets/neobankbeat/neobanks</a>.
 Tasks: <a href="https://www.kaggle.com/benchmarks/neobankbeat/neobank-facts">kaggle.com/benchmarks/neobankbeat/neobank-facts</a>.
 Code: <a href="https://github.com/andreolf/neobankbeat">github.com/andreolf/neobankbeat</a>, under
