@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "neobankbeat data API",
-    "version": "2026-11-25",
+    "version": "2026-12-09",
     "summary": "Open dataset of 398 verified-active neobanks plus a live industry job board.",
     "description": "Read-only, unauthenticated JSON endpoints behind the neobankbeat directory (https://www.neobankbeat.com). All data is MIT-licensed and compiled from public sources. No API key, no rate limits beyond CDN defaults. Field semantics are documented at https://www.neobankbeat.com/llms.txt. For an as-of date, read `generated` from /changelog/changelog.json — data.json itself carries no timestamp. Cite as: neobankbeat (2026). Open directory of neobanks worldwide. https://www.neobankbeat.com/ (MIT).",
     "license": {
@@ -133,7 +133,7 @@
                               "string",
                               "null"
                             ],
-                            "description": "How it is authorised. Most common: Licensed bank (139), Partner-bank model (86), Self-custodial software (52), E-money institution (51)."
+                            "description": "How it is authorised. Most common: Licensed bank (138), Partner-bank model (86), Self-custodial software (52), E-money institution (51)."
                           },
                           "license": {
                             "type": [

@@ -56,6 +56,9 @@ const plainOf = subj => (PLAIN.find(([re]) => re.test(subj)) || [])[1] || humani
    whole language). The dataset section below is generated; this list is
    maintained by hand. Newest first; dates are the ship (merge) date. */
 const RELEASES = [
+  { date: '2026-12-09', tag: 'fix', title: 'Five records corrected after the model test flagged them',
+    body: 'In the model test, most models disagreed with our record on five neobanks. We checked each against the company\'s own pages and the models were right. UR is not a licensed bank: it runs on a Swiss fintech licence and is based in Zurich. Fiat24, the same company, holds customers\' deposits itself, so it is custodial. Félix is based in Miami, not Mexico City. Peanut is run by a London company, not one in Zug. Yellow Card is a US company, not a Nigerian one; recent press puts its head office in Atlanta. The published model scores were marked against the old records and have not been re-marked yet.',
+    links: [['/n/ur/', 'UR'], ['/n/fiat24/', 'Fiat24'], ['/n/felix/', 'Félix'], ['/n/peanut/', 'Peanut'], ['/n/yellow-card/', 'Yellow Card']] },
   { date: '2026-12-09', tag: 'new', title: 'A technical report on the model test, with a DOI',
     body: 'The three-question model test is now written up as a short technical report, published on Zenodo. Across 3,060 answers from 17 hosted models, 72% agree with our record, 20% are "I don\'t know" and 8% are wrong with no hedge. The report also looks at where models decline: most do so on questions the other models miss too, and three decline about as often on easy questions as on hard ones. Every answer behind it is public as a Hugging Face dataset with its own DOI. Not peer reviewed; one run per model.',
     links: [['https://doi.org/10.5281/zenodo.25019581', 'the report'], ['https://doi.org/10.57967/hf/12332', 'every answer'], ['https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard', 'the leaderboard']] },

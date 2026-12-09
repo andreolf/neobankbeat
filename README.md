@@ -70,7 +70,7 @@ more numbers from the current dataset:
 |---|---|
 | niche-audience neobanks (women-first, gen z, immigrants, faith-based…) | **140** |
 | with stablecoin support | **125** |
-| licensed banks (charters, digital-bank licenses) | **139** |
+| licensed banks (charters, digital-bank licenses) | **138** |
 | running on a partner bank (BaaS) | **86** |
 | with AI verifiably in production | **67** |
 | verified terms & privacy links (checked, not guessed) | **121** |
