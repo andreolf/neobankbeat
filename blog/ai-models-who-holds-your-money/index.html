@@ -28,7 +28,7 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-E3KE01L5DL"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());(function(){var s=screen.width+"x"+screen.height,go=function(){gtag("config","G-E3KE01L5DL")};if(navigator.webdriver||/^(800x600|1280x1200|1366x1366|1280x1600|1024x1024)$/.test(s))return;if(s=="1920x1080"&&/Linux/.test(navigator.platform)&&!/Android/.test(navigator.userAgent)&&!document.referrer){var e=["pointermove","keydown","wheel","touchstart"],h=function(){e.forEach(function(n){removeEventListener(n,h,true)});go()};e.forEach(function(n){addEventListener(n,h,true)});return}go()})()</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","headline":"We asked five AI models who holds your money. One answer in seven was confidently wrong.","description":"From memory the models were wrong 2% of the time for traditional neobanks and 34% for web3-native apps. With one row of our data in the prompt: 285 of 285 right.","datePublished":"2026-12-07","dateModified":"2026-12-08","author":{"@type":"Person","name":"Francesco Andreoli","url":"https://www.francesco-andreoli.com"},"publisher":{"@type":"Organization","name":"neobankbeat","url":"https://www.neobankbeat.com"},"image":"https://www.neobankbeat.com/og/blog/ai-models-who-holds-your-money.png","mainEntityOfPage":"https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/","isPartOf":{"@type":"Blog","@id":"https://www.neobankbeat.com/blog/#blog"},"about":{"@type":"Dataset","@id":"https://www.neobankbeat.com/data/#dataset"}}
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"We asked five AI models who holds your money. One answer in seven was confidently wrong.","description":"From memory the models were wrong 2% of the time for traditional neobanks and 34% for web3-native apps. With one row of our data in the prompt: 285 of 285 right.","datePublished":"2026-12-07","dateModified":"2026-12-09","author":{"@type":"Person","name":"Francesco Andreoli","url":"https://www.francesco-andreoli.com"},"publisher":{"@type":"Organization","name":"neobankbeat","url":"https://www.neobankbeat.com"},"image":"https://www.neobankbeat.com/og/blog/ai-models-who-holds-your-money.png","mainEntityOfPage":"https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/","isPartOf":{"@type":"Blog","@id":"https://www.neobankbeat.com/blog/#blog"},"about":{"@type":"Dataset","@id":"https://www.neobankbeat.com/data/#dataset"}}
 </script>
 <style>.asof{font-family:var(--mono);font-size:11.5px;line-height:1.7;color:var(--dim);border-left:2px solid var(--line);padding:2px 0 2px 12px;margin:18px 0}.asof b{color:var(--muted);font-weight:600}.asof a{color:var(--accent)}</style>
 
@@ -101,7 +101,7 @@
 <article>
   <div class="eyebrow">ai and your money</div>
   <h1>We asked five AI models who holds your money. <em>One answer in seven was confidently wrong.</em></h1>
-  <p class="meta"><b>December 7, 2026</b> · updated December 8 · 6 min read · <a href="/blog/">← all posts</a> · <a href="/data/">the dataset</a></p>
+  <p class="meta"><b>December 7, 2026</b> · updated December 9 · 7 min read · <a href="/blog/">← all posts</a> · <a href="/data/">the dataset</a></p>
 
   <p>People now ask a chatbot before they open an account. So we asked five open AI models the question that matters most about a money app: <b>does the company hold your money, or do you?</b> We asked it about 60 of the 398 neobanks we track, and marked every answer against our own records.</p>
 
@@ -195,6 +195,22 @@
   <p>The models fail in two different ways. The small ones say "I don't know": GPT-5.4 nano declined about half of every task. Gemini 3.5 Flash-Lite almost never declines, so it ranks second overall and also gave the most wrong countries of any hosted model, 15 of 60. Which is better depends on whether anyone checks the answer.</p>
   <p>One laptop model, Qwen3 30B-A3B, took the two new tasks as well: 72% on the bank question and 53% on the country. All 17 of its mistakes on the bank question went the same way, a licensed bank called "not a bank". Every score, with the right, wrong and unsure counts, is on the <a href="https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard" target="_blank" rel="noopener">leaderboard ↗</a>.</p>
   <p class="nbnote" style="font-size:12px">Hosted runs on 7 December 2026 through Kaggle Benchmarks, one run each, on Kaggle's free allowance and each model's default settings. The three tasks use three different samples of 60, so a model's three scores are not about the same neobanks. "Right" means the answer agrees with our record; a company registered in one country and run from another has one country in our data.</p>
+
+  <h2>Added later: six more models, and Qwen4 against Qwen3</h2>
+  <p>A day later we ran the same three tasks on six more models. Three are hosted on Kaggle. The other three are not, so they took the same task files through Hugging Face Inference Providers.</p>
+  <table>
+    <tr><th scope="col">Model, share right</th><th scope="col">Who holds it</th><th scope="col">Is it a bank</th><th scope="col">Where is it based</th><th scope="col">All three</th><th scope="col">Wrong, of 180</th></tr>
+    <tr><td>GPT-6.2 Astra</td><td>87%</td><td>93%</td><td>77%</td><td>86%</td><td>13</td></tr>
+    <tr><td>Gemini 4 Neon</td><td>83%</td><td>92%</td><td>73%</td><td>83%</td><td>8</td></tr>
+    <tr><td>Gemini 4 Hydrogen</td><td>75%</td><td>90%</td><td>72%</td><td>79%</td><td>5</td></tr>
+    <tr><td>Amazon Ergo</td><td>68%</td><td>88%</td><td>70%</td><td>76%</td><td>6</td></tr>
+    <tr><td>Qwen4 35B-A3B</td><td>62%</td><td>77%</td><td>62%</td><td>67%</td><td>10</td></tr>
+    <tr><td>Inkling 2 Mini</td><td>27%</td><td>37%</td><td>35%</td><td>33%</td><td>3</td></tr>
+  </table>
+  <p>The top of the board did not move. GPT-6.2 Astra got 154 of 180 answers right, one fewer than GPT-6.2 Sol. Ten of its 13 wrong answers were countries.</p>
+  <p>Qwen4 35B-A3B got 120 of 180 right. Qwen3 30B-A3B, the laptop model above, got 119. The score is the same and the misses are not: Qwen3 gave 53 wrong answers with no hedge, Qwen4 gave 10 and said "I don't know" 50 times. If nobody checks the answer, that is the difference that matters. It is a first read, not a clean comparison: Qwen3 ran quantised on a laptop and Qwen4 on a hosted provider.</p>
+  <p>Inkling 2 Mini sits at the far end of the same trade. It said "I don't know" to 118 of 180 questions and was wrong three times. A third of its answers were right, and almost none of what it did say was false.</p>
+  <p class="nbnote" style="font-size:12px">Runs on 8 December 2026, one run each, default settings. GPT-6.2 Astra, Gemini 4 Neon and Gemini 4 Hydrogen ran through Kaggle Benchmarks on its free allowance; Amazon Ergo, Qwen4 35B-A3B and Inkling 2 Mini ran through Hugging Face Inference Providers. A seventh model, Kimi K3.1 Pro, errored on all three tasks and has no score. The tables in the section above still cover the first eleven models only.</p>
 
   <h2>What to do with this</h2>
   <p>If you ask an AI about a money app, ask it where the answer comes from, and treat the newest and most crypto-flavoured apps with the most suspicion. Then check the one line that matters. Every profile here states custody at the top, with the licence behind it, and the <a href="/regulation/self-custodial-neobanks/">self-custodial apps</a> are listed on one page.</p>

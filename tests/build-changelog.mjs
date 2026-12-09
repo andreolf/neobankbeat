@@ -56,6 +56,9 @@ const plainOf = subj => (PLAIN.find(([re]) => re.test(subj)) || [])[1] || humani
    whole language). The dataset section below is generated; this list is
    maintained by hand. Newest first; dates are the ship (merge) date. */
 const RELEASES = [
+  { date: '2026-12-09', tag: 'new', title: 'The model test post, now with the six new models',
+    body: 'The post on what AI models know about neobanks gains a section on the six models added to the leaderboard this week, with each one\'s score on the three questions and its count of wrong answers. It sets Qwen4 beside Qwen3: 120 and 119 answers right of 180, with 10 wrong answers against 53.',
+    links: [['/blog/ai-models-who-holds-your-money/', 'the post'], ['https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard', 'the leaderboard']] },
   { date: '2026-12-08', tag: 'new', title: 'Six more models on the leaderboard',
     body: 'The leaderboard for the three neobank questions gains six models: GPT-6.2 Astra, Gemini 4 Neon, Gemini 4 Hydrogen, Amazon Ergo, Qwen4 35B-A3B and Inkling 2 Mini. Qwen4 got 120 of 180 answers right against 119 for Qwen3, with 10 wrong answers where Qwen3 gave 53, though Qwen3 ran on a laptop and Qwen4 on a hosted provider. Inkling 2 Mini said "I don\'t know" to about two thirds of the questions and was wrong three times. One run each.',
     links: [['https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard', 'the leaderboard'], ['https://www.kaggle.com/benchmarks/neobankbeat/neobank-facts', 'the benchmark']] },
