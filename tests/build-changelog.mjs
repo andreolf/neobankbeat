@@ -56,6 +56,9 @@ const plainOf = subj => (PLAIN.find(([re]) => re.test(subj)) || [])[1] || humani
    whole language). The dataset section below is generated; this list is
    maintained by hand. Newest first; dates are the ship (merge) date. */
 const RELEASES = [
+  { date: '2026-12-09', tag: 'new', title: 'A technical report on the model test, with a DOI',
+    body: 'The three-question model test is now written up as a short technical report, published on Zenodo. Across 3,060 answers from 17 hosted models, 72% agree with our record, 20% are "I don\'t know" and 8% are wrong with no hedge. The report also looks at where models decline: most do so on questions the other models miss too, and three decline about as often on easy questions as on hard ones. Every answer behind it is public as a Hugging Face dataset with its own DOI. Not peer reviewed; one run per model.',
+    links: [['https://doi.org/10.5281/zenodo.25019581', 'the report'], ['https://doi.org/10.57967/hf/12332', 'every answer'], ['https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard', 'the leaderboard']] },
   { date: '2026-12-09', tag: 'new', title: 'The model test post, now with the six new models',
     body: 'The post on what AI models know about neobanks gains a section on the six models added to the leaderboard this week, with each one\'s score on the three questions and its count of wrong answers. It sets Qwen4 beside Qwen3: 120 and 119 answers right of 180, with 10 wrong answers against 53.',
     links: [['/blog/ai-models-who-holds-your-money/', 'the post'], ['https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard', 'the leaderboard']] },

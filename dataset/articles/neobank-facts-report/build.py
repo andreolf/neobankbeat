@@ -262,6 +262,8 @@ Code: <a href="https://github.com/andreolf/neobankbeat">github.com/andreolf/neob
 </ol>
 </body></html>
 """
+# the site's table check wants a scope on every header cell
+doc = doc.replace("<th>", '<th scope="col">')
 (HERE / "report.html").write_text(doc, encoding="utf-8")
 print("models", len(models), "answers", N, "declines track difficulty:", len(cal), "blanket:", [NAMES[m] for m in blanket])
 print("hard:", hard_txt)
