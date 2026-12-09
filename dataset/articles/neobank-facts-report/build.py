@@ -247,7 +247,7 @@ measure. We plan to repeat runs to put intervals on these figures, re-check the 
 search.</p>
 
 <h2>Availability</h2>
-<p class="left">Answers and run files: <a href="https://huggingface.co/datasets/andreolf/neobank-facts-runs">huggingface.co/datasets/andreolf/neobank-facts-runs</a>.
+<p class="left">Answers and run files: <a href="https://huggingface.co/datasets/andreolf/neobank-facts-runs">huggingface.co/datasets/andreolf/neobank-facts-runs</a>, DOI <a href="https://doi.org/10.57967/hf/12332">10.57967/hf/12332</a>.
 Answer key: <a href="https://huggingface.co/datasets/neobankbeat/neobanks">huggingface.co/datasets/neobankbeat/neobanks</a>.
 Tasks: <a href="https://www.kaggle.com/benchmarks/neobankbeat/neobank-facts">kaggle.com/benchmarks/neobankbeat/neobank-facts</a>.
 Code: <a href="https://github.com/andreolf/neobankbeat">github.com/andreolf/neobankbeat</a>, under
