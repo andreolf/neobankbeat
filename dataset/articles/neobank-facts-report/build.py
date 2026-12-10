@@ -145,7 +145,7 @@ a {{ color: #111; }}
 </style></head><body>
 
 <h1>Neobank Facts: do language models know who holds your money?</h1>
-<p class="by">Francesco Andreoli · neobankbeat.com · Technical report, version 2, 9 December 2026 · not peer reviewed · version 1: DOI <a href="https://doi.org/10.5281/zenodo.25019581">10.5281/zenodo.25019581</a></p>
+<p class="by">Francesco Andreoli · neobankbeat.com · Technical report, version 2, 9 December 2026 · not peer reviewed · DOI <a href="https://doi.org/10.5281/zenodo.25023832">10.5281/zenodo.25023832</a> (version 1: <a href="https://doi.org/10.5281/zenodo.25019581">10.5281/zenodo.25019581</a>)</p>
 
 <p class="abs"><b>Abstract.</b> People ask chat assistants about money apps before opening an account. We test what
 {len(models)} hosted language models recall, without search, about three facts that matter for a neobank customer: who
