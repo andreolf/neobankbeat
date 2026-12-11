@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-11",
  "total": 402,
  "releases": [
   {
@@ -487,6 +487,20 @@
   }
  ],
  "entries": [
+  {
+   "date": "2026-12-11",
+   "summary": "Four neobanks in, the rest checked and held or left out.",
+   "subject": "Triage the open issues: four neobanks in, the rest checked and held or left out",
+   "total": 402,
+   "added": [
+    "hashbank",
+    "SME Bank",
+    "Odola",
+    "Ownbit"
+   ],
+   "removed": [],
+   "updated": []
+  },
   {
    "date": "2026-12-09",
    "summary": "Fix(data): correct five records the model test disputed.",
