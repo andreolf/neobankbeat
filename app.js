@@ -424,6 +424,10 @@ const D=[
 ["BUUT","T","Europe","Amsterdam, NL",2025,"C","Visa","Debit","—","Up to 3% on savings pots (promo)",0,"Y","k","buut.com","ABN AMRO's teen bank from the Tikkie team (ages 10–16): own IBAN, budget pots, parent app, BUUT Pay wallet."],
 ["Juni","T","Europe","Gothenburg, SE",2020,"C","MC","Virtual + physical debit + credit","Up to 1%","—",0,"Y","s","juni.co","Multi-currency business accounts and Mastercard cards for e-commerce companies, with invoice credit and ad-platform integrations."],
 ["Chase Germany","T","Europe","Berlin, DE",2026,"C","—","Savings only","—","Up to 4% (4-month promo, then 2%)",0,"Y","g","chase.de","JPMorganChase's second European digital bank (May 2026): savings first, current account and investing planned by 2028."],
+["hashbank","H","Europe","Tbilisi, GE",2022,"C","Visa","Digital debit","0.5% in BTC (capped 150 GEL/mo)","—",1,"Y","g","hashbank.ge","Licensed Georgian bank from WhiteBIT founder Volodymyr Nosov's W Group: fiat accounts, a free digital Visa card and 150+ crypto assets in one app."],
+["SME Bank","T","Europe","Vilnius, LT",2021,"C","—","Business debit","—","—",0,"Y","s","sme.bank","Lithuanian specialised bank for small businesses: accounts, payments, term deposits and cards issued through Wallester; expanding to the Netherlands."],
+["Odola","T","US","Cambridge, US",2026,"C","Visa","Debit","—","—",0,"Y","i","odola.com","US account for immigrants from WorldRemit's founder: a Lead Bank Visa debit card plus transfers home; launched Nov 2026."],
+["Ownbit","W","Global","Singapore, SG",2017,"S","—","Wallet (no card)","—","—",1,"N","g","ownbit.io","Self-custodial multisig and cold-signing wallet across 20+ chains; paid membership after a 7-day trial."],
 ];
 /* pre-launch / emerging — kept in the machine dataset (data.json `emerging`) but excluded from the verified-active grid, counts and generated pages */
 const EMERGING=[
@@ -1002,6 +1006,10 @@ const X={
 "Holyheld":{l:"E-money partners (EU); non-custodial top-ups"},
 "EtherFi Cash":{f:"Mike Silagadze",l:"DeFi protocol + issuer partners",m:"~$32M + token",s:"Borrow against restaked ETH at the point of sale — credit without selling your stack."},
 "Ethena Pay":{f:"Guy Young",l:"Self-custodial wallet; Ethena Pay Ltd (Malta) is a software company, not a bank; secured Visa card issued by Third National (Puerto Rico) under a Rain-managed program",s:"Holds your dollars as USDe in a wallet only you control, pays the stablecoin's yield as a savings rate, and spends it on a Visa card everywhere but the US."},
+"hashbank":{f:"Volodymyr Nosov, Lasha Papashvili, Sulkhan Papashvili",l:"Bank license: JSC Hash Bank is a commercial bank licensed by the National Bank of Georgia (ID 405555359)",s:"The WhiteBIT exchange founder's group built a licensed bank in Tbilisi that puts lari, dollar and euro money next to crypto in one app, with cashback paid in Bitcoin."},
+"SME Bank":{l:"Specialised bank license from the Bank of Lithuania (UAB SME Bank, company code 305223469); deposits covered by Lithuanian deposit insurance; cards issued by Wallester AS",s:"Set up by SME Finance as a bank for the small businesses big Baltic banks underserve; deposits grew from €170m to €428m in 2025, and a move to SaaScada's core is meant to carry it into the Netherlands."},
+"Odola":{f:"Ismail Ahmed, Abdigani Diriye",l:"Partner bank: Lead Bank (Member FDIC) provides the banking services and issues the Visa debit card; Odola is not a bank",m:"$5M of the founder's own money",s:"WorldRemit's founder came back to build the account for the money immigrants keep in the US, not only the money they send home."},
+"Ownbit":{l:"Self-custodial wallet software operated by BITTOOL PTE. LTD. (Singapore); not a bank. Key-handling code public on iOS; security reviews are AI-assisted, not by an independent audit firm",s:"A wallet from the 2017 wave that stuck to multisig and offline cold signing, so funds move only with the owners' keys; if a membership lapses, a separate recovery tool lets the signers move funds without renewing."},
 "DNERO":{l:"Partner bank: Zenus Bank International (Puerto Rico, OCFI-regulated) holds deposits and issues the Visa debit card; not FDIC-insured; program manager Connect Fintech",s:"A borderless account for the Latino economy: get paid in the US, send to Mexico for a flat $2, spend on a cashback debit card."},
 "Casas Bahia Pay":{l:"Banco Central-authorised e-money issuer (Banqi Instituição de Pagamento Ltda); prepaid Mastercard; loans via group credit fintech BNQI SCD",s:"The retailer's own account for shoppers banks overlook: no proof of income, cash deposits at the till, and the store carnê paid from the same app."},
 "Mela":{f:"Aelaf Mideksa",l:"US account via a BaaS partner bank (sponsor not publicly named); Mela Finance Inc. is a National Bank of Ethiopia licensed money transfer institution",s:"One app for the Ethiopian diaspora's money life: US payroll in, licensed transfers home, support in Amharic, Oromigna and Tigrinya."},
@@ -2408,6 +2416,9 @@ const V={
 "Gnosis Pay":{x:"gnosispay",in:{"Martin Köppelmann":"https://www.linkedin.com/in/martin-koeppelmann/"},fx:{"Martin Köppelmann":"koeppelmann","Stefan George":"StefanDGeorge"},cc:["United Kingdom","European Union","Brazil"]},
 "EtherFi Cash":{t:"https://www.ether.fi/legal/terms-of-use",p:"https://www.ether.fi/legal/privacy-policy",x:"ether_fi",fx:{"Mike Silagadze":"MikeSilagadze"},cc:["Global"]},
 "Ethena Pay":{cc:["Global"]},
+"SME Bank":{t:"https://smebank.lt/app/uploads/2026/09/SME_Bank_TCs_EN_20261005.pdf",cc:["Lithuania"]},
+"Odola":{cc:["United States"]},
+"Ownbit":{t:"https://ownbit.io/en/terms-of-use/",cc:["Global"]},
 "DNERO":{t:"https://dneroapp.com/en/terms",cc:["United States","Mexico"]},
 "Casas Bahia Pay":{t:"https://www.banqi.com.br/termos-de-uso",cc:["Brazil"]},
 "Mela":{cc:["United States","Ethiopia"]},
