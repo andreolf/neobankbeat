@@ -13,7 +13,7 @@
 
 ## The setup
 
-[neobankbeat](https://www.neobankbeat.com/) is an open, MIT-licensed directory of 398 verified-active neobanks. Each row records, among other things, who has custody of customer funds and what kind of licence stands behind the product, taken from regulator registers and the companies' own terms.
+[neobankbeat](https://www.neobankbeat.com/?utm_source=huggingface&utm_medium=referral&utm_campaign=article-five-open-models) is an open, MIT-licensed directory of 398 verified-active neobanks. Each row records, among other things, who has custody of customer funds and what kind of licence stands behind the product, taken from regulator registers and the companies' own terms.
 
 We drew 60 of them: a seeded random 25 traditional, 15 hybrid and 15 web3-native, plus five that looked like exceptions to their category (a "web3" app recorded as custodial, for example). The one entry recorded as mixed custody was left out because it has no single right answer. In the corrected key, 42 of the 60 are custodial and 18 are self-custodial.
 

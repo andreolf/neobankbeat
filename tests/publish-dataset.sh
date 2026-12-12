@@ -76,6 +76,21 @@ apply_settings() {
   return "$rc"
 }
 
+# The data card is one file shared by both hubs, so the links a reader clicks
+# are tagged here, per hub, at staging time. Google Analytics reads utm_ tags on
+# its own, and without them a visit from either hub shows up with no referrer at
+# all. Data URLs and the citation line stay untagged.
+tag_card() {
+  local q="?utm_source=$1\\&utm_medium=referral\\&utm_campaign=dataset-card"
+  sed -i.bak \
+    -e "s#^- \\*\\*Live site:\\*\\* https://www.neobankbeat.com/\$#- **Live site:** https://www.neobankbeat.com/$q#" \
+    -e "s#(https://www.neobankbeat.com/changelog/)#(https://www.neobankbeat.com/changelog/$q)#" \
+    "$STAGE/README.md"
+  rm -f "$STAGE/README.md.bak"
+  [ "$(grep -c "utm_source=$1&utm_medium=referral" "$STAGE/README.md")" = 2 ] \
+    || { echo "✗ data card links were not tagged for $1"; exit 1; }
+}
+
 push_hf() {
   command -v hf >/dev/null 2>&1 || { echo "✗ hf not installed — run: brew install hf"; exit 1; }
   local user
@@ -136,6 +151,7 @@ MSG
     case "$reply" in [yY]*) ;; *) echo "aborted."; exit 1 ;; esac
   fi
   prep
+  tag_card huggingface
   echo "→ uploading to huggingface.co/datasets/$user/$SLUG …"
   # hf upload creates the repo if it doesn't exist; public by default
   hf upload "$user/$SLUG" "$STAGE" . --repo-type dataset \
@@ -244,6 +260,7 @@ push_kaggle() {
   # all feed Kaggle's "usability" score, an input to its search ranking: the
   # bare title/id/licence trio scored 0.125.
   prep "$user/$SLUG" "$TITLE"
+  tag_card kaggle
   if [ "${1:-}" = dry ]; then
     echo "✓ card written, nothing pushed → $STAGE/dataset-metadata.json"
     return 0

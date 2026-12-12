@@ -22,4 +22,4 @@ hold your money, or do you? First from memory, then with one row of the
 the prompt.
 
 - Leaderboard: [andreolf/who-holds-your-money-leaderboard](https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard)
-- Write-up: [neobankbeat.com](https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/)
+- Write-up: [neobankbeat.com](https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/?utm_source=huggingface&utm_medium=referral&utm_campaign=space-quiz)

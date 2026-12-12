@@ -5,7 +5,7 @@
 ## TL;DR
 
 - "Is this app a bank?" and "who holds my money?" are questions people now put to a model. The honest answer changes with licences, acquisitions and terms of service, so it is a poor fit for whatever the model memorised in training.
-- [neobankbeat](https://www.neobankbeat.com/) is an open, MIT-licensed table of 398 verified-active neobanks, one row each, built from regulator registers, filings and the companies' own terms. It is small enough to put in a context window and structured enough to filter.
+- [neobankbeat](https://www.neobankbeat.com/?utm_source=huggingface&utm_medium=referral&utm_campaign=article-398-neobanks) is an open, MIT-licensed table of 398 verified-active neobanks, one row each, built from regulator registers, filings and the companies' own terms. It is small enough to put in a context window and structured enough to filter.
 - Below: how to load it with `datasets`, how to turn a row into grounding text, and four things the table says about the category that the famous five or six names would not tell you.
 
 ## Why this needs grounding
