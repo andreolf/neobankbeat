@@ -5,8 +5,40 @@
   <link>https://www.neobankbeat.com/jobs/engineering/</link>
   <description>The newest engineering roles at hiring neobanks, from official career APIs.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 11 Dec 2026 23:09:54 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 21:55:03 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/engineering/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title><![CDATA[Product Security Engineer, Offensive Security — Coinbase]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/coinbase-8394654/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/coinbase-8394654/</guid>
+    <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Coinbase · Dallas, TX · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Security Engineer Intern — Coinbase]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/coinbase-8415869/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/coinbase-8415869/</guid>
+    <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Coinbase · Hybrid - New York, NY · hybrid]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Software Engineer — Coinbase]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/coinbase-8304034/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/coinbase-8304034/</guid>
+    <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Coinbase · Remote - USA · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Director of Engineering, Infrastructure — Robinhood]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/robinhood-8474035/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8474035/</guid>
+    <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Robinhood · Menlo Park, CA · onsite]]></description>
+  </item>
   <item>
     <title><![CDATA[Senior Software Engineer, Cloud Infrastructure — Brex]]></title>
     <link>https://www.neobankbeat.com/jobs/j/brex-8983663002/</link>
@@ -288,14 +320,6 @@
     <description><![CDATA[Robinhood · Menlo Park, CA · onsite]]></description>
   </item>
   <item>
-    <title><![CDATA[Director of Engineering, Infrastructure — Robinhood]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/robinhood-8474035/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8474035/</guid>
-    <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Robinhood · Menlo Park, CA · onsite]]></description>
-  </item>
-  <item>
     <title><![CDATA[Senior Physical Security Operations Manager — Robinhood]]></title>
     <link>https://www.neobankbeat.com/jobs/j/robinhood-8259652/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8259652/</guid>
@@ -462,30 +486,6 @@
     <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Klarna · Milan · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Engineer — Global Underwriting Platform — Klarna]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/klarna-99b754a1-bf96-4290-8a1d-63cf1332535e/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/klarna-99b754a1-bf96-4290-8a1d-63cf1332535e/</guid>
-    <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Klarna · Stockholm · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Engineer — Global Underwriting Platform — Klarna]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/klarna-a49aec77-b644-4a42-a58c-296e56e5d27d/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/klarna-a49aec77-b644-4a42-a58c-296e56e5d27d/</guid>
-    <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Klarna · London · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Software Engineer, Data Platform — Mercury]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/mercury-6275936004/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/mercury-6275936004/</guid>
-    <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Mercury · San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States · remote]]></description>
   </item>
 </channel>
 </rss>
