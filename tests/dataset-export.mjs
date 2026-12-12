@@ -203,7 +203,7 @@ if (kaggleId) {
     c &&
       `Split by model: **${c.traditional} traditional** (licensed fiat, custodial), **${c.hybrid} hybrid** (fiat + custodial crypto) and **${c.web3_native} web3-native** (self-custodial, on-chain-first). ${c.niche_audience} target a niche audience rather than the general public.`,
     "",
-    "Built and maintained at [neobankbeat.com](https://www.neobankbeat.com). Field dictionary and methodology: [neobankbeat.com/data/](https://www.neobankbeat.com/data/).",
+    "Built and maintained at [neobankbeat.com](https://www.neobankbeat.com/?utm_source=kaggle&utm_medium=referral&utm_campaign=dataset-card). Field dictionary and methodology: [neobankbeat.com/data/](https://www.neobankbeat.com/data/?utm_source=kaggle&utm_medium=referral&utm_campaign=dataset-card).",
     "",
     "## Files",
     "",

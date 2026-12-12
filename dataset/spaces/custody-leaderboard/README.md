@@ -17,6 +17,6 @@ is based in.
 
 - Answer key: [neobankbeat/neobanks](https://huggingface.co/datasets/neobankbeat/neobanks)
 - Run the questions on another model: [Neobank facts on Kaggle Benchmarks](https://www.kaggle.com/benchmarks/neobankbeat/neobank-facts)
-- Write-up: [neobankbeat.com](https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/)
+- Write-up: [neobankbeat.com](https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/?utm_source=huggingface&utm_medium=referral&utm_campaign=space-leaderboard)
 
 Results live in the `TASKS` object in `index.html`, one list per question.

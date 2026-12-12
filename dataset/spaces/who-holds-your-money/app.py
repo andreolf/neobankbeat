@@ -112,7 +112,7 @@ with gr.Blocks(title="Who holds your money?") as demo:
         "In our test of larger models, the from-memory answer was confidently wrong 15% of the time, and 34% for "
         "wallet-and-card apps. With the record, every model got every answer right. "
         "[See the leaderboard](https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard) · "
-        "[read the write-up](https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/). "
+        "[read the write-up](https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/?utm_source=huggingface&utm_medium=referral&utm_campaign=space-quiz). "
         "\"Right\" means the answer agrees with the neobankbeat record. Nothing here is financial advice."
     )
     go.click(ask, pick, [out_memory, out_grounded, out_facts])
