@@ -3,6 +3,15 @@
  "total": 402,
  "releases": [
   {
+   "date": "2026-12-12",
+   "tag": "fix",
+   "title": "The language menu opens again on every page",
+   "body": "On a computer, clicking the globe in the header did nothing on any page except the home page: the list of languages opened, but the header cut it off before it could be seen. It now shows on profiles, comparisons, the blog, the jobs board and the translated pages. Phones were not affected.",
+   "links": [
+    "/it/"
+   ]
+  },
+  {
    "date": "2026-12-11",
    "tag": "data",
    "title": "Four new neobanks, and the rest of two discovery runs checked",

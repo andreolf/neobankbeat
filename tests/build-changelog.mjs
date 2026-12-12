@@ -56,6 +56,9 @@ const plainOf = subj => (PLAIN.find(([re]) => re.test(subj)) || [])[1] || humani
    whole language). The dataset section below is generated; this list is
    maintained by hand. Newest first; dates are the ship (merge) date. */
 const RELEASES = [
+  { date: '2026-12-12', tag: 'fix', title: 'The language menu opens again on every page',
+    body: 'On a computer, clicking the globe in the header did nothing on any page except the home page: the list of languages opened, but the header cut it off before it could be seen. It now shows on profiles, comparisons, the blog, the jobs board and the translated pages. Phones were not affected.',
+    links: [['/it/', 'the Italian pages']] },
   { date: '2026-12-11', tag: 'data', title: 'Four new neobanks, and the rest of two discovery runs checked',
     body: 'hashbank (a licensed Georgian bank with a Visa card and crypto in the same app), SME Bank (a Lithuanian specialised bank for small businesses), Odola (a US account for immigrants from WorldRemit\'s founder, banking by Lead Bank) and Ownbit (a self-custodial multisig wallet, submitted by its team) join the directory. Each was checked against its own terms, licence record or launch release first. From the same scans, yomo (CIB\'s digital bank in Egypt) and the VEON and Square digital bank in Bangladesh are licensed but not yet open, so they wait; Ayan Capital is a car-finance lender with no account yet; and Layer One turned out to be a podcast about Ethena Pay, already listed.',
     links: [['/n/hashbank/', 'hashbank'], ['/n/sme-bank/', 'SME Bank'], ['/n/odola/', 'Odola'], ['/n/ownbit/', 'Ownbit']] },
