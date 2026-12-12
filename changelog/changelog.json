@@ -1,7 +1,19 @@
 {
- "generated": "2026-12-09",
- "total": 398,
+ "generated": "2026-12-11",
+ "total": 402,
  "releases": [
+  {
+   "date": "2026-12-11",
+   "tag": "data",
+   "title": "Four new neobanks, and the rest of two discovery runs checked",
+   "body": "hashbank (a licensed Georgian bank with a Visa card and crypto in the same app), SME Bank (a Lithuanian specialised bank for small businesses), Odola (a US account for immigrants from WorldRemit's founder, banking by Lead Bank) and Ownbit (a self-custodial multisig wallet, submitted by its team) join the directory. Each was checked against its own terms, licence record or launch release first. From the same scans, yomo (CIB's digital bank in Egypt) and the VEON and Square digital bank in Bangladesh are licensed but not yet open, so they wait; Ayan Capital is a car-finance lender with no account yet; and Layer One turned out to be a podcast about Ethena Pay, already listed.",
+   "links": [
+    "/n/hashbank/",
+    "/n/sme-bank/",
+    "/n/odola/",
+    "/n/ownbit/"
+   ]
+  },
   {
    "date": "2026-12-09",
    "tag": "new",
@@ -427,7 +439,7 @@
    "date": "2026-08-11",
    "tag": "new",
    "title": "MCP server for AI assistants",
-   "body": "Point Claude — or any Model Context Protocol client — at neobankbeat and it answers from the live, cited dataset instead of stale training memory. Five read-only tools over all 398 neobanks.",
+   "body": "Point Claude — or any Model Context Protocol client — at neobankbeat and it answers from the live, cited dataset instead of stale training memory. Five read-only tools over all 402 neobanks.",
    "links": [
     "/mcp/",
     "/blog/neobankbeat-mcp-server/"
@@ -475,6 +487,20 @@
   }
  ],
  "entries": [
+  {
+   "date": "2026-12-11",
+   "summary": "Four neobanks in, the rest checked and held or left out.",
+   "subject": "Triage the open issues: four neobanks in, the rest checked and held or left out",
+   "total": 402,
+   "added": [
+    "hashbank",
+    "SME Bank",
+    "Odola",
+    "Ownbit"
+   ],
+   "removed": [],
+   "updated": []
+  },
   {
    "date": "2026-12-09",
    "summary": "Fix(data): correct five records the model test disputed.",

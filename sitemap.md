@@ -1,10 +1,10 @@
 # neobankbeat — sitemap
 
-> Every page on [neobankbeat.com](https://www.neobankbeat.com/), grouped by section. Machine-readable data lives at [/data.json](https://www.neobankbeat.com/data.json); the agent guide at [/llms.txt](https://www.neobankbeat.com/llms.txt). Updated 2026-12-09.
+> Every page on [neobankbeat.com](https://www.neobankbeat.com/), grouped by section. Machine-readable data lives at [/data.json](https://www.neobankbeat.com/data.json); the agent guide at [/llms.txt](https://www.neobankbeat.com/llms.txt). Updated 2026-12-11.
 
 ## Main
 
-- [Directory](https://www.neobankbeat.com/) — searchable grid of all 398 neobanks
+- [Directory](https://www.neobankbeat.com/) — searchable grid of all 402 neobanks
 - [Browse](https://www.neobankbeat.com/browse/) — 59 ready-made cuts of the dataset by license, KYC, region and audience
 - [Find your fit](https://www.neobankbeat.com/fit/) — 8-step self-assessment with sliders and live match count, plus country landers for 17 markets
 - [FAQ](https://www.neobankbeat.com/faq/) — 23 honest answers
@@ -87,7 +87,7 @@
 - [us neobank charter wave](https://www.neobankbeat.com/blog/us-neobank-charter-wave/) (2026-11-18)
 - [ai models who holds your money](https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/) (2026-12-07)
 
-## Neobank profiles (398)
+## Neobank profiles (402)
 
 - [Chime](https://www.neobankbeat.com/n/chime/)
 - [Varo](https://www.neobankbeat.com/n/varo/)
@@ -487,8 +487,12 @@
 - [BUUT](https://www.neobankbeat.com/n/buut/)
 - [Juni](https://www.neobankbeat.com/n/juni/)
 - [Chase Germany](https://www.neobankbeat.com/n/chase-germany/)
+- [hashbank](https://www.neobankbeat.com/n/hashbank/)
+- [SME Bank](https://www.neobankbeat.com/n/sme-bank/)
+- [Odola](https://www.neobankbeat.com/n/odola/)
+- [Ownbit](https://www.neobankbeat.com/n/ownbit/)
 
-## Comparisons (185)
+## Comparisons (188)
 
 - [Chime vs Current](https://www.neobankbeat.com/vs/chime-vs-current/)
 - [Chime vs Varo](https://www.neobankbeat.com/vs/chime-vs-varo/)
@@ -608,11 +612,14 @@
 - [Majority vs Comun](https://www.neobankbeat.com/vs/majority-vs-comun/)
 - [Majority vs DNERO](https://www.neobankbeat.com/vs/majority-vs-dnero/)
 - [Majority vs Mela](https://www.neobankbeat.com/vs/majority-vs-mela/)
+- [Majority vs Odola](https://www.neobankbeat.com/vs/majority-vs-odola/)
 - [Zolve vs Comun](https://www.neobankbeat.com/vs/zolve-vs-comun/)
 - [Zolve vs DNERO](https://www.neobankbeat.com/vs/zolve-vs-dnero/)
 - [Zolve vs Mela](https://www.neobankbeat.com/vs/zolve-vs-mela/)
+- [Zolve vs Odola](https://www.neobankbeat.com/vs/zolve-vs-odola/)
 - [Comun vs DNERO](https://www.neobankbeat.com/vs/comun-vs-dnero/)
 - [Comun vs Mela](https://www.neobankbeat.com/vs/comun-vs-mela/)
+- [Comun vs Odola](https://www.neobankbeat.com/vs/comun-vs-odola/)
 - [Tide vs OakNorth](https://www.neobankbeat.com/vs/tide-vs-oaknorth/)
 - [Tide vs Allica Bank](https://www.neobankbeat.com/vs/tide-vs-allica-bank/)
 - [ANNA Money vs OakNorth](https://www.neobankbeat.com/vs/anna-money-vs-oaknorth/)
@@ -740,4 +747,4 @@
 
 ## Per-neobank answer pages
 
-Every profile has a "who owns it" page (398) answering who is behind the brand — parent company, license holder, sponsor bank, disclosed investors — and an "alternatives" page (397) ranking its closest peers, e.g. `https://www.neobankbeat.com/n/<slug>/who-owns/` and `https://www.neobankbeat.com/n/<slug>/alternatives/`.
+Every profile has a "who owns it" page (402) answering who is behind the brand — parent company, license holder, sponsor bank, disclosed investors — and an "alternatives" page (401) ranking its closest peers, e.g. `https://www.neobankbeat.com/n/<slug>/who-owns/` and `https://www.neobankbeat.com/n/<slug>/alternatives/`.
