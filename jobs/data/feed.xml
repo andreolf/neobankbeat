@@ -5,8 +5,24 @@
   <link>https://www.neobankbeat.com/jobs/data/</link>
   <description>The newest data &amp; ai roles at hiring neobanks, from official career APIs.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 10 Dec 2026 22:18:25 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 23:09:54 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/data/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title><![CDATA[Senior Data Scientist - Risk ML and AI — Mercury]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/mercury-6289483004/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/mercury-6289483004/</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Data &amp; AI</category>
+    <description><![CDATA[Mercury · San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Director / Senior Manager of AI Transformation  （AI・社内DX / AI & Internal DX） — PayPay]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/paypay-6255851004/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/paypay-6255851004/</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Data &amp; AI</category>
+    <description><![CDATA[PayPay · Hybrid · hybrid]]></description>
+  </item>
   <item>
     <title><![CDATA[Conversational Banking AI Specialist — N26]]></title>
     <link>https://www.neobankbeat.com/jobs/j/n26-8417496/</link>
@@ -168,14 +184,6 @@
     <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
   </item>
   <item>
-    <title><![CDATA[Analista de Analytics Pleno | Prevenção a Fraudes — C6 Bank]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4752860005/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4752860005/</guid>
-    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Data &amp; AI</category>
-    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
-  </item>
-  <item>
     <title><![CDATA[Analista de Product Analytics Pleno | Inovação — C6 Bank]]></title>
     <link>https://www.neobankbeat.com/jobs/j/c6-bank-4753069005/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4753069005/</guid>
@@ -193,11 +201,11 @@
   </item>
   <item>
     <title><![CDATA[Senior Data Analyst - Fraud — Moniepoint]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/moniepoint-4943301101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/moniepoint-4943301101/</guid>
+    <link>https://www.neobankbeat.com/jobs/j/moniepoint-4912002101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/moniepoint-4912002101/</guid>
     <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
     <category>Data &amp; AI</category>
-    <description><![CDATA[Moniepoint · Remote, Spain · remote]]></description>
+    <description><![CDATA[Moniepoint · Remote, Portugal · remote]]></description>
   </item>
   <item>
     <title><![CDATA[Senior Data Analyst - Fraud — Moniepoint]]></title>
@@ -217,11 +225,11 @@
   </item>
   <item>
     <title><![CDATA[Senior Data Analyst - Fraud — Moniepoint]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/moniepoint-4912002101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/moniepoint-4912002101/</guid>
+    <link>https://www.neobankbeat.com/jobs/j/moniepoint-4943301101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/moniepoint-4943301101/</guid>
     <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
     <category>Data &amp; AI</category>
-    <description><![CDATA[Moniepoint · Remote, Portugal · remote]]></description>
+    <description><![CDATA[Moniepoint · Remote, Spain · remote]]></description>
   </item>
   <item>
     <title><![CDATA[Senior Finance Transformation & Strategy PMO (BI / AI) — OKX]]></title>
@@ -321,19 +329,19 @@
   </item>
   <item>
     <title><![CDATA[Data Scientist II, Applied ML — Brex]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/brex-8783482002/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8783482002/</guid>
-    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Data &amp; AI</category>
-    <description><![CDATA[Brex · San Francisco, California, United States · $152–190K · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Data Scientist II, Applied ML — Brex]]></title>
     <link>https://www.neobankbeat.com/jobs/j/brex-8735070002/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8735070002/</guid>
     <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
     <category>Data &amp; AI</category>
     <description><![CDATA[Brex · São Paulo, São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Data Scientist II, Applied ML — Brex]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/brex-8783482002/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8783482002/</guid>
+    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Data &amp; AI</category>
+    <description><![CDATA[Brex · San Francisco, California, United States · $152–190K · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Staff Product Designer, AI — Brex]]></title>
@@ -414,14 +422,6 @@
     <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
     <category>Data &amp; AI</category>
     <description><![CDATA[OKX · Hong Kong, Hong Kong SAR · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Technical Product Manager（AI・社内DX / AI & Internal DX） — PayPay]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/paypay-6255851004/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/paypay-6255851004/</guid>
-    <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
-    <category>Data &amp; AI</category>
-    <description><![CDATA[PayPay · Hybrid · hybrid]]></description>
   </item>
   <item>
     <title><![CDATA[Director of Risk Analytics — Wise]]></title>

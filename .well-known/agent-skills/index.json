@@ -8,7 +8,7 @@
       "type": "skill",
       "description": "Query the open neobankbeat dataset — 402 verified-active neobanks compared on custody, regulation, cards, cashback, yield, stablecoins, KYC and geography — plus a live job board. Use when you need facts about digital banks, crypto cards, self-custodial money apps, their investors, or fintech jobs.",
       "url": "https://www.neobankbeat.com/.well-known/agent-skills/neobank-dataset/SKILL.md",
-      "sha256": "fa46bc473bdc19d4d439048bbae21c0f4d4980a51f3a049fa799edc3ac3c181f"
+      "sha256": "471cfa415c9af80bf11d70338ed97fdd2a00040ec470eb3186b27a4aa90cc263"
     }
   ]
 }
