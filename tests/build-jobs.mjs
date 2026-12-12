@@ -1056,12 +1056,12 @@ function moreRoles(j) {
   const elsewhere = [...there.filter(r => r.region === j.region).sort(newestRoles), ...there.filter(r => r.region !== j.region).sort(newestRoles)]
     .filter(r => !seenCo.has(r.company) && seenCo.add(r.company)).slice(0, 5);
   const dl = DEPTS.find(d => d[0] === j.dept)?.[1] || 'Other';
-  return `${sameCo.length ? `  <h2 style="max-width:760px;margin-top:30px">more open roles at ${esc(j.company)}</h2>
+  return `${sameCo.length ? `  <h2 style="max-width:760px;margin:38px 0 14px">more open roles at ${esc(j.company)}</h2>
   <div class="joblist" style="max-width:960px">
 ${sameCo.map(jobCard).join('\n')}
   </div>
-  <p class="meta" style="max-width:760px"><a href="${companyPath(j.company)}">All ${here.length + 1} open roles at ${esc(j.company)} →</a></p>` : ''}
-${elsewhere.length ? `  <h2 style="max-width:760px;margin-top:30px">similar roles at other neobanks</h2>
+  <p class="meta" style="max-width:760px;margin:14px 0 0"><a href="${companyPath(j.company)}">All ${here.length + 1} open roles at ${esc(j.company)} →</a></p>` : ''}
+${elsewhere.length ? `  <h2 style="max-width:760px;margin:38px 0 14px">similar roles at other neobanks</h2>
   <div class="joblist" style="max-width:960px">
 ${elsewhere.map(jobCard).join('\n')}
   </div>
