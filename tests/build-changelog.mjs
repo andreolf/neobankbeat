@@ -56,6 +56,9 @@ const plainOf = subj => (PLAIN.find(([re]) => re.test(subj)) || [])[1] || humani
    whole language). The dataset section below is generated; this list is
    maintained by hand. Newest first; dates are the ship (merge) date. */
 const RELEASES = [
+  { date: '2026-12-14', tag: 'new', title: 'DeepSeek\'s December checkpoint on the leaderboard, next to October\'s',
+    body: 'DeepSeek has a new V4.1 Flash checkpoint, 1214, aimed at agent work. We put it and the October checkpoint, 1017, through the same three questions on the same day. On neobank facts nothing moved: the December checkpoint got 155 of 179 answers right and 21 wrong, the October one 157 right and 20 wrong. Both miss the same things, mostly where newer web3 apps are based. One run each.',
+    links: [['https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard', 'the leaderboard']] },
   { date: '2026-12-12', tag: 'fix', title: 'The language menu opens again on every page',
     body: 'On a computer, clicking the globe in the header did nothing on any page except the home page: the list of languages opened, but the header cut it off before it could be seen. It now shows on profiles, comparisons, the blog, the jobs board and the translated pages. Phones were not affected.',
     links: [['/it/', 'the Italian pages']] },
