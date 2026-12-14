@@ -7,7 +7,7 @@
 - DeepSeek's new V4.1 Flash checkpoint, `1214`, is pitched at agents. Its own numbers show a large jump on agent benchmarks such as Terminal-Bench.
 - We asked it and the October checkpoint, `1017`, three factual questions about 60 neobanks: who holds the money, is it a licensed bank, and where is it based.
 - Nothing moved. `1214` got 155 of 179 answers right and 21 wrong. `1017` got 157 right and 20 wrong. A two-answer gap on one run is noise.
-- Both miss the same things. Of the 21 answers `1214` got wrong, 15 are ones `1017` also got wrong, 10 of them with the identical wrong answer.
+- Both miss the same things. Of the 21 answers `1214` got wrong, 17 are on neobanks `1017` also got wrong, 13 of them with the identical wrong answer.
 - If your agent has to state facts about financial products, a better agent checkpoint does not replace giving it the record.
 
 ## Why we ran it
@@ -82,6 +82,6 @@ DeepSeek shipped a new V4.1 Flash checkpoint (1214) built for agents. We asked i
 
 December: 155 right, 21 wrong. October: 157 right, 20 wrong.
 
-Same knowledge, same mistakes: 15 of the 21 wrong answers are shared, mostly the country of newer web3 apps. Better at acting is not the same as knowing more. If your agent states facts about financial products, give it the record.
+Same knowledge, same mistakes: 17 of the 21 wrong answers are on the same neobanks, mostly the country of newer web3 apps. Better at acting is not the same as knowing more. If your agent states facts about financial products, give it the record.
 
 Write-up, scores and every raw answer: [link]
