@@ -10,22 +10,22 @@
       "permanent": true
     },
     {
-      "source": "/n/:slug(charlie|copper|ellevest)(.*)",
+      "source": "/n/:slug(charlie|copper|ellevest|greenwood|mocafi|ueno-bank|buenbit|payy|gnosis-pay|cypher|1inch-card)(.*)",
       "destination": "/graveyard/",
       "permanent": true
     },
     {
-      "source": "/:lang(de|es|fr|it|pt)/n/:slug(charlie|copper|ellevest)(.*)",
+      "source": "/:lang(de|es|fr|it|pt)/n/:slug(charlie|copper|ellevest|greenwood|mocafi|ueno-bank|buenbit|payy|gnosis-pay|cypher|1inch-card)(.*)",
       "destination": "/graveyard/",
       "permanent": true
     },
     {
-      "source": "/vs/:slug(dnero-vs-mela|yolat-vs-mukuru|aspire-vs-ping-an-digital-bank|dolafy-vs-shield|fizen-vs-surfcash)(.*)",
+      "source": "/vs/:slug(dnero-vs-mela|yolat-vs-mukuru|aspire-vs-ping-an-digital-bank|dolafy-vs-shield|1inch-card-vs-gnosis-pay|gnosis-pay-vs-etherfi-cash|gnosis-pay-vs-payy|greenwood-vs-mocafi)(.*)",
       "destination": "/vs/",
       "permanent": false
     },
     {
-      "source": "/:lang(de|es|fr|it|pt)/vs/:slug(dnero-vs-mela|yolat-vs-mukuru|aspire-vs-ping-an-digital-bank|dolafy-vs-shield|fizen-vs-surfcash)(.*)",
+      "source": "/:lang(de|es|fr|it|pt)/vs/:slug(dnero-vs-mela|yolat-vs-mukuru|aspire-vs-ping-an-digital-bank|dolafy-vs-shield|1inch-card-vs-gnosis-pay|gnosis-pay-vs-etherfi-cash|gnosis-pay-vs-payy|greenwood-vs-mocafi)(.*)",
       "destination": "/:lang/vs/",
       "permanent": false
     },
