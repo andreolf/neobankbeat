@@ -5,6 +5,16 @@
   {
    "date": "2026-12-14",
    "tag": "new",
+   "title": "New post: DeepSeek's agent checkpoint knows the same neobank facts",
+   "body": "A new post compares DeepSeek's two V4.1 Flash checkpoints on the three leaderboard questions. The December one, built for agent work, got 155 of 179 answers right; October got 157. Of December's 21 wrong answers, 17 are on neobanks October also got wrong. Better at acting is not the same as knowing more.",
+   "links": [
+    "/blog/deepseek-flash-1214-neobank-facts/",
+    "https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "tag": "new",
    "title": "DeepSeek's December checkpoint on the leaderboard, next to October's",
    "body": "DeepSeek has a new V4.1 Flash checkpoint, 1214, aimed at agent work. We put it and the October checkpoint, 1017, through the same three questions on the same day. On neobank facts nothing moved: the December checkpoint got 155 of 179 answers right and 21 wrong, the October one 157 right and 20 wrong. Both miss the same things, mostly where newer web3 apps are based. One run each.",
    "links": [
