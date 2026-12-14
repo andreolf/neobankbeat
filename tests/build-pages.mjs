@@ -2748,6 +2748,7 @@ const BLOG_POSTS = [
   ['neobank-licences-by-region', '2026-11-11'],
   ['us-neobank-charter-wave', '2026-11-18'],
   ['ai-models-who-holds-your-money', '2026-12-07'],
+  ['deepseek-flash-1214-neobank-facts', '2026-12-14'],
 ];
 
 /* A scheduled post is committed days before its date, and a committed page is a

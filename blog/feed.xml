@@ -7,6 +7,13 @@
   <language>en</language>
   <atom:link href="https://www.neobankbeat.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>DeepSeek's new Flash checkpoint is built for agents. It knows the same neobank facts as the old one.</title>
+    <link>https://www.neobankbeat.com/blog/deepseek-flash-1214-neobank-facts/</link>
+    <guid>https://www.neobankbeat.com/blog/deepseek-flash-1214-neobank-facts/</guid>
+    <pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate>
+    <description>DeepSeek V4.1 Flash 1214 against the October checkpoint on 179 questions about 60 neobanks: 155 right against 157. Same knowledge, same mistakes.</description>
+  </item>
+  <item>
     <title>We asked five AI models who holds your money. One answer in seven was confidently wrong.</title>
     <link>https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/</link>
     <guid>https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/</guid>

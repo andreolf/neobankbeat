@@ -59,7 +59,7 @@ So the December checkpoint did not learn new facts and did not forget old ones. 
 
 None of this is a criticism of the checkpoint. It was trained to act, and nobody claimed it knew more.
 
-But it is a reminder of what an upgrade does and does not buy. An agent that is better at using tools will carry a wrong custody answer through more steps, more smoothly. In our [earlier experiment](https://huggingface.co/blog/andreolf/do-open-models-know-who-holds-your-money), pasting one row of the dataset into the prompt took five open models to 100% on these questions. The fix for facts is still retrieval, and it is cheap: the dataset is one file.
+But it is a reminder of what an upgrade does and does not buy. An agent that is better at using tools will carry a wrong custody answer through more steps, more smoothly. In our [earlier experiment](https://huggingface.co/blog/andreolf/we-asked-five-open-models-who-holds-your-money-at), pasting one row of the dataset into the prompt took five open models to 100% on these questions. The fix for facts is still retrieval, and it is cheap: the dataset is one file.
 
 ## Limits
 

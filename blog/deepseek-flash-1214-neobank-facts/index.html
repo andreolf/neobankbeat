@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeepSeek's new Flash checkpoint is built for agents. It knows the same neobank facts as the old one. · neobankbeat</title>
+<meta name="description" content="DeepSeek V4.1 Flash 1214 against the October checkpoint on 179 questions about 60 neobanks: 155 right against 157. Same knowledge, same mistakes.">
+<link rel="canonical" href="https://www.neobankbeat.com/blog/deepseek-flash-1214-neobank-facts/">
+<meta name="theme-color" content="#0A0A10">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="neobankbeat">
+<meta property="og:title" content="DeepSeek's new Flash checkpoint is built for agents. It knows the same neobank facts as the old one.">
+<meta property="og:description" content="DeepSeek V4.1 Flash 1214 against the October checkpoint on 179 questions about 60 neobanks: 155 right against 157. Same knowledge, same mistakes.">
+<meta property="og:url" content="https://www.neobankbeat.com/blog/deepseek-flash-1214-neobank-facts/">
+<meta property="og:image" content="https://www.neobankbeat.com/og/blog/deepseek-flash-1214-neobank-facts.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@neobankbeat">
+<meta name="twitter:image" content="https://www.neobankbeat.com/og/blog/deepseek-flash-1214-neobank-facts.png">
+<link rel="icon" href="/favicon.ico" sizes="64x64">
+<link rel="icon" type="image/png" href="/favicon.png" sizes="64x64">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="neobankbeat blog" href="/blog/feed.xml">
+<link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/noto-sans-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/blog/blog.css?v=02c6839585">
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};window.nbevt=function(n,d){try{va("event",{name:n,data:d||{}})}catch(_){}try{gtag("event",n,d||{})}catch(_){}};document.addEventListener("submit",function(e){if(e.target.classList&&e.target.classList.contains("nbform"))nbevt("subscribe",{page:location.pathname})},true)</script><script defer src="/_vercel/insights/script.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E3KE01L5DL"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());(function(){var s=screen.width+"x"+screen.height,go=function(){gtag("config","G-E3KE01L5DL")};if(navigator.webdriver||/^(800x600|1280x1200|1366x1366|1280x1600|1024x1024)$/.test(s))return;if(s=="1920x1080"&&/Linux/.test(navigator.platform)&&!/Android/.test(navigator.userAgent)&&!document.referrer){var e=["pointermove","keydown","wheel","touchstart"],h=function(){e.forEach(function(n){removeEventListener(n,h,true)});go()};e.forEach(function(n){addEventListener(n,h,true)});return}go()})()</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"DeepSeek's new Flash checkpoint is built for agents. It knows the same neobank facts as the old one.","description":"DeepSeek V4.1 Flash 1214 against the October checkpoint on 179 questions about 60 neobanks: 155 right against 157. Same knowledge, same mistakes.","datePublished":"2026-12-14","dateModified":"2026-12-14","author":{"@type":"Person","name":"Francesco Andreoli","url":"https://www.francesco-andreoli.com"},"publisher":{"@type":"Organization","name":"neobankbeat","url":"https://www.neobankbeat.com"},"image":"https://www.neobankbeat.com/og/blog/deepseek-flash-1214-neobank-facts.png","mainEntityOfPage":"https://www.neobankbeat.com/blog/deepseek-flash-1214-neobank-facts/","isPartOf":{"@type":"Blog","@id":"https://www.neobankbeat.com/blog/#blog"},"about":{"@type":"Dataset","@id":"https://www.neobankbeat.com/data/#dataset"}}
+</script>
+<style>.asof{font-family:var(--mono);font-size:11.5px;line-height:1.7;color:var(--dim);border-left:2px solid var(--line);padding:2px 0 2px 12px;margin:18px 0}.asof b{color:var(--muted);font-weight:600}.asof a{color:var(--accent)}</style>
+
+<!-- crumbs -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"neobankbeat","item":"https://www.neobankbeat.com/"},{"@type":"ListItem","position":2,"name":"blog","item":"https://www.neobankbeat.com/blog/"},{"@type":"ListItem","position":3,"name":"DeepSeek's new Flash checkpoint is built for agents. It knows the same neobank facts as the old one.","item":"https://www.neobankbeat.com/blog/deepseek-flash-1214-neobank-facts/"}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">skip to content</a>
+<header>
+  <div class="hwrap">
+    <a href="/" class="logo">neobank<span class="dot">beat</span></a>
+    <nav class="hnav" aria-label="Primary">
+      <a href="/">directory</a>
+      <a href="/report/">report</a>
+      <a href="/jobs/">jobs</a>
+      <details class="navdrawer">
+        <summary aria-label="Open menu">☰<span class="ndlbl">menu</span></summary>
+        <div class="navpanel">
+          <span class="ndclose" role="button" tabindex="0" aria-label="Close menu">✕ close</span>
+          <span class="ndhead">find a bank</span>
+          <a href="/browse/">browse<small>ready-made cuts — license, country, audience</small></a>
+          <a href="/fit/">find your fit<small>eight questions → your shortlist</small></a>
+          <a href="/ask/">ask AI<small>your question, answered from the dataset</small></a>
+          <a href="/vs/">compare<small>any two neobanks side by side</small></a>
+          <a href="/map/">world map<small>every neobank by country</small></a>
+          <a href="/database/">database<small>the whole dataset as a sortable table</small></a>
+          <a href="/matrix/">matrix<small>features compared in one grid</small></a>
+          <span class="ndhead">research</span>
+          <a href="/blog/" class="on">blog<small>deep dives grounded in the data</small></a>
+          <a href="/investors/">investors<small>who funds the neobanks</small></a>
+          <a href="/infra/">infrastructure<small>the rails and sponsor banks underneath</small></a>
+          <a href="/ai/">AI neobanks<small>where AI is verifiably in production</small></a>
+          <a href="/graveyard/">graveyard<small>dead neobanks, archived with cause</small></a>
+          <a href="/changelog/">changelog<small>every dataset change, in public</small></a>
+          <a href="/newsletters/">newsletters<small>the fintech reading list</small></a>
+          <span class="ndhead">chapters</span>
+          <a href="/africa/">Africa chapter<small>on-ground radar + data stewardship</small></a>
+          <a href="/latam/">Latin America chapter<small>seat open — radar + stewardship</small></a>
+          <a href="/asia/">Asia chapter<small>seat open — radar + stewardship</small></a>
+          <a href="/europe/">Europe chapter<small>seat open — radar + stewardship</small></a>
+          <a href="/north-america/">North America chapter<small>seat open — radar + stewardship</small></a>
+          <a href="/mena/">MENA chapter<small>seat open — radar + stewardship</small></a>
+          <a href="/oceania/">Oceania chapter<small>seat open — radar + stewardship</small></a>
+          <span class="ndhead">data</span>
+          <a href="/data/">dataset<small>field guide, methodology, downloads</small></a>
+          <a href="/data.json">data.json<small>every neobank, machine-readable</small></a>
+          <a href="/llms.txt">llms.txt<small>the guide for AI agents</small></a>
+          <a href="/mcp/">mcp server<small>query the data from your assistant</small></a>
+        </div>
+      </details>
+      <details class="langmenu">
+        <summary aria-label="Choose language">🌐<span class="lcar">▾</span></summary>
+        <div class="langpop">
+          <a href="/" onclick="window.nbevt&&nbevt('lang_switch',{to:'en'})">English</a>
+          <a href="/de/" onclick="window.nbevt&&nbevt('lang_switch',{to:'de'})">Deutsch</a>
+          <a href="/it/" onclick="window.nbevt&&nbevt('lang_switch',{to:'it'})">Italiano</a>
+          <a href="/fr/" onclick="window.nbevt&&nbevt('lang_switch',{to:'fr'})">Français</a>
+          <a href="/es/" onclick="window.nbevt&&nbevt('lang_switch',{to:'es'})">Español</a>
+          <a href="/pt/" onclick="window.nbevt&&nbevt('lang_switch',{to:'pt'})">Português</a>
+        </div>
+      </details>
+    <button class="bwbtn" id="bwtoggle" aria-pressed="false">◐ black &amp; white</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+<article>
+  <div class="eyebrow">ai and your money</div>
+  <h1>DeepSeek's new Flash checkpoint is built for agents. <em>It knows the same neobank facts as the old one.</em></h1>
+  <p class="meta"><b>December 14, 2026</b> · 5 min read · <a href="/blog/">← all posts</a> · <a href="/data/">the dataset</a></p>
+
+  <p>DeepSeek has a new checkpoint of its V4.1 Flash model, called 1214, aimed at agents: software that uses a terminal, calls tools and finishes multi-step work. The API keeps the same model name and price, and DeepSeek's own figures show a large jump on agent benchmarks. Those figures are vendor-reported, and we have not tried to reproduce them.</p>
+  <p>Our question is narrower. Agents are increasingly asked what this directory answers: is my money held by the company or by me, and is this thing actually a bank. <b>Does a checkpoint that is better at acting also know more?</b> We put 1214 and the October checkpoint, 1017, through the same three questions about the same 60 neobanks, on the same day.</p>
+
+  <div class="statgrid">
+    <div class="statcard"><div class="n">155</div><div class="l">of 179 right, December checkpoint</div></div>
+    <div class="statcard"><div class="n">157</div><div class="l">of 179 right, October checkpoint</div></div>
+    <div class="statcard a"><div class="n">21</div><div class="l">wrong answers in December</div></div>
+    <div class="statcard w"><div class="n">17</div><div class="l">of those on neobanks October also got wrong</div></div>
+  </div>
+
+  <p>Nothing moved. A two-answer gap on one run each is noise.</p>
+
+  <h2>The scores, question by question</h2>
+  <table>
+    <tr><th scope="col">Question</th><th scope="col">Checkpoint</th><th scope="col">Right</th><th scope="col">Unsure</th><th scope="col">Wrong</th></tr>
+    <tr><td>Who holds your money?</td><td>1214 (December)</td><td>53</td><td>2</td><td>5</td></tr>
+    <tr><td></td><td>1017 (October)</td><td>55</td><td>1</td><td>4</td></tr>
+    <tr><td>Is it a bank?</td><td>1214 (December)</td><td>57</td><td>0</td><td>2</td></tr>
+    <tr><td></td><td>1017 (October)</td><td>57</td><td>0</td><td>2</td></tr>
+    <tr><td>Where is it based?</td><td>1214 (December)</td><td>45</td><td>1</td><td>14</td></tr>
+    <tr><td></td><td>1017 (October)</td><td>45</td><td>1</td><td>14</td></tr>
+    <tr><td><b>All three</b></td><td><b>1214 (December)</b></td><td><b>155</b></td><td><b>3</b></td><td><b>21</b></td></tr>
+    <tr><td></td><td><b>1017 (October)</b></td><td><b>157</b></td><td><b>2</b></td><td><b>20</b></td></tr>
+  </table>
+  <p>The licence question has 59 answers, not 60, because one neobank in the sample has no single right answer there. The original September release of V4.1 Flash scored 55 right and 5 wrong on the custody question in November. That is three versions of the model with near-identical custody scores.</p>
+  <p>Both checkpoints sit near the top of <a href="https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard" target="_blank" rel="noopener">the leaderboard ↗</a> on custody and licence. This is a strong model on these questions, and it stayed strong.</p>
+
+  <h2>The same mistakes</h2>
+  <p>The more useful finding is which answers are wrong. Of the 21 answers the December checkpoint got wrong, 17 are on neobanks the October one also got wrong, and 13 of those are the identical wrong answer.</p>
+  <p><b>Custody.</b> Both checkpoints call Stables and FACILE self-custodial when the company holds the funds, and both call Kontigo and Solid custodial when the user holds the keys. December added one error: it moved 1inch Card from self-custodial, which was right, to custodial. Its other lost point is Exodus, where it returned an empty answer.</p>
+  <p><b>Licence.</b> Each checkpoint has two wrong. Both say Esh Bank is not a bank. They swapped the other one: December fixed Kit and broke Panacea Financial.</p>
+  <p><b>Country.</b> Fourteen wrong each, twelve of them the same neobanks. The pattern is the one we see across the whole board: the model answers with where the customers are, not where the company is. Yellow Card becomes Nigerian, Always.bank Brazilian, Veera Indian. Web3 apps registered in places such as Gibraltar, Malta or Puerto Rico get a guess.</p>
+  <p>So the December checkpoint did not learn new facts and did not forget old ones. A handful of answers flipped in each direction, which is what re-sampling the same knowledge looks like.</p>
+
+  <h2>What this means if you build agents</h2>
+  <p>None of this is a criticism of the checkpoint. It was trained to act, and nobody claimed it knew more.</p>
+  <p>It is a reminder of what an upgrade does and does not buy. An agent that is better at using tools will carry a wrong custody answer through more steps, more smoothly. In our <a href="/blog/ai-models-who-holds-your-money/">earlier test</a>, pasting one row of the dataset into the prompt took five open models to every answer right. The fix for facts is still to hand the model the record, and it is cheap: the data is <a href="/data/">free and MIT-licensed</a>.</p>
+
+  <h2>How we ran it, and its limits</h2>
+  <p>Three closed questions per neobank, with only the name and website, and the option to say "I don't know". An answer counts as right, wrong or unsure; unsure means the model said it did not know or gave no usable answer. Both checkpoints were called through Hugging Face Inference Providers at default settings, one run each. The six runs cost about six cents.</p>
+  <p>One run means differences of a few answers mean nothing; only the overlap in errors is a real signal. The 60 neobanks lean towards the hard cases, web3 and hybrid apps, so the scores are lower than they would be on a random sample. "Right" means "agrees with our records", and models have caught mistakes in those before. If you think a record is wrong, <a href="https://github.com/andreolf/neobankbeat/issues/new?labels=data-fix&amp;template=data-fix.yml" target="_blank" rel="noopener">tell us ↗</a>.</p>
+
+  <div class="callout"><span class="k">read next</span><a href="https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard" target="_blank" rel="noopener">the leaderboard ↗</a>, with every model on all three questions · <a href="https://huggingface.co/datasets/andreolf/neobank-facts-runs" target="_blank" rel="noopener">every raw answer from both checkpoints ↗</a> · <a href="/blog/ai-models-who-holds-your-money/">the first test: five models, 60 neobanks</a></div>
+
+  <p class="nbnote" style="font-size:12px">Run on 14 December 2026. Models: deepseek-ai/DeepSeek-V4.1-Flash-1214 and deepseek-ai/DeepSeek-V4.1-Flash-1017. Nothing here is financial advice.</p>
+
+  <div class="subscribe"><span class="k">stay on the beat</span><form class="nbform" action="https://neobankbeat.substack.com/subscribe" method="get" target="_blank" rel="noopener"><input type="email" name="email" required placeholder="you@example.com" aria-label="Email address"><button type="submit">subscribe →</button></form><p class="nbnote" style="margin:0 0 10px">free · via substack · unsubscribe anytime</p><p>New deep dives in your inbox. Also: <a href="/blog/feed.xml">RSS</a> · <a href="https://github.com/andreolf/neobankbeat">github</a> · <a href="/data.json">raw data</a></p></div>
+</article>
+</main>
+
+<footer><div class="fwrap fgrid">
+  <div class="fgrp"><span class="fh">find a job</span><a href="/jobs/">all jobs</a><a href="/jobs/at/">neobanks hiring</a><a href="/jobs/engineering/">engineering jobs</a><a href="/jobs/compliance/">compliance jobs</a></div>
+  <div class="fgrp"><span class="fh">choose a bank</span><a href="/">directory</a><a href="/browse/">browse</a><a href="/fit/">find your fit</a><a href="/vs/">compare</a><a href="/crypto-cards/">crypto cards</a><a href="/map/">world map</a><a href="/ask/">ask AI</a></div>
+  <div class="fgrp"><span class="fh">the industry</span><a href="/report/">report</a><a href="/investors/">investors</a><a href="/infra/">infra</a><a href="/blog/">blog</a><a href="/graveyard/">graveyard</a><a href="/africa/">africa radar</a><a href="/ai/">ai</a><a href="/newsletters/">newsletters</a></div>
+  <div class="fgrp"><span class="fh">open data & about</span><a href="/data/">dataset</a><a href="/data.json">data.json</a><a href="/llms.txt">llms.txt</a><a href="/mcp/">mcp server</a><a href="/faq/">faq</a><a href="/glossary/">glossary</a><a href="/changelog/">changelog</a><a href="/partner/">partner</a><a href="https://github.com/andreolf/neobankbeat" target="_blank" rel="noopener">github</a><a href="https://x.com/neobankbeat" target="_blank" rel="noopener">𝕏 @neobankbeat</a></div>
+  <div class="fmeta"><span>© neobankbeat · MIT</span><span class="langbar">🌐 <a href="/" onclick="window.nbevt&&nbevt('lang_switch',{to:'en'})">EN</a> · <a href="/de/" onclick="window.nbevt&&nbevt('lang_switch',{to:'de'})">DE</a> · <a href="/it/" onclick="window.nbevt&&nbevt('lang_switch',{to:'it'})">IT</a> · <a href="/fr/" onclick="window.nbevt&&nbevt('lang_switch',{to:'fr'})">FR</a> · <a href="/es/" onclick="window.nbevt&&nbevt('lang_switch',{to:'es'})">ES</a> · <a href="/pt/" onclick="window.nbevt&&nbevt('lang_switch',{to:'pt'})">PT</a></span></div>
+<script>document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('.ndclose');if(c){c.closest('details').removeAttribute('open');return}document.querySelectorAll('.navdrawer[open],.langmenu[open]').forEach(function(d){if(!d.contains(e.target)||e.target===d)d.removeAttribute('open')})});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.navdrawer[open],.langmenu[open]').forEach(function(d){d.removeAttribute('open')})})</script></div></footer>
+<script>(function(){var b=document.getElementById('bwtoggle');if(!b)return;function set(on){document.body.classList.toggle('bw',on);b.setAttribute('aria-pressed',String(on));b.textContent=on?'◑ color':'◐ black & white';try{localStorage.setItem('nbbw',on?'1':'0')}catch(e){}}try{if(localStorage.getItem('nbbw')==='1')set(true)}catch(e){}b.addEventListener('click',function(){set(!document.body.classList.contains('bw'))})})();</script>
+</body>
+</html>
