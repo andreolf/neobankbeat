@@ -3,12 +3,21 @@
  "total": 394,
  "releases": [
   {
-   "date": "2026-12-12",
+   "date": "2026-12-14",
    "tag": "data",
    "title": "Eight neobanks to the graveyard, after the first full recheck since October",
    "body": "Nothing had checked the active list for closures since 13 October, so every one of the 402 entries was rechecked: each homepage fetched, app-store listings read for the doubtful ones, and the news and regulator record searched for anything small, redirected or already flagged. Eight had closed or stopped taking customers. Greenwood closed every account on 19 November as its Coastal Community Bank program ended. MoCaFi filed for Chapter 7 in March. Paraguay's central bank put ueno bank into resolution on 2 November. Payy froze after a bridge exploit on 24 September and said its wallet would shut for good. Cypher was bought by Nium and switched off on 6 September. Buenbit became Nexo Argentina. Gnosis Pay and the 1inch Card are closed to new customers and end this month, on 20 and 18 December. Each is in the graveyard with its cause and date. 402 active becomes 394.",
    "links": [
     "/graveyard/"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "tag": "fix",
+   "title": "The language menu opens again on every page",
+   "body": "On a computer, clicking the globe in the header did nothing on any page except the home page: the list of languages opened, but the header cut it off before it could be seen. It now shows on profiles, comparisons, the blog, the jobs board and the translated pages. Phones were not affected.",
+   "links": [
+    "/it/"
    ]
   },
   {

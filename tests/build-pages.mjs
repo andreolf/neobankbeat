@@ -2014,7 +2014,7 @@ ${NEWSLETTERS.map(rowHtml).join('\n')}
     <td class="cat">${esc(e.kyc)}</td>
   </tr>`;
   const html = (head(`Stablecoin cards (U-cards) — ${cards.length} crypto cards compared · neobankbeat`,
-    `The U-card index: ${cards.length} stablecoin-spendable cards compared on custody, card network, cashback, yield and KYC — EtherFi Cash, KAST, RedotPay, Gnosis Pay, MetaMask Card, Bitget Wallet and more, from the open dataset.`,
+    `The U-card index: ${cards.length} stablecoin-spendable cards compared on custody, card network, cashback, yield and KYC — EtherFi Cash, KAST, RedotPay, MetaMask Card, Bitget Wallet and more, from the open dataset.`,
     url, ld, ogIf('cards.png')) + `
 <main class="wrap" id="main">
 <article>

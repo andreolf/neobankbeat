@@ -23,7 +23,8 @@ header{position:sticky;top:0;z-index:50;background:rgba(10,10,16,.85);backdrop-f
 .hwrap{max-width:1280px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;gap:16px}
 .logo{font-family:var(--mono);font-weight:700;font-size:16px;letter-spacing:-.5px;color:var(--text)}
 .logo .dot{color:var(--accent)}
-.hnav{margin-left:auto;display:flex;gap:16px;font-family:var(--mono);font-size:12.5px;color:var(--muted);align-items:center;overflow-x:auto}
+.hnav{margin-left:auto;display:flex;gap:16px;font-family:var(--mono);font-size:12.5px;color:var(--muted);align-items:center;flex-wrap:wrap;row-gap:6px}
+/* No overflow here: a scroll container clips the language menu, which opens below the nav. Narrow widths wrap instead. */
 .hnav a{color:var(--muted);white-space:nowrap}
 .hnav a:hover{color:var(--text);text-decoration:none}
 .hnav a.on{color:var(--accent);border-bottom:2px solid var(--accent);padding-bottom:2px}
