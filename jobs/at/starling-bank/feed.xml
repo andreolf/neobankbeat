@@ -5,8 +5,16 @@
   <link>https://www.neobankbeat.com/jobs/at/starling-bank/</link>
   <description>The newest open roles at Starling Bank, from its official careers page.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 13 Dec 2026 21:13:07 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 01:13:03 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/at/starling-bank/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title><![CDATA[Senior Product Manager - Onboarding (KYC/KYB) - Engine by Starling — Starling Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/starling-bank-549c804361/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/starling-bank-549c804361/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Product</category>
+    <description><![CDATA[Starling Bank · London, England, United Kingdom · onsite]]></description>
+  </item>
   <item>
     <title><![CDATA[Product Manager - Payments - Engine by Starling — Starling Bank]]></title>
     <link>https://www.neobankbeat.com/jobs/j/starling-bank-656b3ebb42/</link>
@@ -478,14 +486,6 @@
     <pubDate>Fri, 11 Sep 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Starling Bank · Manchester, England, United Kingdom · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Infrastructure Engineer (GCP) - Engine by Starling — Starling Bank]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/starling-bank-d10215a026-4/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/starling-bank-d10215a026-4/</guid>
-    <pubDate>Fri, 11 Sep 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Starling Bank · Southampton, England, United Kingdom · onsite]]></description>
   </item>
 </channel>
 </rss>
