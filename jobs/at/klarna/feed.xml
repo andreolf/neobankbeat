@@ -5,8 +5,16 @@
   <link>https://www.neobankbeat.com/jobs/at/klarna/</link>
   <description>The newest open roles at Klarna, from its official careers page.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 16 Dec 2026 02:08:35 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 16:57:54 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/at/klarna/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title><![CDATA[Lead Data Engineer — Credit — Klarna]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/klarna-f383c82f-b57a-4e37-96eb-87b28e0b7680/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/klarna-f383c82f-b57a-4e37-96eb-87b28e0b7680/</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Klarna · Stockholm · onsite]]></description>
+  </item>
   <item>
     <title><![CDATA[Senior Business Development Manager, Partner Success, New York City — Klarna]]></title>
     <link>https://www.neobankbeat.com/jobs/j/klarna-8769d1f5-7d94-434d-9f44-dfd6825b4a05/</link>
@@ -478,14 +486,6 @@
     <pubDate>Tue, 25 Aug 2026 09:00:00 +0000</pubDate>
     <category>Compliance &amp; Risk</category>
     <description><![CDATA[Klarna · Stockholm · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Analytics Manager - Consumer Credit Risk & Underwriting (Open Banking) — Klarna]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/klarna-41e6fe22-bc9f-455b-9b75-9406f754fccc/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/klarna-41e6fe22-bc9f-455b-9b75-9406f754fccc/</guid>
-    <pubDate>Fri, 21 Aug 2026 09:00:00 +0000</pubDate>
-    <category>Data &amp; AI</category>
-    <description><![CDATA[Klarna · Paris · onsite]]></description>
   </item>
 </channel>
 </rss>
