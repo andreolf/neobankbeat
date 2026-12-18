@@ -3,17 +3,193 @@
 <channel>
   <title>neobank jobs · neobankbeat</title>
   <link>https://www.neobankbeat.com/jobs/</link>
-  <description>The newest roles at 60 hiring neobanks, pulled directly from official career APIs. Full board: neobankbeat.com/jobs — raw data: /jobs/data.json.</description>
+  <description>The newest roles at 61 hiring neobanks, pulled directly from official career APIs. Full board: neobankbeat.com/jobs — raw data: /jobs/data.json.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 17 Dec 2026 12:45:27 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 12:22:46 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title><![CDATA[BUSINESS MANAGER | STRATEGY AND DATA — Banco Inter]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/banco-inter-4761413005/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/banco-inter-4761413005/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <title><![CDATA[Financial Controller — 1inch]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/1inch-92de1a3b-7454-43cc-878b-1e8dd77239c0/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/1inch-92de1a3b-7454-43cc-878b-1e8dd77239c0/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Finance &amp; Treasury</category>
+    <description><![CDATA[1inch · UK · hybrid]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Global Commercial Enablement Lead — Bybit]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-5058736101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5058736101/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Sales &amp; Partnerships</category>
+    <description><![CDATA[Bybit · Abu Dhabi, UAE; Dubai, UAE; Kuala Lumpur, Malaysia · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Java Backend Development Intern - Monitoring Platform — Bybit]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-5083488101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5083488101/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Bybit · Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Principal Site Reliability Engineer — Bybit]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-4948647101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4948647101/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Bybit · Hong Kong SAR; Kuala Lumpur, Malaysia · hybrid]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Visual and Motion Designer — Consensys (MetaMask)]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/consensys-metamask-8500138/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/consensys-metamask-8500138/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Design</category>
+    <description><![CDATA[Consensys (MetaMask) · UNITED STATES - Remote, EMEA - Remote, CANADA - Remote, LATAM - Remote · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Service Center Operations Manager — Moniepoint]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/moniepoint-4776246101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/moniepoint-4776246101/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Operations</category>
+    <description><![CDATA[Moniepoint · Lagos, Nigeria · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Credit Data Commercial Specialist — Monzo]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/monzo-8487400/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8487400/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Sales &amp; Partnerships</category>
+    <description><![CDATA[Monzo · Cardiff, London or Remote (UK) · £80–108K · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior FinCrime & Fraud Analyst — Monzo]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/monzo-8498522/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8498522/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Compliance &amp; Risk</category>
+    <description><![CDATA[Monzo · Dublin · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Principal Product Manager - Professional Trading Tools & Experience — OKX]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/okx-8004117003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-8004117003/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Product</category>
+    <description><![CDATA[OKX · Remote Roles - EMEA · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior/Staff Software Engineer, Liquidity Platform, Risk & Analytics — OKX]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/okx-8238432003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-8238432003/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[OKX · Hong Kong, Hong Kong SAR · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Software Engineer, Mobile, Web3 — OKX]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/okx-7777043003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-7777043003/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[OKX · Singapore, Singapore · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Software Engineer, Mobile, Web3 — OKX]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/okx-7777044003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-7777044003/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[OKX · Hong Kong, Hong Kong SAR · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Assistant General Counsel, Derivatives — Robinhood]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/robinhood-7997547/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-7997547/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>People &amp; Legal</category>
+    <description><![CDATA[Robinhood · Menlo Park, CA; New York, NY; Washington, DC · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Manager, Strategic Partnerships & Integrations — Robinhood]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/robinhood-8303985/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8303985/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Sales &amp; Partnerships</category>
+    <description><![CDATA[Robinhood · Chicago, IL; Clearwater, FL; Westlake, TX · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Software Developer, Compute — Robinhood]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/robinhood-8496628/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8496628/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Robinhood · Toronto, Canada · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Business Development Executive (Sales Assistant) — Tide]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/tide-8231411003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8231411003/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Sales &amp; Partnerships</category>
+    <description><![CDATA[Tide · India, Hyderabad · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Head of Product, Payroll — Tide]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/tide-8237638003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8237638003/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Product</category>
+    <description><![CDATA[Tide · United Kingdom · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Product Design Manager — Tide]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/tide-8178946003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8178946003/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
     <category>Other</category>
-    <description><![CDATA[Banco Inter · São Paulo, SP · onsite]]></description>
+    <description><![CDATA[Tide · United Kingdom · hybrid]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Operations Analyst (Automation & AI) — Tide]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/tide-8236939003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8236939003/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Data &amp; AI</category>
+    <description><![CDATA[Tide · India, Hyderabad · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Global Compliance Assurance Planning & Enablement Senior Manager — Wise]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/wise-744000167822138/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000167822138/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Compliance &amp; Risk</category>
+    <description><![CDATA[Wise · Hyderabad, IN · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Regulatory Compliance Officer - Malaysia — Wise]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/wise-744000167816909/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000167816909/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Compliance &amp; Risk</category>
+    <description><![CDATA[Wise · Kuala Lumpur, MY · hybrid]]></description>
+  </item>
+  <item>
+    <title><![CDATA[APAC Regional Technical Compliance Lead — Wise]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/wise-744000167810509/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000167810509/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Wise · Singapore, SG · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Automation Senior Analyst — Wise]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/wise-744000167797168/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000167797168/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Other</category>
+    <description><![CDATA[Wise · Singapore, SG · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[OPERATIONAL RISK & INTERNAL CONTROLS ANALYST II | OPERATIONAL RISK MG — Banco Inter]]></title>
@@ -22,6 +198,22 @@
     <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
     <category>Compliance &amp; Risk</category>
     <description><![CDATA[Banco Inter · Belo Horizonte, MG · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[SUMMER INTERNSHIP PROGRAM – 2027 (Miami, FL) — Banco Inter]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/banco-inter-4697715005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/banco-inter-4697715005/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Other</category>
+    <description><![CDATA[Banco Inter · Miami, FL · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Associate, Phone Support - DACH — Bitpanda]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/bitpanda-4721614101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bitpanda-4721614101/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Customer Support</category>
+    <description><![CDATA[Bitpanda · Vienna, Vienna, Austria · hybrid]]></description>
   </item>
   <item>
     <title><![CDATA[Senior Manager - Global Markets Operations — Bitpanda]]></title>
@@ -56,6 +248,38 @@
     <description><![CDATA[Bitpanda · Vienna, Vienna, Austria · onsite]]></description>
   </item>
   <item>
+    <title><![CDATA[Account Manager — Branch]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/branch-8227814003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/branch-8227814003/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Sales &amp; Partnerships</category>
+    <description><![CDATA[Branch · Remote, US · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Manager, Sales Development — Brex]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/brex-8475632002/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8475632002/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Sales &amp; Partnerships</category>
+    <description><![CDATA[Brex · San Francisco, California, United States · $135–170K · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Talent Brand Manager — Brex]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/brex-8965434002/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8965434002/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Marketing &amp; Growth</category>
+    <description><![CDATA[Brex · San Francisco, California, United States · $140–175K · hybrid]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Talent Brand Manager — Brex]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/brex-8970830002/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8970830002/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Marketing &amp; Growth</category>
+    <description><![CDATA[Brex · New York, New York, United States · $140–175K · hybrid]]></description>
+  </item>
+  <item>
     <title><![CDATA[AI Agent Architect — Bybit]]></title>
     <link>https://www.neobankbeat.com/jobs/j/bybit-5035675101/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5035675101/</guid>
@@ -88,14 +312,6 @@
     <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
   </item>
   <item>
-    <title><![CDATA[Asset/Wallet Operations — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5029213101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5029213101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Operations</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE; Europe - Remote; Hong Kong SAR · remote]]></description>
-  </item>
-  <item>
     <title><![CDATA[Backend and AI Agent Development Intern — Bybit]]></title>
     <link>https://www.neobankbeat.com/jobs/j/bybit-5057154101/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5057154101/</guid>
@@ -112,7 +328,7 @@
     <description><![CDATA[Bybit · Abu Dhabi, UAE · onsite]]></description>
   </item>
   <item>
-    <title><![CDATA[Blockchain Risk Control Analysit — Bybit]]></title>
+    <title><![CDATA[Blockchain Risk Control Analyst — Bybit]]></title>
     <link>https://www.neobankbeat.com/jobs/j/bybit-5078872101/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5078872101/</guid>
     <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
@@ -270,222 +486,6 @@
     <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
     <category>Data &amp; AI</category>
     <description><![CDATA[Bybit · Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Database Development Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4948701101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4948701101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Hong Kong SAR; Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Data Warehouse Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5039767101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5039767101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE; Hong Kong SAR · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Data Warehouse Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4866313101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4866313101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Deputy AMLO MiFID — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4878934101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4878934101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Compliance &amp; Risk</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[[EU] AML Specialist, KYB — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4988000101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4988000101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Compliance &amp; Risk</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[[EU] AML Specialist, Name Screening & Travel Rule — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4988006101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4988006101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Compliance &amp; Risk</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[[EU] Business Development Specialist,Mini EU — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5024579101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5024579101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Sales &amp; Partnerships</category>
-    <description><![CDATA[Bybit · Europe - Remote · remote]]></description>
-  </item>
-  <item>
-    <title><![CDATA[[EU] Business Development Specialist, Poland — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5024577101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5024577101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Sales &amp; Partnerships</category>
-    <description><![CDATA[Bybit · Poland - Remote · remote]]></description>
-  </item>
-  <item>
-    <title><![CDATA[[EU]  Compliance Lead, EMI — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5018826101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5018826101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Compliance &amp; Risk</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[[EU] Head of Internal Audit EU — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4954156101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4954156101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Compliance &amp; Risk</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[[EU]  ICT Incident Manager — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4970498101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4970498101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Other</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[[EU] ICT Risk Management Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5042463101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5042463101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[[EU] IT Manager — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5002796101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5002796101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Other</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[[EU] Lead/ Specialist Security Engineer — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5005752101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5005752101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[EU Legal Intern — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5073257101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5073257101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>People &amp; Legal</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[[EU] Payments Product Owner — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4996016101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4996016101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Product</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[EU People Coordination Specialist — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5059641101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5059641101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>People &amp; Legal</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[[EU] (Senior) Treasury Operations Manager — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4878932101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4878932101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Finance &amp; Treasury</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[[EU]Wallet Operations Manager — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5032899101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5032899101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Operations</category>
-    <description><![CDATA[Bybit · Vienna, Austria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Fiat Operations Lead - Turkey — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5042109101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5042109101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Operations</category>
-    <description><![CDATA[Bybit · Istanbul, Turkey · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[[Fiat] Payment Operations Specialist - Brazil — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-4944374101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4944374101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Operations</category>
-    <description><![CDATA[Bybit · Brazil · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Fiat Treasury Management Lead - Turkey — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5042108101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5042108101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Finance &amp; Treasury</category>
-    <description><![CDATA[Bybit · Istanbul, Turkey · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Governance Intern / Business Manager — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5048918101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5048918101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Other</category>
-    <description><![CDATA[Bybit · Europe - Remote · remote]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Growth Strategy Expert — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5044162101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5044162101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Marketing &amp; Growth</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Head of Commercial Enablement and Productivity — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5058736101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5058736101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Sales &amp; Partnerships</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE; Dubai, UAE; Kuala Lumpur, Malaysia · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Head of Financial Cloud Product — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5073163101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5073163101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Other</category>
-    <description><![CDATA[Bybit · Hong Kong SAR · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Head of Financial Cloud Product — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5048919101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5048919101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Other</category>
-    <description><![CDATA[Bybit · Abu Dhabi, UAE; Dubai, UAE; Kuala Lumpur, Malaysia · onsite]]></description>
   </item>
 </channel>
 </rss>
