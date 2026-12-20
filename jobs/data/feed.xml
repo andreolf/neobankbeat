@@ -5,8 +5,16 @@
   <link>https://www.neobankbeat.com/jobs/data/</link>
   <description>The newest data &amp; ai roles at hiring neobanks, from official career APIs.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 19 Dec 2026 11:46:54 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 11:54:10 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/data/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title><![CDATA[Financial Crime Compliance Data Scientist, Bulgaria — Crypto.com]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/crypto-com-75fb452d-5394-4db2-ba64-16d751be4764/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/crypto-com-75fb452d-5394-4db2-ba64-16d751be4764/</guid>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Data &amp; AI</category>
+    <description><![CDATA[Crypto.com · Sofia · hybrid]]></description>
+  </item>
   <item>
     <title><![CDATA[DATA ANALYST II | CRM & GROWTH — Banco Inter]]></title>
     <link>https://www.neobankbeat.com/jobs/j/banco-inter-4765055005/</link>
@@ -478,14 +486,6 @@
     <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
     <category>Data &amp; AI</category>
     <description><![CDATA[Trust Bank · Singapore · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Analytics Manager - CRM — Wise]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/wise-744000165780224/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000165780224/</guid>
-    <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Data &amp; AI</category>
-    <description><![CDATA[Wise · London, GB · hybrid]]></description>
   </item>
 </channel>
 </rss>

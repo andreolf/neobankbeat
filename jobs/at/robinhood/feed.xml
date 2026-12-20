@@ -5,8 +5,24 @@
   <link>https://www.neobankbeat.com/jobs/at/robinhood/</link>
   <description>The newest open roles at Robinhood, from its official careers page.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 19 Dec 2026 11:46:54 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 11:54:10 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/at/robinhood/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title><![CDATA[Staff Software Engineer — Robinhood]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/robinhood-8500641/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8500641/</guid>
+    <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Robinhood · Bellevue, WA · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Customer Experience Representative, Concierge — Robinhood]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/robinhood-7958748/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-7958748/</guid>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Customer Support</category>
+    <description><![CDATA[Robinhood · Denver, CO; Westlake, TX · onsite]]></description>
+  </item>
   <item>
     <title><![CDATA[Support Engineer — Robinhood]]></title>
     <link>https://www.neobankbeat.com/jobs/j/robinhood-8498950/</link>
@@ -86,14 +102,6 @@
     <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
     <category>Design</category>
     <description><![CDATA[Robinhood · Menlo Park, CA; New York, NY · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Staff Software Engineer — Robinhood]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/robinhood-8500641/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8500641/</guid>
-    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Robinhood · Bellevue, WA · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Staff Software Engineer, Tokenization — Robinhood]]></title>
@@ -478,14 +486,6 @@
     <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
     <category>Product</category>
     <description><![CDATA[Robinhood · Menlo Park, CA; New York, NY · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Software Engineer, Observability — Robinhood]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/robinhood-8265786/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8265786/</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Robinhood · Menlo Park, CA · onsite]]></description>
   </item>
 </channel>
 </rss>
