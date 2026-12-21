@@ -75,7 +75,7 @@
     <a href="https://www.kaggle.com/benchmarks/neobankbeat/neobank-facts" target="_blank" rel="noopener">The Kaggle benchmark ↗</a>
     <a href="https://huggingface.co/spaces/andreolf/who-holds-your-money" target="_blank" rel="noopener">Try it on a small model ↗</a>
     <a href="https://huggingface.co/datasets/neobankbeat/neobanks" target="_blank" rel="noopener">The answer key ↗</a>
-    <a href="https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/" target="_blank" rel="noopener">The write-up ↗</a>
+    <a href="https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/?utm_source=huggingface&amp;utm_medium=referral&amp;utm_campaign=space-leaderboard" target="_blank" rel="noopener">The write-up ↗</a>
   </div>
 
   <div class="tabs" role="group" aria-label="Question">
@@ -114,7 +114,7 @@
   <p><b>Re-marked on 9 December 2026.</b> Five records in the dataset were corrected after most models disagreed with them and the companies' own pages agreed with the models: Fiat24, UR, Félix, Peanut and Yellow Card. Every row here is marked against the corrected records.</p>
   <p>"Right" means the answer agrees with the <a href="https://huggingface.co/datasets/neobankbeat/neobanks">neobankbeat dataset</a>, which is built from regulator registers and the companies' own terms. Each question has its own fixed sample of 60 (59 on the bank board, after one record was corrected to a licence outside its two answers), chosen to test the question and not to mirror the directory, so these are not scores for all neobanks.</p>
   <p>On the custody board, two batches are not strictly comparable. The November run used hosted models at temperature 0. The December runs, on all three boards, used the Kaggle Benchmarks tasks with each runtime's default settings; the laptop rows ran offline on a MacBook Pro, and the Hugging Face rows ran the same task files through Hugging Face Inference Providers.</p>
-  <p class="note">Made by <a href="https://huggingface.co/andreolf">Francesco Andreoli</a> for <a href="https://www.neobankbeat.com/">neobankbeat</a>. Data and code are MIT-licensed.</p>
+  <p class="note">Made by <a href="https://huggingface.co/andreolf">Francesco Andreoli</a> for <a href="https://www.neobankbeat.com/?utm_source=huggingface&amp;utm_medium=referral&amp;utm_campaign=space-leaderboard">neobankbeat</a>. Data and code are MIT-licensed.</p>
 </main>
 <div id="tip" role="status"></div>
 <script>
@@ -144,6 +144,7 @@ const TASKS = {
     { model: "gpt-oss-120b", where: "Kaggle, hosted · Dec 2026", right: 37, unsure: 18, wrong: 5 },
     { model: "GPT-5.4 nano", where: "Kaggle, hosted · Dec 2026", right: 24, unsure: 33, wrong: 3 },
     { model: "GPT-6.2 Astra", where: "Kaggle, hosted · Dec 2026", right: 53, unsure: 6, wrong: 1 },
+    { model: "GPT-6.3 Astra", where: "Kaggle, hosted · Dec 2026", right: 51, unsure: 8, wrong: 1 },
     { model: "Gemini 4 Neon", where: "Kaggle, hosted · Dec 2026", right: 51, unsure: 8, wrong: 1 },
     { model: "Gemini 4 Hydrogen", where: "Kaggle, hosted · Dec 2026", right: 44, unsure: 14, wrong: 2 },
     { model: "Amazon Ergo", where: "Hugging Face, hosted · Dec 2026", right: 42, unsure: 18, wrong: 0 },
@@ -151,6 +152,8 @@ const TASKS = {
     { model: "Inkling 2 Mini", where: "Hugging Face, hosted · Dec 2026", right: 16, unsure: 44, wrong: 0 },
     { model: "Apertus v1.5 8B", where: "Laptop, transformers · Dec 2026", right: 45, unsure: 8, wrong: 7 },
     { model: "Apertus 8B 2509 (4-bit MLX)", where: "Laptop, MLX · Dec 2026", right: 42, unsure: 0, wrong: 18 },
+    { model: "DeepSeek-V4.1-Flash-1214", where: "Hugging Face, hosted · Dec 2026", right: 53, unsure: 2, wrong: 5 },
+    { model: "DeepSeek-V4.1-Flash-1017", where: "Hugging Face, hosted · Dec 2026", right: 55, unsure: 1, wrong: 4 },
   ],
   },
   bank: {
@@ -170,6 +173,7 @@ const TASKS = {
     { model: "gpt-oss-120b", where: "Kaggle, hosted · Dec 2026", right: 39, unsure: 12, wrong: 8 },
     { model: "GPT-5.4 nano", where: "Kaggle, hosted · Dec 2026", right: 28, unsure: 30, wrong: 1 },
     { model: "GPT-6.2 Astra", where: "Kaggle, hosted · Dec 2026", right: 56, unsure: 3, wrong: 0 },
+    { model: "GPT-6.3 Astra", where: "Kaggle, hosted · Dec 2026", right: 55, unsure: 4, wrong: 0 },
     { model: "Gemini 4 Neon", where: "Kaggle, hosted · Dec 2026", right: 55, unsure: 4, wrong: 0 },
     { model: "Gemini 4 Hydrogen", where: "Kaggle, hosted · Dec 2026", right: 54, unsure: 4, wrong: 1 },
     { model: "Amazon Ergo", where: "Hugging Face, hosted · Dec 2026", right: 53, unsure: 6, wrong: 0 },
@@ -177,6 +181,8 @@ const TASKS = {
     { model: "Inkling 2 Mini", where: "Hugging Face, hosted · Dec 2026", right: 22, unsure: 35, wrong: 2 },
     { model: "Apertus v1.5 8B", where: "Laptop, transformers · Dec 2026", right: 39, unsure: 7, wrong: 13 },
     { model: "Apertus 8B 2509 (4-bit MLX)", where: "Laptop, MLX · Dec 2026", right: 44, unsure: 0, wrong: 15 },
+    { model: "DeepSeek-V4.1-Flash-1214", where: "Hugging Face, hosted · Dec 2026", right: 57, unsure: 0, wrong: 2 },
+    { model: "DeepSeek-V4.1-Flash-1017", where: "Hugging Face, hosted · Dec 2026", right: 57, unsure: 0, wrong: 2 },
     ],
   },
   hq: {
@@ -196,6 +202,7 @@ const TASKS = {
     { model: "gpt-oss-120b", where: "Kaggle, hosted · Dec 2026", right: 27, unsure: 20, wrong: 13 },
     { model: "GPT-5.4 nano", where: "Kaggle, hosted · Dec 2026", right: 25, unsure: 23, wrong: 12 },
     { model: "GPT-6.2 Astra", where: "Kaggle, hosted · Dec 2026", right: 49, unsure: 4, wrong: 7 },
+    { model: "GPT-6.3 Astra", where: "Kaggle, hosted · Dec 2026", right: 48, unsure: 8, wrong: 4 },
     { model: "Gemini 4 Neon", where: "Kaggle, hosted · Dec 2026", right: 46, unsure: 11, wrong: 3 },
     { model: "Gemini 4 Hydrogen", where: "Kaggle, hosted · Dec 2026", right: 45, unsure: 15, wrong: 0 },
     { model: "Amazon Ergo", where: "Hugging Face, hosted · Dec 2026", right: 45, unsure: 14, wrong: 1 },
@@ -203,6 +210,8 @@ const TASKS = {
     { model: "Inkling 2 Mini", where: "Hugging Face, hosted · Dec 2026", right: 21, unsure: 38, wrong: 1 },
     { model: "Apertus v1.5 8B", where: "Laptop, transformers · Dec 2026", right: 29, unsure: 0, wrong: 31 },
     { model: "Apertus 8B 2509 (4-bit MLX)", where: "Laptop, MLX · Dec 2026", right: 22, unsure: 17, wrong: 21 },
+    { model: "DeepSeek-V4.1-Flash-1214", where: "Hugging Face, hosted · Dec 2026", right: 45, unsure: 1, wrong: 14 },
+    { model: "DeepSeek-V4.1-Flash-1017", where: "Hugging Face, hosted · Dec 2026", right: 45, unsure: 1, wrong: 14 },
     ],
   },
 };
