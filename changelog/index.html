@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Changelog — every change to the neobank dataset · neobankbeat</title>
-<meta name="description" content="Every change to the open neobank dataset, from version history: 402 tracked entities, 55 added and 10 removed since launch.">
+<meta name="description" content="Every change to the open neobank dataset, from version history: 394 tracked entities, 55 added and 18 removed since launch.">
 <link rel="canonical" href="https://www.neobankbeat.com/changelog/">
 <meta name="theme-color" content="#0A0A10">
 <meta property="og:type" content="website">
@@ -49,7 +49,7 @@
 .rlinks a{color:var(--text);margin-right:16px;white-space:nowrap}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"neobankbeat dataset changelog","url":"https://www.neobankbeat.com/changelog/","description":"Every addition, removal and update to the open dataset of 402 tracked neobanks, generated from version history.","isPartOf":{"@type":"WebSite","name":"neobankbeat","url":"https://www.neobankbeat.com"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"neobankbeat","item":"https://www.neobankbeat.com/"},{"@type":"ListItem","position":2,"name":"changelog","item":"https://www.neobankbeat.com/changelog/"}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"neobankbeat dataset changelog","url":"https://www.neobankbeat.com/changelog/","description":"Every addition, removal and update to the open dataset of 394 tracked neobanks, generated from version history.","isPartOf":{"@type":"WebSite","name":"neobankbeat","url":"https://www.neobankbeat.com"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"neobankbeat","item":"https://www.neobankbeat.com/"},{"@type":"ListItem","position":2,"name":"changelog","item":"https://www.neobankbeat.com/changelog/"}]}]}
 </script>
 </head>
 <body>
@@ -116,11 +116,17 @@
 <article>
   <div class="eyebrow">the changelog</div>
   <h1>every change to <em>the dataset</em></h1>
-  <p class="meta">What we shipped, plus every dataset change straight from version history — nothing hidden. <b>402 entities tracked</b> · 55 added and 10 removed since launch · last change December 11, 2026. Removed ≠ deleted: every delisting is archived with its cause of death in <a href="/graveyard/">the graveyard</a>. Also machine-readable: <a href="/changelog/changelog.json">changelog.json</a>.</p>
+  <p class="meta">What we shipped, plus every dataset change straight from version history — nothing hidden. <b>394 entities tracked</b> · 55 added and 18 removed since launch · last change December 12, 2026. Removed ≠ deleted: every delisting is archived with its cause of death in <a href="/graveyard/">the graveyard</a>. Also machine-readable: <a href="/changelog/changelog.json">changelog.json</a>.</p>
   <p>A directory is only as good as its maintenance, so the maintenance is public. Below: what we shipped for you, then every change to the data itself.</p>
 
   <h2 class="relh">product &amp; platform</h2>
   <p class="relsub">New surfaces, fields and capabilities — things you can now do that you couldn't a week ago.</p>
+  <div class="centry rel">
+    <div class="chead"><span class="cdate">December 25, 2026</span><span class="reltag">data</span></div>
+    <div class="ctitle">Eight neobanks to the graveyard, after the first full recheck since October</div>
+    <div class="cplain">Nothing had checked the active list for closures since 13 October, so on 12 December every one of the 402 entries was rechecked: each homepage fetched, app-store listings read for the doubtful ones, and the news and regulator record searched for anything small, redirected or already flagged. Eight had closed or stopped taking customers. Greenwood closed every account on 19 November as its Coastal Community Bank program ended. MoCaFi filed for Chapter 7 in March. Paraguay's central bank put ueno bank into resolution on 2 November. Payy froze after a bridge exploit on 24 September and said its wallet would shut for good. Cypher was bought by Nium and switched off on 6 September. Buenbit became Nexo Argentina. Gnosis Pay and the 1inch Card had closed to new customers and announced their end for 20 and 18 December. Each is in the graveyard with its cause and date. 402 active becomes 394.</div>
+    <div class="rlinks"><a href="/graveyard/">the graveyard →</a></div>
+  </div>
   <div class="centry rel">
     <div class="chead"><span class="cdate">December 15, 2026</span><span class="reltag">new</span></div>
     <div class="ctitle">GPT-6.3 Astra on the leaderboard</div>
@@ -406,7 +412,7 @@
   <div class="centry rel">
     <div class="chead"><span class="cdate">August 11, 2026</span><span class="reltag">new</span></div>
     <div class="ctitle">MCP server for AI assistants</div>
-    <div class="cplain">Point Claude — or any Model Context Protocol client — at neobankbeat and it answers from the live, cited dataset instead of stale training memory. Five read-only tools over all 402 neobanks.</div>
+    <div class="cplain">Point Claude — or any Model Context Protocol client — at neobankbeat and it answers from the live, cited dataset instead of stale training memory. Five read-only tools over all 394 neobanks.</div>
     <div class="rlinks"><a href="/mcp/">how to use it →</a><a href="/blog/neobankbeat-mcp-server/">launch post →</a></div>
   </div>
   <div class="centry rel">
@@ -436,6 +442,12 @@
 
   <h2 class="relh">dataset changes</h2>
   <p class="relsub">Generated straight from version history — additions link to their profiles, removals stay on the record. Neobanks die quietly, and <a href="/blog/why-neobanks-die/">the deaths are data too</a>. Every entry maps to a real change in <a href="/data.json">data.json</a>.</p>
+  <div class="centry">
+    <div class="chead"><span class="cdate">December 12, 2026</span><span class="ctotal">394 tracked</span></div>
+    <div class="cplain">Eight delistings, the first full pass since October.</div>
+    <div class="csub"><span class="clbl">under the hood</span>Graveyard recheck: eight delistings, the first full pass since October</div>
+<div class="chg del"><span class="sign">−8</span> removed: <span class="gone">Greenwood</span>, <span class="gone">MoCaFi</span>, <span class="gone">ueno bank</span>, <span class="gone">Buenbit</span>, <span class="gone">Payy</span>, <span class="gone">Gnosis Pay</span>, <span class="gone">Cypher</span>, <span class="gone">1inch Card</span></div>
+  </div>
   <div class="centry">
     <div class="chead"><span class="cdate">December 11, 2026</span><span class="ctotal">402 tracked</span></div>
     <div class="cplain">Four neobanks in, the rest checked and held or left out.</div>
@@ -496,7 +508,7 @@
     <div class="cplain">Three delistings, stale rails fixed, three posts queued.</div>
     <div class="csub"><span class="clbl">under the hood</span>Sponsor banks rechecked: three delistings, stale rails fixed, three posts queued</div>
 <div class="chg del"><span class="sign">−3</span> removed: <span class="gone">Copper</span>, <span class="gone">Charlie</span>, <span class="gone">Ellevest</span></div>
-<div class="chg upd"><span class="sign">~6</span> updated: <a href="/n/dave/">Dave</a>, <a href="/n/step/">Step</a>, <a href="/n/till-financial/">Till Financial</a>, <a href="/n/gohenry/">GoHenry</a>, <a href="/n/mercury/">Mercury</a>, <a href="/n/greenwood/">Greenwood</a></div>
+<div class="chg upd"><span class="sign">~6</span> updated: <a href="/n/dave/">Dave</a>, <a href="/n/step/">Step</a>, <a href="/n/till-financial/">Till Financial</a>, <a href="/n/gohenry/">GoHenry</a>, <a href="/n/mercury/">Mercury</a>, <span class="gone">Greenwood</span></div>
   </div>
   <div class="centry">
     <div class="chead"><span class="cdate">October 5, 2026</span><span class="ctotal">385 tracked</span></div>
