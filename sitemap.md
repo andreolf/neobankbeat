@@ -86,6 +86,7 @@
 - [neobank licences by region](https://www.neobankbeat.com/blog/neobank-licences-by-region/) (2026-11-11)
 - [us neobank charter wave](https://www.neobankbeat.com/blog/us-neobank-charter-wave/) (2026-11-18)
 - [ai models who holds your money](https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/) (2026-12-07)
+- [deepseek flash 1214 neobank facts](https://www.neobankbeat.com/blog/deepseek-flash-1214-neobank-facts/) (2026-12-14)
 
 ## Neobank profiles (394)
 

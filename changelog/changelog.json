@@ -1,14 +1,33 @@
 {
- "generated": "2026-12-12",
- "total": 394,
+ "generated": "2026-12-11",
+ "total": 402,
  "releases": [
   {
-   "date": "2026-12-14",
-   "tag": "data",
-   "title": "Eight neobanks to the graveyard, after the first full recheck since October",
-   "body": "Nothing had checked the active list for closures since 13 October, so every one of the 402 entries was rechecked: each homepage fetched, app-store listings read for the doubtful ones, and the news and regulator record searched for anything small, redirected or already flagged. Eight had closed or stopped taking customers. Greenwood closed every account on 19 November as its Coastal Community Bank program ended. MoCaFi filed for Chapter 7 in March. Paraguay's central bank put ueno bank into resolution on 2 November. Payy froze after a bridge exploit on 24 September and said its wallet would shut for good. Cypher was bought by Nium and switched off on 6 September. Buenbit became Nexo Argentina. Gnosis Pay and the 1inch Card are closed to new customers and end this month, on 20 and 18 December. Each is in the graveyard with its cause and date. 402 active becomes 394.",
+   "date": "2026-12-15",
+   "tag": "new",
+   "title": "GPT-6.3 Astra on the leaderboard",
+   "body": "We put GPT-6.3 Astra through the same three questions about neobanks. It got 154 of 179 answers right, against 158 for GPT-6.2 Astra. It gave fewer confident wrong answers, 5 against 8, and said it did not know more often, 20 times against 13. One run each, so gaps this small could be noise.",
    "links": [
-    "/graveyard/"
+    "https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "tag": "new",
+   "title": "New post: DeepSeek's agent checkpoint knows the same neobank facts",
+   "body": "A new post compares DeepSeek's two V4.1 Flash checkpoints on the three leaderboard questions. The December one, built for agent work, got 155 of 179 answers right; October got 157. Of December's 21 wrong answers, 17 are on neobanks October also got wrong. Better at acting is not the same as knowing more.",
+   "links": [
+    "/blog/deepseek-flash-1214-neobank-facts/",
+    "https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "tag": "new",
+   "title": "DeepSeek's December checkpoint on the leaderboard, next to October's",
+   "body": "DeepSeek has a new V4.1 Flash checkpoint, 1214, aimed at agent work. We put it and the October checkpoint, 1017, through the same three questions on the same day. On neobank facts nothing moved: the December checkpoint got 155 of 179 answers right and 21 wrong, the October one 157 right and 20 wrong. Both miss the same things, mostly where newer web3 apps are based. One run each.",
+   "links": [
+    "https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard"
    ]
   },
   {
@@ -457,7 +476,7 @@
    "date": "2026-08-11",
    "tag": "new",
    "title": "MCP server for AI assistants",
-   "body": "Point Claude — or any Model Context Protocol client — at neobankbeat and it answers from the live, cited dataset instead of stale training memory. Five read-only tools over all 394 neobanks.",
+   "body": "Point Claude — or any Model Context Protocol client — at neobankbeat and it answers from the live, cited dataset instead of stale training memory. Five read-only tools over all 402 neobanks.",
    "links": [
     "/mcp/",
     "/blog/neobankbeat-mcp-server/"
@@ -505,24 +524,6 @@
   }
  ],
  "entries": [
-  {
-   "date": "2026-12-12",
-   "summary": "Eight delistings, the first full pass since October.",
-   "subject": "Graveyard recheck: eight delistings, the first full pass since October",
-   "total": 394,
-   "added": [],
-   "removed": [
-    "Greenwood",
-    "MoCaFi",
-    "ueno bank",
-    "Buenbit",
-    "Payy",
-    "Gnosis Pay",
-    "Cypher",
-    "1inch Card"
-   ],
-   "updated": []
-  },
   {
    "date": "2026-12-11",
    "summary": "Four neobanks in, the rest checked and held or left out.",
