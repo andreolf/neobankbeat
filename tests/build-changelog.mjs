@@ -56,6 +56,9 @@ const plainOf = subj => (PLAIN.find(([re]) => re.test(subj)) || [])[1] || humani
    whole language). The dataset section below is generated; this list is
    maintained by hand. Newest first; dates are the ship (merge) date. */
 const RELEASES = [
+  { date: '2026-12-25', tag: 'fix', title: 'Two headquarters corrected: UglyCash and Meru',
+    body: 'In the model test, no model agreed with our record of where five neobanks are based, so we checked those records again. Two were wrong. UglyCash is based in San Francisco, not San Juan: the Puerto Rico address on its legal page belongs to the regulator. Meru is run by a Florida company with its corporate address in Miami, not one in Bogotá. Mine and Ethena Pay stay as they were. So does Solid, whose own pages name two different companies. The published model scores were marked against the old records and have not been changed.',
+    links: [['/n/uglycash/', 'UglyCash'], ['/n/meru/', 'Meru']] },
   { date: '2026-12-15', tag: 'new', title: 'GPT-6.3 Astra on the leaderboard',
     body: 'We put GPT-6.3 Astra through the same three questions about neobanks. It got 154 of 179 answers right, against 158 for GPT-6.2 Astra. It gave fewer confident wrong answers, 5 against 8, and said it did not know more often, 20 times against 13. One run each, so gaps this small could be noise.',
     links: [['https://huggingface.co/spaces/andreolf/who-holds-your-money-leaderboard', 'the leaderboard']] },

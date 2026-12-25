@@ -380,7 +380,7 @@ Made by Francesco Andreoli (https://www.francesco-andreoli.com). MIT license —
 - [Bitso](https://www.neobankbeat.com/n/bitso/): hybrid · Custodial · Licensed bank · Mexico City, MX · founded 2014 · 10M customers
 - [DolarApp](https://www.neobankbeat.com/n/dolarapp/): hybrid · Custodial · Partner-bank model · Mexico City, MX · founded 2021
 - [Littio](https://www.neobankbeat.com/n/littio/): hybrid · Custodial · Other / mixed · Bogotá, CO · founded 2021
-- [Meru](https://www.neobankbeat.com/n/meru/): hybrid · Custodial · VASP / MSB / crypto licenses · Bogotá, CO · founded 2021
+- [Meru](https://www.neobankbeat.com/n/meru/): hybrid · Custodial · VASP / MSB / crypto licenses · Miami, US · founded 2021
 - [Airtm](https://www.neobankbeat.com/n/airtm/): hybrid · Custodial · VASP / MSB / crypto licenses · Mexico City, MX · founded 2015
 - [Félix](https://www.neobankbeat.com/n/felix/): hybrid · Custodial · Partner-bank model · Miami, US · founded 2022 · AI in production: interface
 - [Chipper Cash](https://www.neobankbeat.com/n/chipper-cash/): hybrid · Custodial · E-money institution · San Francisco, US · founded 2018
@@ -437,7 +437,7 @@ Made by Francesco Andreoli (https://www.francesco-andreoli.com). MIT license —
 - [Moon](https://www.neobankbeat.com/n/moon/): web3-native · Self-custodial · Self-custodial software · — · founded 2022
 - [Moto](https://www.neobankbeat.com/n/moto/): web3-native · Self-custodial · Other / mixed · New York, US · founded 2025
 - [WeFi](https://www.neobankbeat.com/n/wefi/): web3-native · Self-custodial · Self-custodial software · — · founded 2023
-- [UglyCash](https://www.neobankbeat.com/n/uglycash/): web3-native · Custodial · VASP / MSB / crypto licenses · San Juan, PR · founded 2023
+- [UglyCash](https://www.neobankbeat.com/n/uglycash/): web3-native · Custodial · VASP / MSB / crypto licenses · San Francisco, US · founded 2023
 - [Decaf](https://www.neobankbeat.com/n/decaf/): web3-native · Self-custodial · Self-custodial software · — · founded 2022
 - [SurfCash](https://www.neobankbeat.com/n/surfcash/): web3-native · Self-custodial · Self-custodial software · — · founded 2025
 - [Onboard](https://www.neobankbeat.com/n/onboard/): web3-native · Self-custodial · Self-custodial software · Lagos, NG · founded 2021

@@ -1,7 +1,17 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-25",
  "total": 402,
  "releases": [
+  {
+   "date": "2026-12-25",
+   "tag": "fix",
+   "title": "Two headquarters corrected: UglyCash and Meru",
+   "body": "In the model test, no model agreed with our record of where five neobanks are based, so we checked those records again. Two were wrong. UglyCash is based in San Francisco, not San Juan: the Puerto Rico address on its legal page belongs to the regulator. Meru is run by a Florida company with its corporate address in Miami, not one in Bogotá. Mine and Ethena Pay stay as they were. So does Solid, whose own pages name two different companies. The published model scores were marked against the old records and have not been changed.",
+   "links": [
+    "/n/uglycash/",
+    "/n/meru/"
+   ]
+  },
   {
    "date": "2026-12-15",
    "tag": "new",
@@ -524,6 +534,18 @@
   }
  ],
  "entries": [
+  {
+   "date": "2026-12-25",
+   "summary": "Correct the headquarters of UglyCash and Meru.",
+   "subject": "Correct the headquarters of UglyCash and Meru",
+   "total": 402,
+   "added": [],
+   "removed": [],
+   "updated": [
+    "Meru",
+    "UglyCash"
+   ]
+  },
   {
    "date": "2026-12-11",
    "summary": "Four neobanks in, the rest checked and held or left out.",
