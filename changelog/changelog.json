@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "total": 394,
  "releases": [
   {
@@ -543,6 +543,24 @@
   }
  ],
  "entries": [
+  {
+   "date": "2026-12-26",
+   "summary": "Eight delistings, the first full pass since October.",
+   "subject": "Graveyard recheck: eight delistings, the first full pass since October",
+   "total": 394,
+   "added": [],
+   "removed": [
+    "Greenwood",
+    "MoCaFi",
+    "ueno bank",
+    "Buenbit",
+    "Payy",
+    "Gnosis Pay",
+    "Cypher",
+    "1inch Card"
+   ],
+   "updated": []
+  },
   {
    "date": "2026-12-25",
    "summary": "Correct the headquarters of UglyCash and Meru.",
