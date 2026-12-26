@@ -1,15 +1,15 @@
 # neobankbeat — sitemap
 
-> Every page on [neobankbeat.com](https://www.neobankbeat.com/), grouped by section. Machine-readable data lives at [/data.json](https://www.neobankbeat.com/data.json); the agent guide at [/llms.txt](https://www.neobankbeat.com/llms.txt). Updated 2026-12-25.
+> Every page on [neobankbeat.com](https://www.neobankbeat.com/), grouped by section. Machine-readable data lives at [/data.json](https://www.neobankbeat.com/data.json); the agent guide at [/llms.txt](https://www.neobankbeat.com/llms.txt). Updated 2026-12-26.
 
 ## Main
 
-- [Directory](https://www.neobankbeat.com/) — searchable grid of all 402 neobanks
+- [Directory](https://www.neobankbeat.com/) — searchable grid of all 394 neobanks
 - [Browse](https://www.neobankbeat.com/browse/) — 59 ready-made cuts of the dataset by license, KYC, region and audience
 - [Find your fit](https://www.neobankbeat.com/fit/) — 8-step self-assessment with sliders and live match count, plus country landers for 17 markets
 - [FAQ](https://www.neobankbeat.com/faq/) — 23 honest answers
 - [Glossary](https://www.neobankbeat.com/glossary/) — 50 terms defined
-- [Investors in neobanks](https://www.neobankbeat.com/investors/) — VC → portfolio map, with a profile page per investor (219 firms)
+- [Investors in neobanks](https://www.neobankbeat.com/investors/) — VC → portfolio map, with a profile page per investor (217 firms)
 - [Infra for neobanks](https://www.neobankbeat.com/infra/) — sponsor banks, card issuers and stablecoin rails mapped to the neobanks running on them (107 providers)
 - [Newsletters](https://www.neobankbeat.com/newsletters/) — the 10 neobank & fintech newsletters worth reading, with authors
 - [Stablecoin cards (U-cards)](https://www.neobankbeat.com/stablecoin-cards/) — every stablecoin-spendable card compared on custody, cashback, yield and KYC
@@ -88,7 +88,7 @@
 - [ai models who holds your money](https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/) (2026-12-07)
 - [deepseek flash 1214 neobank facts](https://www.neobankbeat.com/blog/deepseek-flash-1214-neobank-facts/) (2026-12-14)
 
-## Neobank profiles (402)
+## Neobank profiles (394)
 
 - [Chime](https://www.neobankbeat.com/n/chime/)
 - [Varo](https://www.neobankbeat.com/n/varo/)
@@ -120,8 +120,6 @@
 - [Panacea Financial](https://www.neobankbeat.com/n/panacea-financial/)
 - [Purple](https://www.neobankbeat.com/n/purple/)
 - [True Link](https://www.neobankbeat.com/n/true-link/)
-- [Greenwood](https://www.neobankbeat.com/n/greenwood/)
-- [MoCaFi](https://www.neobankbeat.com/n/mocafi/)
 - [Majority](https://www.neobankbeat.com/n/majority/)
 - [Zolve](https://www.neobankbeat.com/n/zolve/)
 - [Comun](https://www.neobankbeat.com/n/comun/)
@@ -212,7 +210,6 @@
 - [Naranja X](https://www.neobankbeat.com/n/naranja-x/)
 - [Brubank](https://www.neobankbeat.com/n/brubank/)
 - [Prex](https://www.neobankbeat.com/n/prex/)
-- [ueno bank](https://www.neobankbeat.com/n/ueno-bank/)
 - [Nequi](https://www.neobankbeat.com/n/nequi/)
 - [Daviplata](https://www.neobankbeat.com/n/daviplata/)
 - [Movii](https://www.neobankbeat.com/n/movii/)
@@ -353,7 +350,6 @@
 - [Lemon](https://www.neobankbeat.com/n/lemon/)
 - [Belo](https://www.neobankbeat.com/n/belo/)
 - [Ripio](https://www.neobankbeat.com/n/ripio/)
-- [Buenbit](https://www.neobankbeat.com/n/buenbit/)
 - [Bitso](https://www.neobankbeat.com/n/bitso/)
 - [DolarApp](https://www.neobankbeat.com/n/dolarapp/)
 - [Littio](https://www.neobankbeat.com/n/littio/)
@@ -377,8 +373,6 @@
 - [Trust Wallet](https://www.neobankbeat.com/n/trust-wallet/)
 - [Exodus](https://www.neobankbeat.com/n/exodus/)
 - [Zengo](https://www.neobankbeat.com/n/zengo/)
-- [Payy](https://www.neobankbeat.com/n/payy/)
-- [Gnosis Pay](https://www.neobankbeat.com/n/gnosis-pay/)
 - [Holyheld](https://www.neobankbeat.com/n/holyheld/)
 - [EtherFi Cash](https://www.neobankbeat.com/n/etherfi-cash/)
 - [Avici](https://www.neobankbeat.com/n/avici/)
@@ -389,10 +383,8 @@
 - [Tria](https://www.neobankbeat.com/n/tria/)
 - [Karta](https://www.neobankbeat.com/n/karta/)
 - [Hyperbeat](https://www.neobankbeat.com/n/hyperbeat/)
-- [Cypher](https://www.neobankbeat.com/n/cypher/)
 - [Solayer Emerald](https://www.neobankbeat.com/n/solayer-emerald/)
 - [Exa](https://www.neobankbeat.com/n/exa/)
-- [1inch Card](https://www.neobankbeat.com/n/1inch-card/)
 - [SafePal](https://www.neobankbeat.com/n/safepal/)
 - [Tangem](https://www.neobankbeat.com/n/tangem/)
 - [Bitget Wallet](https://www.neobankbeat.com/n/bitget-wallet/)
@@ -493,7 +485,7 @@
 - [Odola](https://www.neobankbeat.com/n/odola/)
 - [Ownbit](https://www.neobankbeat.com/n/ownbit/)
 
-## Comparisons (188)
+## Comparisons (185)
 
 - [Chime vs Current](https://www.neobankbeat.com/vs/chime-vs-current/)
 - [Chime vs Varo](https://www.neobankbeat.com/vs/chime-vs-varo/)
@@ -550,9 +542,6 @@
 - [Xapo Bank vs Revolut](https://www.neobankbeat.com/vs/xapo-bank-vs-revolut/)
 - [MetaMask vs Phantom](https://www.neobankbeat.com/vs/metamask-vs-phantom/)
 - [Trust Wallet vs Exodus](https://www.neobankbeat.com/vs/trust-wallet-vs-exodus/)
-- [Gnosis Pay vs EtherFi Cash](https://www.neobankbeat.com/vs/gnosis-pay-vs-etherfi-cash/)
-- [Gnosis Pay vs Payy](https://www.neobankbeat.com/vs/gnosis-pay-vs-payy/)
-- [1inch Card vs Gnosis Pay](https://www.neobankbeat.com/vs/1inch-card-vs-gnosis-pay/)
 - [Zengo vs Trust Wallet](https://www.neobankbeat.com/vs/zengo-vs-trust-wallet/)
 - [MiniPay vs Daimo](https://www.neobankbeat.com/vs/minipay-vs-daimo/)
 - [Rainbow vs MetaMask](https://www.neobankbeat.com/vs/rainbow-vs-metamask/)
@@ -608,7 +597,6 @@
 - [Grasshopper vs Newtek Bank](https://www.neobankbeat.com/vs/grasshopper-vs-newtek-bank/)
 - [Found vs Karat](https://www.neobankbeat.com/vs/found-vs-karat/)
 - [Lili vs Karat](https://www.neobankbeat.com/vs/lili-vs-karat/)
-- [Greenwood vs MoCaFi](https://www.neobankbeat.com/vs/greenwood-vs-mocafi/)
 - [Majority vs Zolve](https://www.neobankbeat.com/vs/majority-vs-zolve/)
 - [Majority vs Comun](https://www.neobankbeat.com/vs/majority-vs-comun/)
 - [Majority vs DNERO](https://www.neobankbeat.com/vs/majority-vs-dnero/)
@@ -683,6 +671,7 @@
 - [Flex vs Shield](https://www.neobankbeat.com/vs/flex-vs-shield/)
 - [Karta vs Fizen](https://www.neobankbeat.com/vs/karta-vs-fizen/)
 - [Karta vs SurfCash](https://www.neobankbeat.com/vs/karta-vs-surfcash/)
+- [Fizen vs SurfCash](https://www.neobankbeat.com/vs/fizen-vs-surfcash/)
 
 ## Topic hubs (59)
 
@@ -748,4 +737,4 @@
 
 ## Per-neobank answer pages
 
-Every profile has a "who owns it" page (402) answering who is behind the brand — parent company, license holder, sponsor bank, disclosed investors — and an "alternatives" page (401) ranking its closest peers, e.g. `https://www.neobankbeat.com/n/<slug>/who-owns/` and `https://www.neobankbeat.com/n/<slug>/alternatives/`.
+Every profile has a "who owns it" page (394) answering who is behind the brand — parent company, license holder, sponsor bank, disclosed investors — and an "alternatives" page (393) ranking its closest peers, e.g. `https://www.neobankbeat.com/n/<slug>/who-owns/` and `https://www.neobankbeat.com/n/<slug>/alternatives/`.

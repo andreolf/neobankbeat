@@ -5,12 +5,12 @@
   "url": "https://www.neobankbeat.com/",
   "source": "https://github.com/andreolf/neobankbeat",
   "license": "MIT",
-  "total": 402,
+  "total": 394,
   "counts": {
-   "traditional": 277,
-   "hybrid": 65,
-   "web3_native": 60,
-   "niche_audience": 142
+   "traditional": 274,
+   "hybrid": 64,
+   "web3_native": 56,
+   "niche_audience": 140
   },
   "field_notes": {
    "category": "traditional = licensed fiat, custodial · hybrid = fiat + custodial crypto · web3-native = self-custodial, on-chain-first",
@@ -2594,171 +2594,6 @@
     "card_network": null
    },
    "funding_stage": null
-  },
-  {
-   "name": "Greenwood",
-   "category": "traditional",
-   "audience": "Black community",
-   "region": "US",
-   "hq": "Tulsa, US",
-   "founded": 2020,
-   "custody": "Custodial",
-   "regulation_type": "Partner-bank model",
-   "card_network": "MC",
-   "card_type": "Debit",
-   "cashback": null,
-   "yield": null,
-   "stablecoins": false,
-   "kyc": "Yes",
-   "domain": "gogreenwood.com",
-   "website": "https://gogreenwood.com",
-   "active_regions": [
-    "North America"
-   ],
-   "note": "Digital banking for Black + Latino communities.",
-   "story": "Named for Tulsa's Black Wall Street; digital banking recirculating capital in Black and Latino communities.",
-   "license": "Partner bank (Coastal Community Bank); Mastercard debit; FDIC pass-through",
-   "founders": "Ryan Glover, Killer Mike, Andrew Young",
-   "funding": "~$40M+ raised",
-   "privacy_url": "https://gogreenwood.com/privacy-policy/",
-   "x_handle": "Greenwood",
-   "countries": [
-    "United States"
-   ],
-   "investors": [
-    {
-     "name": "Truist",
-     "website": "https://truist.com"
-    },
-    {
-     "name": "Bank of America",
-     "website": "https://bankofamerica.com"
-    },
-    {
-     "name": "SoftBank",
-     "website": "https://softbank.jp"
-    }
-   ],
-   "slug": "greenwood",
-   "features": {
-    "apple_pay": null,
-    "google_pay": null,
-    "api": null,
-    "webhooks": null,
-    "oauth": null,
-    "sandbox": null,
-    "business_accounts": null,
-    "virtual_cards": null,
-    "physical_cards": null,
-    "iban": null,
-    "self_custody": null,
-    "mpc": null,
-    "yield_bearing": null,
-    "savings": null,
-    "lending": null,
-    "investing": null,
-    "treasury": null,
-    "crypto": null,
-    "stablecoin_native": null
-   },
-   "stablecoin_tickers": [],
-   "fx_markup_pct": null,
-   "cashback_pct": null,
-   "yield_pct": null,
-   "payment_rails": null,
-   "card_networks": [
-    "Mastercard"
-   ],
-   "card_form": null,
-   "card_funding": [
-    "debit"
-   ],
-   "timeline": null,
-   "partners": {
-    "issuer": null,
-    "partner_bank": null,
-    "treasury": null,
-    "identity": null,
-    "kyc_provider": null,
-    "card_network": null
-   },
-   "funding_stage": "Series A"
-  },
-  {
-   "name": "MoCaFi",
-   "category": "traditional",
-   "audience": "Black community",
-   "region": "US",
-   "hq": "New York, US",
-   "founded": 2016,
-   "custody": "Custodial",
-   "regulation_type": "Partner-bank model",
-   "card_network": "MC",
-   "card_type": "Debit",
-   "cashback": null,
-   "yield": null,
-   "stablecoins": false,
-   "kyc": "Yes",
-   "domain": "mocafi.com",
-   "website": "https://mocafi.com",
-   "active_regions": [
-    "North America"
-   ],
-   "note": "Closing the racial wealth gap via public-sector rails.",
-   "story": "Ex-JPMorgan banker's answer to Ferguson: closing the racial wealth gap via public-sector disbursement rails.",
-   "license": "Partner bank (Sunrise Banks, N.A., Member FDIC) for accounts and Mastercard debit",
-   "founders": "Wole Coaxum",
-   "funding": "~$30M+ raised",
-   "terms_url": "https://www.mocafi.com/terms-of-service",
-   "privacy_url": "https://www.mocafi.com/privacy-policy",
-   "x_handle": "MoCaFi",
-   "countries": [
-    "United States"
-   ],
-   "slug": "mocafi",
-   "features": {
-    "apple_pay": null,
-    "google_pay": null,
-    "api": null,
-    "webhooks": null,
-    "oauth": null,
-    "sandbox": null,
-    "business_accounts": null,
-    "virtual_cards": null,
-    "physical_cards": null,
-    "iban": null,
-    "self_custody": null,
-    "mpc": null,
-    "yield_bearing": null,
-    "savings": null,
-    "lending": null,
-    "investing": null,
-    "treasury": null,
-    "crypto": null,
-    "stablecoin_native": null
-   },
-   "stablecoin_tickers": [],
-   "fx_markup_pct": null,
-   "cashback_pct": null,
-   "yield_pct": null,
-   "payment_rails": null,
-   "card_networks": [
-    "Mastercard"
-   ],
-   "card_form": null,
-   "card_funding": [
-    "debit"
-   ],
-   "timeline": null,
-   "partners": {
-    "issuer": null,
-    "partner_bank": null,
-    "treasury": null,
-    "identity": null,
-    "kyc_provider": null,
-    "card_network": null
-   },
-   "funding_stage": "Series A"
   },
   {
    "name": "Majority",
@@ -9996,74 +9831,6 @@
    "card_form": null,
    "card_funding": [
     "prepaid"
-   ],
-   "timeline": null,
-   "partners": {
-    "issuer": null,
-    "partner_bank": null,
-    "treasury": null,
-    "identity": null,
-    "kyc_provider": null,
-    "card_network": null
-   },
-   "funding_stage": null
-  },
-  {
-   "name": "ueno bank",
-   "category": "traditional",
-   "audience": "general",
-   "region": "LatAm",
-   "hq": "Asunción, PY",
-   "founded": 2021,
-   "custody": "Custodial",
-   "regulation_type": "Licensed bank",
-   "card_network": "Visa",
-   "card_type": "Debit + credit",
-   "cashback": null,
-   "yield": "Deposits",
-   "stablecoins": false,
-   "kyc": "Yes",
-   "domain": "ueno.com.py",
-   "website": "https://ueno.com.py",
-   "active_regions": [
-    "Latin America"
-   ],
-   "note": "Paraguay's fast-growing digital bank.",
-   "license": "Bank license (PY)",
-   "slug": "ueno-bank",
-   "features": {
-    "apple_pay": null,
-    "google_pay": null,
-    "api": null,
-    "webhooks": null,
-    "oauth": null,
-    "sandbox": null,
-    "business_accounts": null,
-    "virtual_cards": null,
-    "physical_cards": null,
-    "iban": null,
-    "self_custody": null,
-    "mpc": null,
-    "yield_bearing": true,
-    "savings": null,
-    "lending": null,
-    "investing": null,
-    "treasury": null,
-    "crypto": null,
-    "stablecoin_native": null
-   },
-   "stablecoin_tickers": [],
-   "fx_markup_pct": null,
-   "cashback_pct": null,
-   "yield_pct": null,
-   "payment_rails": null,
-   "card_networks": [
-    "Visa"
-   ],
-   "card_form": null,
-   "card_funding": [
-    "debit",
-    "credit"
    ],
    "timeline": null,
    "partners": {
@@ -20857,75 +20624,6 @@
    "funding_stage": "Series B"
   },
   {
-   "name": "Buenbit",
-   "category": "hybrid",
-   "audience": "general",
-   "region": "LatAm",
-   "hq": "Buenos Aires, AR",
-   "founded": 2018,
-   "custody": "Custodial",
-   "regulation_type": "VASP / MSB / crypto licenses",
-   "card_network": "MC",
-   "card_type": "Prepaid",
-   "cashback": "Crypto cashback",
-   "yield": "DAI/USDC yield",
-   "stablecoins": true,
-   "kyc": "Yes",
-   "domain": "buenbit.com",
-   "website": "https://buenbit.com",
-   "active_regions": [
-    "Latin America"
-   ],
-   "note": "Stablecoin-heavy AR exchange + card.",
-   "license": "VASP — registered PSAV with CNV (Argentina); stablecoin-focused exchange + card",
-   "founders": "Federico Ogue",
-   "funding": "~$11M raised",
-   "slug": "buenbit",
-   "features": {
-    "apple_pay": null,
-    "google_pay": null,
-    "api": null,
-    "webhooks": null,
-    "oauth": null,
-    "sandbox": null,
-    "business_accounts": null,
-    "virtual_cards": null,
-    "physical_cards": null,
-    "iban": null,
-    "self_custody": null,
-    "mpc": null,
-    "yield_bearing": true,
-    "savings": null,
-    "lending": null,
-    "investing": null,
-    "treasury": null,
-    "crypto": true,
-    "stablecoin_native": null
-   },
-   "stablecoin_tickers": null,
-   "fx_markup_pct": null,
-   "cashback_pct": null,
-   "yield_pct": null,
-   "payment_rails": null,
-   "card_networks": [
-    "Mastercard"
-   ],
-   "card_form": null,
-   "card_funding": [
-    "prepaid"
-   ],
-   "timeline": null,
-   "partners": {
-    "issuer": null,
-    "partner_bank": null,
-    "treasury": null,
-    "identity": null,
-    "kyc_provider": null,
-    "card_network": null
-   },
-   "funding_stage": "Seed"
-  },
-  {
    "name": "Bitso",
    "category": "hybrid",
    "audience": "general",
@@ -22868,176 +22566,6 @@
    "funding_stage": "Acquired"
   },
   {
-   "name": "Payy",
-   "category": "web3-native",
-   "audience": "general",
-   "region": "Global",
-   "hq": "New York, US",
-   "founded": 2023,
-   "custody": "Self-custodial",
-   "regulation_type": "Self-custodial software",
-   "card_network": "Visa",
-   "card_type": "Virtual + physical",
-   "cashback": "Points",
-   "yield": null,
-   "stablecoins": true,
-   "kyc": "Card only",
-   "domain": "payy.network",
-   "website": "https://payy.network",
-   "active_regions": [
-    "North America",
-    "Europe",
-    "Latin America",
-    "Africa",
-    "MENA",
-    "Asia",
-    "Oceania"
-   ],
-   "note": "ZK-private stablecoin L2 + card; ~$220M volume.",
-   "story": "Private-by-default stablecoin payments: balances hidden with zero-knowledge proofs, spendable on a Visa.",
-   "license": "Self-custodial ZK L2; card via issuer partners",
-   "founders": "Polybase Labs (Sid Gandhi + team)",
-   "terms_url": "https://payy.network/terms",
-   "privacy_url": "https://payy.network/privacy",
-   "x_handle": "payy_link",
-   "countries": [
-    "Global"
-   ],
-   "volume": {
-    "figure": "~$220M",
-    "metric": "cumulative volume, 2025",
-    "source": "company PR"
-   },
-   "slug": "payy",
-   "features": {
-    "apple_pay": null,
-    "google_pay": null,
-    "api": null,
-    "webhooks": null,
-    "oauth": null,
-    "sandbox": null,
-    "business_accounts": null,
-    "virtual_cards": null,
-    "physical_cards": true,
-    "iban": null,
-    "self_custody": true,
-    "mpc": null,
-    "yield_bearing": null,
-    "savings": null,
-    "lending": null,
-    "investing": null,
-    "treasury": null,
-    "crypto": true,
-    "stablecoin_native": true
-   },
-   "stablecoin_tickers": null,
-   "fx_markup_pct": null,
-   "cashback_pct": null,
-   "yield_pct": null,
-   "payment_rails": null,
-   "card_networks": [
-    "Visa"
-   ],
-   "card_form": [
-    "virtual",
-    "physical"
-   ],
-   "card_funding": null,
-   "timeline": null,
-   "partners": {
-    "issuer": null,
-    "partner_bank": null,
-    "treasury": null,
-    "identity": null,
-    "kyc_provider": null,
-    "card_network": null
-   },
-   "funding_stage": null
-  },
-  {
-   "name": "Gnosis Pay",
-   "category": "web3-native",
-   "audience": "general",
-   "region": "Europe",
-   "hq": "Zug, CH",
-   "founded": 2023,
-   "custody": "Self-custodial",
-   "regulation_type": "E-money institution",
-   "card_network": "Visa",
-   "card_type": "Virtual + physical",
-   "cashback": "Up to 4% (GNO)",
-   "yield": "DeFi via Safe",
-   "stablecoins": true,
-   "kyc": "Card only",
-   "domain": "gnosispay.com",
-   "website": "https://gnosispay.com",
-   "active_regions": [
-    "Europe"
-   ],
-   "note": "Card wired to your own Safe on Gnosis Chain.",
-   "story": "The first onchain bank account: a Visa card wired directly to a Safe smart account on Gnosis Chain.",
-   "license": "E-money via Monavate (UK/EU); funds in your own Safe",
-   "founders": "Stefan George, Martin Köppelmann",
-   "funding": "~$12.5M raised",
-   "x_handle": "gnosispay",
-   "countries": [
-    "United Kingdom",
-    "European Union",
-    "Brazil"
-   ],
-   "services": [
-    "on-ramp",
-    "fiat-payin",
-    "iban",
-    "crypto-cards"
-   ],
-   "slug": "gnosis-pay",
-   "features": {
-    "apple_pay": null,
-    "google_pay": null,
-    "api": null,
-    "webhooks": null,
-    "oauth": null,
-    "sandbox": null,
-    "business_accounts": null,
-    "virtual_cards": null,
-    "physical_cards": true,
-    "iban": true,
-    "self_custody": true,
-    "mpc": null,
-    "yield_bearing": true,
-    "savings": null,
-    "lending": null,
-    "investing": null,
-    "treasury": null,
-    "crypto": true,
-    "stablecoin_native": true
-   },
-   "stablecoin_tickers": null,
-   "fx_markup_pct": null,
-   "cashback_pct": null,
-   "yield_pct": null,
-   "payment_rails": null,
-   "card_networks": [
-    "Visa"
-   ],
-   "card_form": [
-    "virtual",
-    "physical"
-   ],
-   "card_funding": null,
-   "timeline": null,
-   "partners": {
-    "issuer": null,
-    "partner_bank": null,
-    "treasury": null,
-    "identity": null,
-    "kyc_provider": null,
-    "card_network": null
-   },
-   "funding_stage": "Seed"
-  },
-  {
    "name": "Holyheld",
    "category": "web3-native",
    "audience": "freelancers & creators",
@@ -23841,80 +23369,6 @@
    "funding_stage": "Seed"
   },
   {
-   "name": "Cypher",
-   "category": "web3-native",
-   "audience": "general",
-   "region": "Global",
-   "hq": "—",
-   "founded": 2022,
-   "custody": "Self-custodial",
-   "regulation_type": "Self-custodial software",
-   "card_network": "Visa",
-   "card_type": "Virtual + physical",
-   "cashback": "Rewards",
-   "yield": null,
-   "stablecoins": true,
-   "kyc": "Card only",
-   "domain": "cypherhq.io",
-   "website": "https://cypherhq.io",
-   "active_regions": [
-    "North America",
-    "Europe",
-    "Latin America",
-    "Africa",
-    "MENA",
-    "Asia",
-    "Oceania"
-   ],
-   "note": "Multichain card; also powers Moonwell Card.",
-   "license": "Self-custodial; principal card programs",
-   "slug": "cypher",
-   "features": {
-    "apple_pay": null,
-    "google_pay": null,
-    "api": null,
-    "webhooks": null,
-    "oauth": null,
-    "sandbox": null,
-    "business_accounts": null,
-    "virtual_cards": null,
-    "physical_cards": true,
-    "iban": null,
-    "self_custody": true,
-    "mpc": null,
-    "yield_bearing": null,
-    "savings": null,
-    "lending": null,
-    "investing": null,
-    "treasury": null,
-    "crypto": true,
-    "stablecoin_native": true
-   },
-   "stablecoin_tickers": null,
-   "fx_markup_pct": null,
-   "cashback_pct": null,
-   "yield_pct": null,
-   "payment_rails": null,
-   "card_networks": [
-    "Visa"
-   ],
-   "card_form": [
-    "virtual",
-    "physical"
-   ],
-   "card_funding": null,
-   "timeline": null,
-   "partners": {
-    "issuer": null,
-    "partner_bank": null,
-    "treasury": null,
-    "identity": null,
-    "kyc_provider": null,
-    "card_network": null
-   },
-   "funding_stage": null
-  },
-  {
    "name": "Solayer Emerald",
    "category": "web3-native",
    "audience": "general",
@@ -24051,80 +23505,6 @@
     "physical"
    ],
    "card_funding": null,
-   "timeline": null,
-   "partners": {
-    "issuer": null,
-    "partner_bank": null,
-    "treasury": null,
-    "identity": null,
-    "kyc_provider": null,
-    "card_network": null
-   },
-   "funding_stage": null
-  },
-  {
-   "name": "1inch Card",
-   "category": "web3-native",
-   "audience": "general",
-   "region": "Global",
-   "hq": "Dubai, AE",
-   "founded": 2023,
-   "custody": "Self-custodial",
-   "regulation_type": "Self-custodial software",
-   "card_network": "Visa",
-   "card_type": "Debit",
-   "cashback": "Up to 2%",
-   "yield": null,
-   "stablecoins": true,
-   "kyc": "Card only",
-   "domain": "1inch.io",
-   "website": "https://1inch.io",
-   "active_regions": [
-    "North America",
-    "Europe",
-    "Latin America",
-    "Africa",
-    "MENA",
-    "Asia",
-    "Oceania"
-   ],
-   "note": "Wallet-linked card; fees offset rewards.",
-   "license": "Self-custodial; card via Baanx/Crypto Life",
-   "founders": "Sergej Kunz, Anton Bukov (1inch)",
-   "slug": "1inch-card",
-   "features": {
-    "apple_pay": null,
-    "google_pay": null,
-    "api": null,
-    "webhooks": null,
-    "oauth": null,
-    "sandbox": null,
-    "business_accounts": null,
-    "virtual_cards": null,
-    "physical_cards": null,
-    "iban": null,
-    "self_custody": true,
-    "mpc": null,
-    "yield_bearing": null,
-    "savings": null,
-    "lending": null,
-    "investing": null,
-    "treasury": null,
-    "crypto": true,
-    "stablecoin_native": true
-   },
-   "stablecoin_tickers": null,
-   "fx_markup_pct": null,
-   "cashback_pct": null,
-   "yield_pct": null,
-   "payment_rails": null,
-   "card_networks": [
-    "Visa"
-   ],
-   "card_form": null,
-   "card_funding": [
-    "debit"
-   ],
    "timeline": null,
    "partners": {
     "issuer": null,
@@ -31638,6 +31018,313 @@
   }
  ],
  "graveyard": [
+  {
+   "name": "Greenwood",
+   "category": "traditional",
+   "audience": "Black community",
+   "region": "US",
+   "hq": "Tulsa, US",
+   "founded": 2020,
+   "custody": "Custodial",
+   "regulation_type": "Partner-bank model",
+   "card_network": "MC",
+   "card_type": "Debit",
+   "cashback": null,
+   "yield": null,
+   "stablecoins": false,
+   "kyc": "Yes",
+   "domain": "gogreenwood.com",
+   "website": "https://gogreenwood.com",
+   "active_regions": [
+    "North America"
+   ],
+   "note": "Digital banking for Black + Latino communities.",
+   "story": "Named for Tulsa's Black Wall Street; digital banking recirculating capital in Black and Latino communities.",
+   "license": "Partner bank (Coastal Community Bank); Mastercard debit; FDIC pass-through",
+   "founders": "Ryan Glover, Killer Mike, Andrew Young",
+   "funding": "~$40M+ raised",
+   "privacy_url": "https://gogreenwood.com/privacy-policy/",
+   "x_handle": "Greenwood",
+   "countries": [
+    "United States"
+   ],
+   "investors": [
+    {
+     "name": "Truist",
+     "website": "https://truist.com"
+    },
+    {
+     "name": "Bank of America",
+     "website": "https://bankofamerica.com"
+    },
+    {
+     "name": "SoftBank",
+     "website": "https://softbank.jp"
+    }
+   ],
+   "status": "delisted",
+   "delisted": "2026-12-12",
+   "cause": {
+    "kind": "wound-down",
+    "summary": "Closed every account at the end of 19 November 2026, announced on 13 October, as its banking program with Coastal Community Bank ended. Nothing was transferred: members had to move their own money and were invited to open an account with DreamFi, a separate company Greenwood called a partner. No reason was given."
+   }
+  },
+  {
+   "name": "MoCaFi",
+   "category": "traditional",
+   "audience": "Black community",
+   "region": "US",
+   "hq": "New York, US",
+   "founded": 2016,
+   "custody": "Custodial",
+   "regulation_type": "Partner-bank model",
+   "card_network": "MC",
+   "card_type": "Debit",
+   "cashback": null,
+   "yield": null,
+   "stablecoins": false,
+   "kyc": "Yes",
+   "domain": "mocafi.com",
+   "website": "https://mocafi.com",
+   "active_regions": [
+    "North America"
+   ],
+   "note": "Closing the racial wealth gap via public-sector rails.",
+   "story": "Ex-JPMorgan banker's answer to Ferguson: closing the racial wealth gap via public-sector disbursement rails.",
+   "license": "Partner bank (Sunrise Banks, N.A., Member FDIC) for accounts and Mastercard debit",
+   "founders": "Wole Coaxum",
+   "funding": "~$30M+ raised",
+   "terms_url": "https://www.mocafi.com/terms-of-service",
+   "privacy_url": "https://www.mocafi.com/privacy-policy",
+   "x_handle": "MoCaFi",
+   "countries": [
+    "United States"
+   ],
+   "status": "delisted",
+   "delisted": "2026-12-12",
+   "cause": {
+    "kind": "wound-down",
+    "summary": "Filed for Chapter 7 liquidation in March 2026. Founder Wole Coaxum said the loss of a major programme central to its revenue left no credible path to continue as a going concern, and that customers were moved off during the wind-down; its website went dark."
+   }
+  },
+  {
+   "name": "ueno bank",
+   "category": "traditional",
+   "audience": "general",
+   "region": "LatAm",
+   "hq": "Asunción, PY",
+   "founded": 2021,
+   "custody": "Custodial",
+   "regulation_type": "Licensed bank",
+   "card_network": "Visa",
+   "card_type": "Debit + credit",
+   "cashback": null,
+   "yield": "Deposits",
+   "stablecoins": false,
+   "kyc": "Yes",
+   "domain": "ueno.com.py",
+   "website": "https://ueno.com.py",
+   "active_regions": [
+    "Latin America"
+   ],
+   "note": "Paraguay's fast-growing digital bank.",
+   "license": "Bank license (PY)",
+   "status": "delisted",
+   "delisted": "2026-12-12",
+   "cause": {
+    "kind": "regulator",
+    "summary": "Paraguay's central bank opened resolution proceedings on 2 November 2026 under Law 2334/03, announced the next morning, after adjustments left its solvency ratio below half the legal minimum. Accounts and cards for nearly 3 million customers were frozen; deposits are being repaid through the deposit guarantee fund and moved, with its sound assets, to other banks."
+   }
+  },
+  {
+   "name": "Buenbit",
+   "category": "hybrid",
+   "audience": "general",
+   "region": "LatAm",
+   "hq": "Buenos Aires, AR",
+   "founded": 2018,
+   "custody": "Custodial",
+   "regulation_type": "VASP / MSB / crypto licenses",
+   "card_network": "MC",
+   "card_type": "Prepaid",
+   "cashback": "Crypto cashback",
+   "yield": "DAI/USDC yield",
+   "stablecoins": true,
+   "kyc": "Yes",
+   "domain": "buenbit.com",
+   "website": "https://buenbit.com",
+   "active_regions": [
+    "Latin America"
+   ],
+   "note": "Stablecoin-heavy AR exchange + card.",
+   "license": "VASP — registered PSAV with CNV (Argentina); stablecoin-focused exchange + card",
+   "founders": "Federico Ogue",
+   "funding": "~$11M raised",
+   "status": "delisted",
+   "delisted": "2026-12-12",
+   "cause": {
+    "kind": "acquired",
+    "summary": "Acquired by Nexo, announced 11 December 2025. The brand was retired in what Nexo called a one-to-one transition: the same Argentine entity, CNV registration, team and clients now operate as Nexo Argentina, and buenbit.com forwards to Nexo, which is listed in the directory in its own right."
+   }
+  },
+  {
+   "name": "Payy",
+   "category": "web3-native",
+   "audience": "general",
+   "region": "Global",
+   "hq": "New York, US",
+   "founded": 2023,
+   "custody": "Self-custodial",
+   "regulation_type": "Self-custodial software",
+   "card_network": "Visa",
+   "card_type": "Virtual + physical",
+   "cashback": "Points",
+   "yield": null,
+   "stablecoins": true,
+   "kyc": "Card only",
+   "domain": "payy.network",
+   "website": "https://payy.network",
+   "active_regions": [
+    "North America",
+    "Europe",
+    "Latin America",
+    "Africa",
+    "MENA",
+    "Asia",
+    "Oceania"
+   ],
+   "note": "ZK-private stablecoin L2 + card; ~$220M volume.",
+   "story": "Private-by-default stablecoin payments: balances hidden with zero-knowledge proofs, spendable on a Visa.",
+   "license": "Self-custodial ZK L2; card via issuer partners",
+   "founders": "Polybase Labs (Sid Gandhi + team)",
+   "terms_url": "https://payy.network/terms",
+   "privacy_url": "https://payy.network/privacy",
+   "x_handle": "payy_link",
+   "countries": [
+    "Global"
+   ],
+   "status": "delisted",
+   "delisted": "2026-12-12",
+   "cause": {
+    "kind": "wound-down",
+    "summary": "Its Ethereum bridge contract was drained of about $1.83M in USDC on 24 September 2026, and deposits, withdrawals, transfers and card purchases were paused. On 13 October it opened a 30-day claims window and said the Payy wallet would shut permanently when it closed; its site now sells private stablecoin payments infrastructure to businesses."
+   }
+  },
+  {
+   "name": "Gnosis Pay",
+   "category": "web3-native",
+   "audience": "general",
+   "region": "Europe",
+   "hq": "Zug, CH",
+   "founded": 2023,
+   "custody": "Self-custodial",
+   "regulation_type": "E-money institution",
+   "card_network": "Visa",
+   "card_type": "Virtual + physical",
+   "cashback": "Up to 4% (GNO)",
+   "yield": "DeFi via Safe",
+   "stablecoins": true,
+   "kyc": "Card only",
+   "domain": "gnosispay.com",
+   "website": "https://gnosispay.com",
+   "active_regions": [
+    "Europe"
+   ],
+   "note": "Card wired to your own Safe on Gnosis Chain.",
+   "story": "The first onchain bank account: a Visa card wired directly to a Safe smart account on Gnosis Chain.",
+   "license": "E-money via Monavate (UK/EU); funds in your own Safe",
+   "founders": "Stefan George, Martin Köppelmann",
+   "funding": "~$12.5M raised",
+   "x_handle": "gnosispay",
+   "countries": [
+    "United Kingdom",
+    "European Union",
+    "Brazil"
+   ],
+   "services": [
+    "on-ramp",
+    "fiat-payin",
+    "iban",
+    "crypto-cards"
+   ],
+   "status": "delisted",
+   "delisted": "2026-12-12",
+   "cause": {
+    "kind": "wound-down",
+    "summary": "Told cardholders on 21 September 2026 that its consumer card and web app stop working at 23:59 UTC on 20 December 2026, after repositioning as white-label card infrastructure for wallets and fintechs. Cashback ended on 30 September; funds stay in each user's own Safe with no withdrawal deadline, and cardholders were pointed to partner apps built on its rails."
+   }
+  },
+  {
+   "name": "Cypher",
+   "category": "web3-native",
+   "audience": "general",
+   "region": "Global",
+   "hq": "—",
+   "founded": 2022,
+   "custody": "Self-custodial",
+   "regulation_type": "Self-custodial software",
+   "card_network": "Visa",
+   "card_type": "Virtual + physical",
+   "cashback": "Rewards",
+   "yield": null,
+   "stablecoins": true,
+   "kyc": "Card only",
+   "domain": "cypherhq.io",
+   "website": "https://cypherhq.io",
+   "active_regions": [
+    "North America",
+    "Europe",
+    "Latin America",
+    "Africa",
+    "MENA",
+    "Asia",
+    "Oceania"
+   ],
+   "note": "Multichain card; also powers Moonwell Card.",
+   "license": "Self-custodial; principal card programs",
+   "status": "delisted",
+   "delisted": "2026-12-12",
+   "cause": {
+    "kind": "acquired",
+    "summary": "Acquired by Nium, announced 8 July 2026, and wound down rather than migrated. Card loading and new cards stopped that day, every card was cancelled on 8 August and the app, dApp and business platform closed on 6 September 2026, ending the CYPR token programme and the white-label Moonwell and Osmosis cards with it."
+   }
+  },
+  {
+   "name": "1inch Card",
+   "category": "web3-native",
+   "audience": "general",
+   "region": "Global",
+   "hq": "Dubai, AE",
+   "founded": 2023,
+   "custody": "Self-custodial",
+   "regulation_type": "Self-custodial software",
+   "card_network": "Visa",
+   "card_type": "Debit",
+   "cashback": "Up to 2%",
+   "yield": null,
+   "stablecoins": true,
+   "kyc": "Card only",
+   "domain": "1inch.io",
+   "website": "https://1inch.io",
+   "active_regions": [
+    "North America",
+    "Europe",
+    "Latin America",
+    "Africa",
+    "MENA",
+    "Asia",
+    "Oceania"
+   ],
+   "note": "Wallet-linked card; fees offset rewards.",
+   "license": "Self-custodial; card via Baanx/Crypto Life",
+   "founders": "Sergej Kunz, Anton Bukov (1inch)",
+   "status": "delisted",
+   "delisted": "2026-12-12",
+   "cause": {
+    "kind": "wound-down",
+    "summary": "1inch said in October 2026 that the card is being wound down: new applications are closed and holders were told to move balances out by 18 December 2026, with the issuer, Crypto Life, deciding when cards stop working. No reason was given; 1inch itself continues as a DeFi exchange and wallet."
+   }
+  },
   {
    "name": "Copper",
    "category": "traditional",

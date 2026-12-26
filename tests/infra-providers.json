@@ -59,7 +59,6 @@
   "about": "Washington-state charter that powers One (Walmart's fintech) among a large CCBX partner portfolio — one of the few sponsor banks that grew through the 2023-24 BaaS crackdown.",
   "clients": [
    "One",
-   "Greenwood",
    "Dave",
    "Till Financial",
    "Albert",
@@ -178,8 +177,7 @@
   "hq": "London, UK",
   "about": "The card-program layer between self-custody wallets and Mastercard/Visa rails — powers the MetaMask Card and 1inch Card; merged with Monavate in 2026.",
   "clients": [
-   "MetaMask",
-   "1inch Card"
+   "MetaMask"
   ]
  },
  "Rain": {
@@ -255,9 +253,7 @@
   "type": "stablecoin infrastructure",
   "hq": "Reykjavík, IS",
   "about": "Icelandic e-money institution issuing EURe — the regulated onchain euro with personal IBANs that Gnosis Pay accounts are built on.",
-  "clients": [
-   "Gnosis Pay"
-  ]
+  "clients": []
  },
  "M0": {
   "domain": "m0.org",
@@ -428,7 +424,6 @@
   "hq": "St. Paul, US",
   "about": "CDFI-certified Minnesota charter that specializes in mission-driven fintech — issues MoCaFi's cards (including city disbursement programs like LA's Angeleno Card) and the True Link prepaid Visa for vulnerable adults.",
   "clients": [
-   "MoCaFi",
    "True Link",
    "Lili"
   ]
@@ -940,7 +935,6 @@
   "hq": "Berlin, DE",
   "about": "The smart-account standard securing $100B+ onchain — Gnosis Pay wires its Visa card directly to each user's Safe, and EtherFi Cash holds collateral in per-user Safes. The de facto account layer of onchain banking.",
   "clients": [
-   "Gnosis Pay",
    "EtherFi Cash"
   ]
  },
@@ -1017,9 +1011,7 @@
   "domain": "gnosischain.com",
   "hq": "—",
   "about": "The low-cost EVM chain where Gnosis Pay settles — each cardholder's Safe account lives on Gnosis Chain, making it the first chain with a Visa card wired directly to it.",
-  "clients": [
-   "Gnosis Pay"
-  ]
+  "clients": []
  },
  "Stellar": {
   "type": "payments chain",
@@ -1060,7 +1052,6 @@
   "clients": [
    "MetaMask",
    "Trust Wallet",
-   "1inch Card",
    "Bitget Wallet",
    "Bybit Card"
   ]

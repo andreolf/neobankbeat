@@ -45,8 +45,6 @@ const D=[
 ["Panacea Financial","T","US","Little Rock, US",2020,"C","Visa","Debit + credit","—","—",0,"Y","md","panaceafinancial.com","Banking for doctors, dentists, vets."],
 ["Purple","T","US","New York, US",2018,"C","MC","Debit","—","—",0,"Y","ds","withpurple.com","Banking for people with disabilities; ABLE-friendly."],
 ["True Link","T","US","San Francisco, US",2012,"C","Visa","Prepaid","—","—",0,"Y","sr","truelinkfinancial.com","Cards protecting seniors + vulnerable adults."],
-["Greenwood","T","US","Tulsa, US",2020,"C","MC","Debit","—","—",0,"Y","b","gogreenwood.com","Digital banking for Black + Latino communities."],
-["MoCaFi","T","US","New York, US",2016,"C","MC","Debit","—","—",0,"Y","b","mocafi.com","Closing the racial wealth gap via public-sector rails."],
 ["Majority","T","US","Houston, US",2019,"C","Visa","Debit","—","—",0,"Y","i","majority.com","$5.99/mo membership banking for migrants; no SSN needed."],
 ["Zolve","T","US","New York/Bengaluru",2020,"C","MC","Credit + debit","Rewards","—",0,"Y","i","zolve.com","US credit for arriving immigrants (IN→US corridor)."],
 ["Comun","T","US","New York, US",2021,"C","Visa","Debit","—","—",0,"Y","i","comun.app","Banking for Latino immigrants; passport onboarding."],
@@ -141,7 +139,6 @@ const D=[
 ["Naranja X","T","LatAm","Córdoba, AR",2019,"C","Visa/MC","Debit + credit","—","Remunerated account",0,"Y","g","naranjax.com","Argentina's card giant gone digital."],
 ["Brubank","T","LatAm","Buenos Aires, AR",2017,"C","Visa","Debit","—","Remunerated account",0,"Y","g","brubank.com","First licensed digital bank in Argentina."],
 ["Prex","T","LatAm","Montevideo, UY",2015,"C","MC","Prepaid","—","—",0,"Y","g","prexcard.com","Regional prepaid (UY/AR/PE)."],
-["ueno bank","T","LatAm","Asunción, PY",2021,"C","Visa","Debit + credit","—","Deposits",0,"Y","g","ueno.com.py","Paraguay's fast-growing digital bank."],
 ["Nequi","T","LatAm","Medellín, CO",2016,"C","Visa","Debit","—","—",0,"Y","g","nequi.com.co","Bancolombia's wallet-bank; 20M+."],
 ["Daviplata","T","LatAm","Bogotá, CO",2011,"C","—","Wallet","—","—",0,"Y","ub","daviplata.com","Davivienda's mass-market wallet; 18M+."],
 ["Movii","T","LatAm","Bogotá, CO",2018,"C","MC","Prepaid","—","—",0,"Y","ub","movii.com.co","Colombian financial inclusion player."],
@@ -287,7 +284,6 @@ const D=[
 ["Lemon","H","LatAm","Buenos Aires, AR",2019,"C","Visa","Prepaid","Up to 2% BTC","Yield on stables (region)",1,"Y","g","lemon.me","Argentina's crypto-card leader; 3M+."],
 ["Belo","H","LatAm","Buenos Aires, AR",2020,"C","MC","Prepaid","Crypto cashback","Yield on stables",1,"Y","g","belo.app","AR crypto neobank; travel-friendly."],
 ["Ripio","H","LatAm","Buenos Aires, AR",2013,"C","Visa","Prepaid","Crypto cashback","Earn",1,"Y","g","ripio.com","LatAm exchange + card (AR/BR/MX)."],
-["Buenbit","H","LatAm","Buenos Aires, AR",2018,"C","MC","Prepaid","Crypto cashback","DAI/USDC yield",1,"Y","g","buenbit.com","Stablecoin-heavy AR exchange + card."],
 ["Bitso","H","LatAm","Mexico City, MX",2014,"C","MC","Debit (MX)","Crypto cashback","Yield on stables",1,"Y","g","bitso.com","LatAm's largest exchange; remittance rails."],
 ["DolarApp","H","LatAm","Mexico City, MX",2021,"C","MC","Debit","2% USDc on spend","Yield on USDc",1,"Y","g","dolarapp.com","Digital-dollar accounts for LatAm."],
 ["Littio","H","LatAm","Bogotá, CO",2021,"C","Visa","Debit","—","USD yield onchain",1,"Y","g","littio.co","USD accounts for Colombians (onchain rails)."],
@@ -312,8 +308,6 @@ const D=[
 ["Trust Wallet","W","Global","—",2017,"S","—","Wallet (no card)","—","Staking",1,"N","g","trustwallet.com","140M+ installs; Binance-linked self-custody."],
 ["Exodus","W","Global","Omaha, US",2015,"S","—","Wallet (no card)","—","Staking",1,"N","g","exodus.com","Public-company self-custody wallet (NYSE American)."],
 ["Zengo","W","Global","Tel Aviv, IL",2018,"M","—","Wallet (no card)","—","—",1,"N","g","zengo.com","MPC wallet, no seed phrase; acquired by eToro (Apr 2026)."],
-["Payy","W","Global","New York, US",2023,"S","Visa","Virtual + physical","Points","—",1,"CO","g","payy.network","ZK-private stablecoin L2 + card; ~$220M volume."],
-["Gnosis Pay","W","Europe","Zug, CH",2023,"S","Visa","Virtual + physical","Up to 4% (GNO)","DeFi via Safe",1,"CO","g","gnosispay.com","Card wired to your own Safe on Gnosis Chain."],
 ["Holyheld","W","Europe","London, UK",2020,"S","MC","Virtual + physical","Up to 1% USDC","—",1,"CO","f","holyheld.com","IBAN + card on your external wallet; gasless."],
 ["EtherFi Cash","W","Global","Miami, US",2025,"S","Visa","Virtual + physical","Up to 3%","Restaking yield",1,"CO","g","ether.fi","Spend against restaked collateral; Aug 2026 added tokenized stocks (xStocks, non-US) and an Aave V4 credit line; ~500K users, ~150K cards (CEO)."],
 ["Avici","W","Global","—",2024,"S","Visa","Virtual + physical","—","—",1,"CO","g","avici.money","Self-custody neobank with full Visa access."],
@@ -324,10 +318,8 @@ const D=[
 ["Tria","W","Global","—",2024,"S","—","Virtual + physical","—","—",1,"CO","g","tria.so","Self-custodial money app."],
 ["Karta","W","Global","Redwood City, US",2020,"M","Visa","Virtual + physical","—","—",1,"CO","tr","karta.io","Telegram-first self-custody card (Rain-issued); settles on Tempo; no US."],
 ["Hyperbeat","W","Global","—",2024,"S","Visa","Virtual + physical","—","beatUSD / USD+ yield",1,"CO","g","hyperbeat.org","Liquid Banking on Hyperliquid: spend cash or borrow at point of sale via Morpho."],
-["Cypher","W","Global","—",2022,"S","Visa","Virtual + physical","Rewards","—",1,"CO","g","cypherhq.io","Multichain card; also powers Moonwell Card."],
 ["Solayer Emerald","W","Global","—",2024,"S","Visa","Virtual + physical","Rewards","Restaking-linked (sUSD)",1,"CO","g","solayer.org","Solana restaking ecosystem card."],
 ["Exa","W","Global","Buenos Aires, AR",2023,"S","Visa","Virtual + physical","—","Onchain credit (Exactly)",1,"CO","g","exa.app","DeFi credit + debit on Exactly protocol."],
-["1inch Card","W","Global","Dubai, AE",2023,"S","Visa","Debit","Up to 2%","—",1,"CO","g","1inch.io","Wallet-linked card; fees offset rewards."],
 ["SafePal","W","Global","Singapore, SG",2018,"S","MC","Wallet + card","—","Earn",1,"CO","g","safepal.com","Hardware + software wallet with card."],
 ["Tangem","W","Global","Zug, CH",2017,"S","Visa","Virtual (physical planned)","Up to 4% (promo)","—",1,"CO","g","tangem.com","Card-shaped hardware wallet maker; Tangem Pay spends self-custodial USDC on Polygon — live US/LatAm/APAC/MEA, EU/UK planned."],
 ["Bitget Wallet","W","Global","—",2018,"S","Visa/MC","Prepaid","Promos (up to 8%)","—",1,"CO","g","web3.bitget.com","90M-user wallet; card via DCS/Immersve/Fiat24; WeChat & Alipay; no US/CA."],
@@ -441,6 +433,14 @@ const EMERGING=[
    and generated profiles; exported as data.json `graveyard` and rendered
    at /graveyard/. */
 const GRAVEYARD=[
+["Greenwood","T","US","Tulsa, US",2020,"C","MC","Debit","—","—",0,"Y","b","gogreenwood.com","Digital banking for Black + Latino communities.","2026-12-12","wound-down","Closed every account at the end of 19 November 2026, announced on 13 October, as its banking program with Coastal Community Bank ended. Nothing was transferred: members had to move their own money and were invited to open an account with DreamFi, a separate company Greenwood called a partner. No reason was given."],
+["MoCaFi","T","US","New York, US",2016,"C","MC","Debit","—","—",0,"Y","b","mocafi.com","Closing the racial wealth gap via public-sector rails.","2026-12-12","wound-down","Filed for Chapter 7 liquidation in March 2026. Founder Wole Coaxum said the loss of a major programme central to its revenue left no credible path to continue as a going concern, and that customers were moved off during the wind-down; its website went dark."],
+["ueno bank","T","LatAm","Asunción, PY",2021,"C","Visa","Debit + credit","—","Deposits",0,"Y","g","ueno.com.py","Paraguay's fast-growing digital bank.","2026-12-12","regulator","Paraguay's central bank opened resolution proceedings on 2 November 2026 under Law 2334/03, announced the next morning, after adjustments left its solvency ratio below half the legal minimum. Accounts and cards for nearly 3 million customers were frozen; deposits are being repaid through the deposit guarantee fund and moved, with its sound assets, to other banks."],
+["Buenbit","H","LatAm","Buenos Aires, AR",2018,"C","MC","Prepaid","Crypto cashback","DAI/USDC yield",1,"Y","g","buenbit.com","Stablecoin-heavy AR exchange + card.","2026-12-12","acquired","Acquired by Nexo, announced 11 December 2025. The brand was retired in what Nexo called a one-to-one transition: the same Argentine entity, CNV registration, team and clients now operate as Nexo Argentina, and buenbit.com forwards to Nexo, which is listed in the directory in its own right."],
+["Payy","W","Global","New York, US",2023,"S","Visa","Virtual + physical","Points","—",1,"CO","g","payy.network","ZK-private stablecoin L2 + card; ~$220M volume.","2026-12-12","wound-down","Its Ethereum bridge contract was drained of about $1.83M in USDC on 24 September 2026, and deposits, withdrawals, transfers and card purchases were paused. On 13 October it opened a 30-day claims window and said the Payy wallet would shut permanently when it closed; its site now sells private stablecoin payments infrastructure to businesses."],
+["Gnosis Pay","W","Europe","Zug, CH",2023,"S","Visa","Virtual + physical","Up to 4% (GNO)","DeFi via Safe",1,"CO","g","gnosispay.com","Card wired to your own Safe on Gnosis Chain.","2026-12-12","wound-down","Told cardholders on 21 September 2026 that its consumer card and web app stop working at 23:59 UTC on 20 December 2026, after repositioning as white-label card infrastructure for wallets and fintechs. Cashback ended on 30 September; funds stay in each user's own Safe with no withdrawal deadline, and cardholders were pointed to partner apps built on its rails."],
+["Cypher","W","Global","—",2022,"S","Visa","Virtual + physical","Rewards","—",1,"CO","g","cypherhq.io","Multichain card; also powers Moonwell Card.","2026-12-12","acquired","Acquired by Nium, announced 8 July 2026, and wound down rather than migrated. Card loading and new cards stopped that day, every card was cancelled on 8 August and the app, dApp and business platform closed on 6 September 2026, ending the CYPR token programme and the white-label Moonwell and Osmosis cards with it."],
+["1inch Card","W","Global","Dubai, AE",2023,"S","Visa","Debit","Up to 2%","—",1,"CO","g","1inch.io","Wallet-linked card; fees offset rewards.","2026-12-12","wound-down","1inch said in October 2026 that the card is being wound down: new applications are closed and holders were told to move balances out by 18 December 2026, with the issuer, Crypto Life, deciding when cards stop working. No reason was given; 1inch itself continues as a DeFi exchange and wallet."],
 ["Copper","T","US","Seattle, US",2019,"C","MC","Debit","—","—",0,"Y","k","getcopper.com","Teen banking + financial literacy.","2026-10-13","rail","Discontinued its teen bank accounts and debit cards on 13 May 2024, a day after telling customers, when Synapse — the banking middleware between it and Evolve Bank — collapsed; some families were locked out of deposits for days. Copper continues as a rewards app, and the family banking it said it would relaunch through larger banks had not appeared by October 2026."],
 ["Charlie","T","US","Los Angeles, US",2022,"C","Visa","Debit","—","Early Social Security access",0,"Y","sr","charliefinancial.com","Banking built for the 62+ community.","2026-10-13","wound-down","The Charlie Financial program closed on 22 January 2026, after customers were notified on 8 December 2025: deposit accounts and debit cards at Sutton Bank were shut, and Social Security direct deposits had to be redirected elsewhere. No public reason was given."],
 ["Ellevest","T","US","New York, US",2014,"C","—","Investing + banking","—","—",0,"Y","w","ellevest.com","Women-first investing platform with banking roots.","2026-10-13","wound-down","Left consumer banking and automated investing in 2025: Betterment took over about 70,000 robo-advice accounts in April 2025, and Ellevest kept only wealth-management clients with $500,000 or more. Its Coastal Community Bank cash accounts were not part of that transfer and are no longer offered."],
@@ -1545,7 +1545,6 @@ const VOL=[
 ["PagBank","~R$500B/yr","TPV, 2024","PAGS filings"],
 ["OPay","~$100B+/yr","TPV, 2024","company PRs"],
 ["RedotPay","~60% share","of global crypto-card volume, 2026","media reports"],
-["Payy","~$220M","cumulative volume, 2025","company PR"],
 ["EtherFi Cash","$145M+","card deposits, 2025","company PR"]];
 (function buildData(){
   const catColor={T:"var(--t)",H:"var(--h)",W:"var(--w)"};
