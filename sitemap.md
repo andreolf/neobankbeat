@@ -4,7 +4,7 @@
 
 ## Main
 
-- [Directory](https://www.neobankbeat.com/) — searchable grid of all 394 neobanks
+- [Directory](https://www.neobankbeat.com/) — searchable grid of all 395 neobanks
 - [Browse](https://www.neobankbeat.com/browse/) — 59 ready-made cuts of the dataset by license, KYC, region and audience
 - [Find your fit](https://www.neobankbeat.com/fit/) — 8-step self-assessment with sliders and live match count, plus country landers for 17 markets
 - [FAQ](https://www.neobankbeat.com/faq/) — 23 honest answers
@@ -88,7 +88,7 @@
 - [ai models who holds your money](https://www.neobankbeat.com/blog/ai-models-who-holds-your-money/) (2026-12-07)
 - [deepseek flash 1214 neobank facts](https://www.neobankbeat.com/blog/deepseek-flash-1214-neobank-facts/) (2026-12-14)
 
-## Neobank profiles (394)
+## Neobank profiles (395)
 
 - [Chime](https://www.neobankbeat.com/n/chime/)
 - [Varo](https://www.neobankbeat.com/n/varo/)
@@ -468,6 +468,7 @@
 - [Shield](https://www.neobankbeat.com/n/shield/)
 - [Cloud9](https://www.neobankbeat.com/n/cloud9/)
 - [Mukuru](https://www.neobankbeat.com/n/mukuru/)
+- [Oversee Pay](https://www.neobankbeat.com/n/oversee-pay/)
 - [Simple.](https://www.neobankbeat.com/n/simple/)
 - [Jingle Pay](https://www.neobankbeat.com/n/jingle-pay/)
 - [Tam](https://www.neobankbeat.com/n/tam/)
@@ -485,7 +486,7 @@
 - [Odola](https://www.neobankbeat.com/n/odola/)
 - [Ownbit](https://www.neobankbeat.com/n/ownbit/)
 
-## Comparisons (185)
+## Comparisons (186)
 
 - [Chime vs Current](https://www.neobankbeat.com/vs/chime-vs-current/)
 - [Chime vs Varo](https://www.neobankbeat.com/vs/chime-vs-varo/)
@@ -658,6 +659,7 @@
 - [Airtm vs Deel](https://www.neobankbeat.com/vs/airtm-vs-deel/)
 - [Airtm vs Takenos](https://www.neobankbeat.com/vs/airtm-vs-takenos/)
 - [Félix vs GetPlu](https://www.neobankbeat.com/vs/felix-vs-getplu/)
+- [Félix vs Oversee Pay](https://www.neobankbeat.com/vs/felix-vs-oversee-pay/)
 - [Deel vs Takenos](https://www.neobankbeat.com/vs/deel-vs-takenos/)
 - [Meow vs Slash](https://www.neobankbeat.com/vs/meow-vs-slash/)
 - [Meow vs Flex](https://www.neobankbeat.com/vs/meow-vs-flex/)
@@ -737,4 +739,4 @@
 
 ## Per-neobank answer pages
 
-Every profile has a "who owns it" page (394) answering who is behind the brand — parent company, license holder, sponsor bank, disclosed investors — and an "alternatives" page (393) ranking its closest peers, e.g. `https://www.neobankbeat.com/n/<slug>/who-owns/` and `https://www.neobankbeat.com/n/<slug>/alternatives/`.
+Every profile has a "who owns it" page (395) answering who is behind the brand — parent company, license holder, sponsor bank, disclosed investors — and an "alternatives" page (394) ranking its closest peers, e.g. `https://www.neobankbeat.com/n/<slug>/who-owns/` and `https://www.neobankbeat.com/n/<slug>/alternatives/`.

@@ -350,7 +350,7 @@ const byName = new Map(E.map(e => [e.name, e]));
   const perEntity = {};
   for (const [a, b] of PAIRS) { perEntity[a] = (perEntity[a] || 0) + 1; perEntity[b] = (perEntity[b] || 0) + 1; }
   /* 120 until Dec 2026; raised so new entities add pairs without pushing out live, indexed ones */
-  const CAP = 5, AUTO_MAX = 123;
+  const CAP = 5, AUTO_MAX = 124;
   const ranked = E.filter(e => e.reported_users)
     .sort((x, y) => y.reported_users.value_millions - x.reported_users.value_millions);
   let added = 0;
