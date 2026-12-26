@@ -555,6 +555,19 @@
  "entries": [
   {
    "date": "2026-12-26",
+   "summary": "Wirex goes self-custodial, Oversee Pay in.",
+   "subject": "Triage issues 194 and 196: Wirex goes self-custodial, Oversee Pay in",
+   "total": 395,
+   "added": [
+    "Oversee Pay"
+   ],
+   "removed": [],
+   "updated": [
+    "Wirex"
+   ]
+  },
+  {
+   "date": "2026-12-26",
    "summary": "Eight delistings, the first full pass since October.",
    "subject": "Graveyard recheck: eight delistings, the first full pass since October",
    "total": 394,
