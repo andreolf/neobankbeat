@@ -5,7 +5,7 @@
   <link>https://www.neobankbeat.com/jobs/finance/</link>
   <description>The newest finance &amp; treasury roles at hiring neobanks, from official career APIs.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 25 Dec 2026 13:28:16 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 12:46:43 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/finance/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title><![CDATA[FP&A Manager — Tide]]></title>
@@ -14,14 +14,6 @@
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
     <category>Finance &amp; Treasury</category>
     <description><![CDATA[Tide · India, Delhi NCR · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Treasury Operations Specialist — Wise]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/wise-744000168850408/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000168850408/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Finance &amp; Treasury</category>
-    <description><![CDATA[Wise · Singapore, SG · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[FP&A Analyst — Wise]]></title>
@@ -121,19 +113,19 @@
   </item>
   <item>
     <title><![CDATA[Senior Capital Markets Associate — Chime]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/chime-8994076002/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/chime-8994076002/</guid>
-    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Finance &amp; Treasury</category>
-    <description><![CDATA[Chime · New York, NY, USA · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Capital Markets Associate — Chime]]></title>
     <link>https://www.neobankbeat.com/jobs/j/chime-8985589002/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/chime-8985589002/</guid>
     <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
     <category>Finance &amp; Treasury</category>
     <description><![CDATA[Chime · San Francisco, CA, USA · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Capital Markets Associate — Chime]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/chime-8994076002/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/chime-8994076002/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Finance &amp; Treasury</category>
+    <description><![CDATA[Chime · New York, NY, USA · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Fiat Treasury Management Lead - Turkey — Bybit]]></title>
@@ -486,6 +478,14 @@
     <pubDate>Thu, 05 Nov 2026 09:00:00 +0000</pubDate>
     <category>Finance &amp; Treasury</category>
     <description><![CDATA[YouTrip · Singapore, Singapore, Singapore · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Manager, Tax Information Reporting and Withholding Advisory — Coinbase]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/coinbase-8338076/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/coinbase-8338076/</guid>
+    <pubDate>Fri, 30 Oct 2026 09:00:00 +0000</pubDate>
+    <category>Finance &amp; Treasury</category>
+    <description><![CDATA[Coinbase · Remote - USA · remote]]></description>
   </item>
 </channel>
 </rss>

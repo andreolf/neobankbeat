@@ -5,16 +5,8 @@
   <link>https://www.neobankbeat.com/jobs/operations/</link>
   <description>The newest operations roles at hiring neobanks, from official career APIs.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 25 Dec 2026 13:28:16 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 12:46:43 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/operations/feed.xml" rel="self" type="application/rss+xml"/>
-  <item>
-    <title><![CDATA[Business Operations Associate Manager — Wise]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/wise-744000168832172/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000168832172/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Operations</category>
-    <description><![CDATA[Wise · Singapore, SG · onsite]]></description>
-  </item>
   <item>
     <title><![CDATA[User Operations Lead — Bybit]]></title>
     <link>https://www.neobankbeat.com/jobs/j/bybit-5087991101/</link>
@@ -177,19 +169,19 @@
   </item>
   <item>
     <title><![CDATA[Senior HR Operations Specialist — Bybit]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/bybit-5010900101/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5010900101/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Operations</category>
-    <description><![CDATA[Bybit · Istanbul, Turkey · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior HR Operations Specialist — Bybit]]></title>
     <link>https://www.neobankbeat.com/jobs/j/bybit-5010907101/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5010907101/</guid>
     <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
     <category>Operations</category>
     <description><![CDATA[Bybit · Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior HR Operations Specialist — Bybit]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-5010900101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5010900101/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Operations</category>
+    <description><![CDATA[Bybit · Istanbul, Turkey · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Senior Workplace Operations Manager — Bybit]]></title>
@@ -465,19 +457,19 @@
   </item>
   <item>
     <title><![CDATA[Manager, Cross-Border Payment Operations — Brex]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/brex-8687493002/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8687493002/</guid>
-    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Operations</category>
-    <description><![CDATA[Brex · New York, New York, United States · $119–149K · hybrid]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Manager, Cross-Border Payment Operations — Brex]]></title>
     <link>https://www.neobankbeat.com/jobs/j/brex-8687485002/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8687485002/</guid>
     <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
     <category>Operations</category>
     <description><![CDATA[Brex · Seattle, Washington, United States · $119–149K · hybrid]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Manager, Cross-Border Payment Operations — Brex]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/brex-8687493002/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8687493002/</guid>
+    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Operations</category>
+    <description><![CDATA[Brex · New York, New York, United States · $119–149K · hybrid]]></description>
   </item>
   <item>
     <title><![CDATA[Operations Intern — Brex]]></title>
@@ -486,6 +478,14 @@
     <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
     <category>Operations</category>
     <description><![CDATA[Brex · São Paulo, São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Workplace Manager — Brex]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/brex-8967507002/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8967507002/</guid>
+    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Operations</category>
+    <description><![CDATA[Brex · San Francisco, California, United States · $163–203K · hybrid]]></description>
   </item>
 </channel>
 </rss>

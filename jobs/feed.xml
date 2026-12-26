@@ -5,7 +5,7 @@
   <link>https://www.neobankbeat.com/jobs/</link>
   <description>The newest roles at 62 hiring neobanks, pulled directly from official career APIs. Full board: neobankbeat.com/jobs — raw data: /jobs/data.json.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 25 Dec 2026 13:28:16 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 12:46:43 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title><![CDATA[Backend Engineering Intern - Golang/Java — Bybit]]></title>
@@ -57,11 +57,11 @@
   </item>
   <item>
     <title><![CDATA[Senior Manager, Enterprise Customer Success — Brex]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/brex-8999727002/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8999727002/</guid>
+    <link>https://www.neobankbeat.com/jobs/j/brex-8999721002/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8999721002/</guid>
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
     <category>Customer Support</category>
-    <description><![CDATA[Brex · Vancouver, British Columbia, Canada · $181–226K · hybrid]]></description>
+    <description><![CDATA[Brex · New York, New York, United States · $181–226K · hybrid]]></description>
   </item>
   <item>
     <title><![CDATA[Senior Manager, Enterprise Customer Success — Brex]]></title>
@@ -73,19 +73,19 @@
   </item>
   <item>
     <title><![CDATA[Senior Manager, Enterprise Customer Success — Brex]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/brex-8999721002/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8999721002/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Customer Support</category>
-    <description><![CDATA[Brex · New York, New York, United States · $181–226K · hybrid]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Manager, Enterprise Customer Success — Brex]]></title>
     <link>https://www.neobankbeat.com/jobs/j/brex-8999726002/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8999726002/</guid>
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
     <category>Customer Support</category>
     <description><![CDATA[Brex · Seattle, Washington, United States · $181–226K · hybrid]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Manager, Enterprise Customer Success — Brex]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/brex-8999727002/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/brex-8999727002/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Customer Support</category>
+    <description><![CDATA[Brex · Vancouver, British Columbia, Canada · $181–226K · hybrid]]></description>
   </item>
   <item>
     <title><![CDATA[Senior Product Marketing Manager — Brex]]></title>
@@ -313,19 +313,19 @@
   </item>
   <item>
     <title><![CDATA[Engineering Manager, Core Infrastructure — Tide]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/tide-8036679003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8036679003/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Tide · Lithuania · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Engineering Manager, Core Infrastructure — Tide]]></title>
     <link>https://www.neobankbeat.com/jobs/j/tide-8034380003/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8034380003/</guid>
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Tide · Bulgaria · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Engineering Manager, Core Infrastructure — Tide]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/tide-8036679003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8036679003/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Tide · Lithuania · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Engineering Manager, Core Infrastructure — Tide]]></title>
@@ -369,6 +369,14 @@
   </item>
   <item>
     <title><![CDATA[Head of Engineering, Tide Credit Services — Tide]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/tide-8046423003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8046423003/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Tide · Bulgaria · €92–115K · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Head of Engineering, Tide Credit Services — Tide]]></title>
     <link>https://www.neobankbeat.com/jobs/j/tide-8046430003/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8046430003/</guid>
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
@@ -384,20 +392,12 @@
     <description><![CDATA[Tide · Lithuania · onsite]]></description>
   </item>
   <item>
-    <title><![CDATA[Head of Engineering, Tide Credit Services — Tide]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/tide-8046423003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8046423003/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Tide · Bulgaria · €92–115K · onsite]]></description>
-  </item>
-  <item>
     <title><![CDATA[Head of Product, Credit Outcome — Tide]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/tide-8047176003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8047176003/</guid>
+    <link>https://www.neobankbeat.com/jobs/j/tide-8047177003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8047177003/</guid>
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
     <category>Product</category>
-    <description><![CDATA[Tide · India, Bengaluru · onsite]]></description>
+    <description><![CDATA[Tide · India, Delhi NCR · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Head of Product, Credit Outcome — Tide]]></title>
@@ -409,11 +409,11 @@
   </item>
   <item>
     <title><![CDATA[Head of Product, Credit Outcome — Tide]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/tide-8047177003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8047177003/</guid>
+    <link>https://www.neobankbeat.com/jobs/j/tide-8047176003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8047176003/</guid>
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
     <category>Product</category>
-    <description><![CDATA[Tide · India, Delhi NCR · onsite]]></description>
+    <description><![CDATA[Tide · India, Bengaluru · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[KYC analyst with German — Tide]]></title>
