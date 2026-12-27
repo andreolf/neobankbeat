@@ -5,8 +5,16 @@
   <link>https://www.neobankbeat.com/jobs/at/robinhood/</link>
   <description>The newest open roles at Robinhood, from its official careers page.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 26 Dec 2026 12:46:43 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 12:57:42 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/at/robinhood/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title><![CDATA[Staff Software Engineer, Exchange Platform — Robinhood]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/robinhood-8278312/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8278312/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Robinhood · Ljubljana, Slovenia · onsite]]></description>
+  </item>
   <item>
     <title><![CDATA[Markets & Risk Operations Specialist — Robinhood]]></title>
     <link>https://www.neobankbeat.com/jobs/j/robinhood-8512420/</link>
@@ -49,19 +57,19 @@
   </item>
   <item>
     <title><![CDATA[Engineering Manager, Margin Investing — Robinhood]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/robinhood-8506240/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8506240/</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Robinhood · Toronto, Canada · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Engineering Manager, Margin Investing — Robinhood]]></title>
     <link>https://www.neobankbeat.com/jobs/j/robinhood-8506238/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8506238/</guid>
     <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Robinhood · New York, NY · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Engineering Manager, Margin Investing — Robinhood]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/robinhood-8506240/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8506240/</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Robinhood · Toronto, Canada · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Finance & Strategy Manager - Government Programs — Robinhood]]></title>
@@ -478,14 +486,6 @@
     <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
     <category>Other</category>
     <description><![CDATA[Robinhood · New York, NY · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Internal Audit Senior Associate — Robinhood]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/robinhood-8477154/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8477154/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Compliance &amp; Risk</category>
-    <description><![CDATA[Robinhood · Menlo Park, CA · $99–114K · onsite]]></description>
   </item>
 </channel>
 </rss>

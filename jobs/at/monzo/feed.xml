@@ -5,7 +5,7 @@
   <link>https://www.neobankbeat.com/jobs/at/monzo/</link>
   <description>The newest open roles at Monzo, from its official careers page.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 26 Dec 2026 12:46:43 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 12:57:42 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/at/monzo/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title><![CDATA[Disputes Expert — Monzo]]></title>
@@ -134,14 +134,6 @@
     <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Monzo · Barcelona · hybrid]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Associate Lead Fincrime Analyst — Monzo]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/monzo-8476088/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8476088/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Compliance &amp; Risk</category>
-    <description><![CDATA[Monzo · Cardiff, London or Remote (UK) · £71–84K · remote]]></description>
   </item>
   <item>
     <title><![CDATA[Backend Engineer III — Monzo]]></title>
@@ -486,6 +478,14 @@
     <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Monzo · Barcelona · hybrid]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Staff Backend Engineer — Monzo]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/monzo-8392560/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8392560/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Monzo · London · £130–170K · onsite · visa sponsorship]]></description>
   </item>
 </channel>
 </rss>
