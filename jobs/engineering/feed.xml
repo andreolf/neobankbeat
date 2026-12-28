@@ -5,8 +5,24 @@
   <link>https://www.neobankbeat.com/jobs/engineering/</link>
   <description>The newest engineering roles at hiring neobanks, from official career APIs.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 27 Dec 2026 12:57:42 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 16:03:21 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/engineering/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title><![CDATA[Staff/Senior Staff Engineer, Offensive Security — OKX]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/okx-8243597003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-8243597003/</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[OKX · Hong Kong, Hong Kong SAR; Singapore, Singapore · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[VP Engineering, Ongoing Monitoring — Tide]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/tide-7993908003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-7993908003/</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Tide · Berlin, Germany · onsite]]></description>
+  </item>
   <item>
     <title><![CDATA[Cloud Security  Engineer — Bybit]]></title>
     <link>https://www.neobankbeat.com/jobs/j/bybit-5019139101/</link>
@@ -30,6 +46,22 @@
     <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Bybit · Dubai, UAE · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Especialista de Negócios | Portfólio de Investimentos - Renda Fixa — C6 Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4767121005/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4767121005/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Compliance Analyst, Financial Crime Compliance QA — OKX]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/okx-8243595003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-8243595003/</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[OKX · Kuala Lumpur, Malaysia · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Staff Software Engineer, Exchange Platform — Robinhood]]></title>
@@ -121,14 +153,6 @@
   </item>
   <item>
     <title><![CDATA[Engineering Manager, Core Infrastructure — Tide]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/tide-8034380003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8034380003/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Tide · Bulgaria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Engineering Manager, Core Infrastructure — Tide]]></title>
     <link>https://www.neobankbeat.com/jobs/j/tide-8036679003/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8036679003/</guid>
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
@@ -142,6 +166,14 @@
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Tide · Serbia · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Engineering Manager, Core Infrastructure — Tide]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/tide-8034380003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8034380003/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Tide · Bulgaria · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Engineering Manager - Payroll — Tide]]></title>
@@ -169,19 +201,19 @@
   </item>
   <item>
     <title><![CDATA[Head of Engineering, Tide Credit Services — Tide]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/tide-8046430003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8046430003/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Tide · Serbia · €92–115K · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Head of Engineering, Tide Credit Services — Tide]]></title>
     <link>https://www.neobankbeat.com/jobs/j/tide-8040114003/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8040114003/</guid>
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Tide · Lithuania · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Head of Engineering, Tide Credit Services — Tide]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/tide-8046430003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8046430003/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Tide · Serbia · €92–115K · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Lead Engineer, Data Platform — Tide]]></title>
@@ -201,6 +233,14 @@
   </item>
   <item>
     <title><![CDATA[Site Reliability Engineering Manager — Tide]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/tide-8044286003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8044286003/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Tide · Bulgaria · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Site Reliability Engineering Manager — Tide]]></title>
     <link>https://www.neobankbeat.com/jobs/j/tide-8044346003/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8044346003/</guid>
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
@@ -214,14 +254,6 @@
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Tide · Lithuania · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Site Reliability Engineering Manager — Tide]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/tide-8044286003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8044286003/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Tide · Bulgaria · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Staff Engineer - Ledger — Tide]]></title>
@@ -241,6 +273,14 @@
   </item>
   <item>
     <title><![CDATA[Staff IT Platform Architect — Tide]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/tide-8215099003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8215099003/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Tide · Lithuania · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Staff IT Platform Architect — Tide]]></title>
     <link>https://www.neobankbeat.com/jobs/j/tide-8215097003/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8215097003/</guid>
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
@@ -248,9 +288,9 @@
     <description><![CDATA[Tide · Bulgaria · onsite]]></description>
   </item>
   <item>
-    <title><![CDATA[Staff IT Platform Architect — Tide]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/tide-8215099003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8215099003/</guid>
+    <title><![CDATA[Staff Platform Engineer — Tide]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/tide-8039814003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8039814003/</guid>
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Tide · Lithuania · onsite]]></description>
@@ -270,14 +310,6 @@
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Tide · Bulgaria · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Staff Platform Engineer — Tide]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/tide-8039814003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-8039814003/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Tide · Lithuania · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Staff Product Security Engineer — Tide]]></title>
@@ -313,27 +345,19 @@
   </item>
   <item>
     <title><![CDATA[VP Engineering, Ongoing Monitoring — Tide]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/tide-7993896003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-7993896003/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Tide · India, Hyderabad · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[VP Engineering, Ongoing Monitoring — Tide]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/tide-7993908003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-7993908003/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Tide · Berlin, Germany · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[VP Engineering, Ongoing Monitoring — Tide]]></title>
     <link>https://www.neobankbeat.com/jobs/j/tide-7993879003/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-7993879003/</guid>
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Tide · United Kingdom · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[VP Engineering, Ongoing Monitoring — Tide]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/tide-7993896003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/tide-7993896003/</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Tide · India, Hyderabad · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Database Development Engineer — Bybit]]></title>
@@ -449,14 +473,6 @@
   </item>
   <item>
     <title><![CDATA[Engineering Manager, Margin Investing — Robinhood]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/robinhood-8506238/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8506238/</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Robinhood · New York, NY · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Engineering Manager, Margin Investing — Robinhood]]></title>
     <link>https://www.neobankbeat.com/jobs/j/robinhood-8506240/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8506240/</guid>
     <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
@@ -464,28 +480,12 @@
     <description><![CDATA[Robinhood · Toronto, Canada · onsite]]></description>
   </item>
   <item>
-    <title><![CDATA[Senior Engineering Manager — Robinhood]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/robinhood-8477123/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8477123/</guid>
+    <title><![CDATA[Engineering Manager, Margin Investing — Robinhood]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/robinhood-8506238/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8506238/</guid>
     <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
-    <description><![CDATA[Robinhood · Menlo Park, CA · $289–333K · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Software Engineer, Agentic Apps — Robinhood]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/robinhood-8507819/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8507819/</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Robinhood · Menlo Park, CA; New York, NY · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Wise Platform Enterprise Specialist — Wise]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/wise-744000168817199/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000168817199/</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Wise · São Paulo, BR · hybrid]]></description>
+    <description><![CDATA[Robinhood · New York, NY · onsite]]></description>
   </item>
 </channel>
 </rss>

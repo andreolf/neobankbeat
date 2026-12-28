@@ -5,8 +5,16 @@
   <link>https://www.neobankbeat.com/jobs/compliance/</link>
   <description>The newest compliance &amp; risk roles at hiring neobanks, from official career APIs.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 27 Dec 2026 12:57:42 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 16:03:21 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/compliance/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title><![CDATA[Financial Crime Reporting Specialist — Wise]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/wise-744000169103879/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000169103879/</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Compliance &amp; Risk</category>
+    <description><![CDATA[Wise · Tallinn, EE · hybrid]]></description>
+  </item>
   <item>
     <title><![CDATA[Markets & Risk Operations Specialist — Robinhood]]></title>
     <link>https://www.neobankbeat.com/jobs/j/robinhood-8512420/</link>
@@ -152,14 +160,6 @@
     <description><![CDATA[Wise · Hyderabad, IN · onsite]]></description>
   </item>
   <item>
-    <title><![CDATA[Financial Crime Reporting Specialist — Wise]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/wise-744000168517068/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000168517068/</guid>
-    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Compliance &amp; Risk</category>
-    <description><![CDATA[Wise · Tallinn, EE · hybrid]]></description>
-  </item>
-  <item>
     <title><![CDATA[Assistant Manager - Risk & Controls — Wise]]></title>
     <link>https://www.neobankbeat.com/jobs/j/wise-744000168455439/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/wise-744000168455439/</guid>
@@ -265,19 +265,19 @@
   </item>
   <item>
     <title><![CDATA[Fraud Risk Strategy Expert, Anti-Scam — OKX]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/okx-8239904003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-8239904003/</guid>
-    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Compliance &amp; Risk</category>
-    <description><![CDATA[OKX · Hong Kong, Hong Kong SAR · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Fraud Risk Strategy Expert, Anti-Scam — OKX]]></title>
     <link>https://www.neobankbeat.com/jobs/j/okx-8012601003/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-8012601003/</guid>
     <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
     <category>Compliance &amp; Risk</category>
     <description><![CDATA[OKX · Singapore, Singapore · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Fraud Risk Strategy Expert, Anti-Scam — OKX]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/okx-8239904003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-8239904003/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Compliance &amp; Risk</category>
+    <description><![CDATA[OKX · Hong Kong, Hong Kong SAR · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Senior Compliance Analyst — OKX]]></title>
@@ -374,14 +374,6 @@
     <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
     <category>Compliance &amp; Risk</category>
     <description><![CDATA[Wise · Kuala Lumpur, MY · hybrid]]></description>
-  </item>
-  <item>
-    <title><![CDATA[OPERATIONAL RISK & INTERNAL CONTROLS ANALYST II | OPERATIONAL RISK MG — Banco Inter]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/banco-inter-4761844005/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/banco-inter-4761844005/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Compliance &amp; Risk</category>
-    <description><![CDATA[Banco Inter · Belo Horizonte, MG · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Senior Specialist, Assurance and Audit Coordination — Bitpanda]]></title>
@@ -486,6 +478,14 @@
     <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
     <category>Compliance &amp; Risk</category>
     <description><![CDATA[Bybit · Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior AML Specialist, Investigations — Bybit]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-4976023101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-4976023101/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Compliance &amp; Risk</category>
+    <description><![CDATA[Bybit · Kuala Lumpur, Malaysia · onsite]]></description>
   </item>
 </channel>
 </rss>
