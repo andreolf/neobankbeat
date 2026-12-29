@@ -5,8 +5,16 @@
   <link>https://www.neobankbeat.com/jobs/at/monzo/</link>
   <description>The newest open roles at Monzo, from its official careers page.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 28 Dec 2026 16:03:21 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 14:50:21 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/at/monzo/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title><![CDATA[Product Operations Manager — Monzo]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/monzo-8392439/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8392439/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Product</category>
+    <description><![CDATA[Monzo · London · £53–68K · onsite]]></description>
+  </item>
   <item>
     <title><![CDATA[Disputes Expert — Monzo]]></title>
     <link>https://www.neobankbeat.com/jobs/j/monzo-8405454/</link>
@@ -320,22 +328,6 @@
     <description><![CDATA[Monzo · Cardiff, London or Remote (UK) · remote]]></description>
   </item>
   <item>
-    <title><![CDATA[Product Operations Manager — Monzo]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/monzo-8392439/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8392439/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Product</category>
-    <description><![CDATA[Monzo · London · £53–68K · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Risk and Operational Controls Lead, 6 Month Fixed Term Contract — Monzo]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/monzo-8494043/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8494043/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Compliance &amp; Risk</category>
-    <description><![CDATA[Monzo · Remote (UK) · £51–65K · remote]]></description>
-  </item>
-  <item>
     <title><![CDATA[Senior Android Engineer — Monzo]]></title>
     <link>https://www.neobankbeat.com/jobs/j/monzo-6674282/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-6674282/</guid>
@@ -486,6 +478,14 @@
     <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Monzo · Barcelona · hybrid]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Staff Data Scientist — Monzo]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/monzo-8232732/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8232732/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Data &amp; AI</category>
+    <description><![CDATA[Monzo · Barcelona; Cardiff, London or Remote (UK); London · £124–165K · remote · visa sponsorship]]></description>
   </item>
 </channel>
 </rss>
