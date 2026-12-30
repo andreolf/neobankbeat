@@ -5,16 +5,8 @@
   <link>https://www.neobankbeat.com/jobs/at/monzo/</link>
   <description>The newest open roles at Monzo, from its official careers page.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 29 Dec 2026 14:50:21 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 13:58:40 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/at/monzo/feed.xml" rel="self" type="application/rss+xml"/>
-  <item>
-    <title><![CDATA[Product Operations Manager — Monzo]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/monzo-8392439/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8392439/</guid>
-    <pubDate>Tue, 29 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Product</category>
-    <description><![CDATA[Monzo · London · £53–68K · onsite]]></description>
-  </item>
   <item>
     <title><![CDATA[Disputes Expert — Monzo]]></title>
     <link>https://www.neobankbeat.com/jobs/j/monzo-8405454/</link>
@@ -118,14 +110,6 @@
     <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
     <category>Customer Support</category>
     <description><![CDATA[Monzo · Remote (UK) · £68–87K · remote]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Credit Data Commercial Specialist — Monzo]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/monzo-8487400/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8487400/</guid>
-    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Sales &amp; Partnerships</category>
-    <description><![CDATA[Monzo · Cardiff, London or Remote (UK) · £80–108K · remote]]></description>
   </item>
   <item>
     <title><![CDATA[Lead Financial Crime Analyst, Transaction Monitoring (12-month Fixed Term Contract) — Monzo]]></title>
@@ -486,6 +470,14 @@
     <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
     <category>Data &amp; AI</category>
     <description><![CDATA[Monzo · Barcelona; Cardiff, London or Remote (UK); London · £124–165K · remote · visa sponsorship]]></description>
+  </item>
+  <item>
+    <title><![CDATA[TechOps Platform Specialist — Monzo]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/monzo-8260843/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8260843/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Monzo · Cardiff, London or Remote (UK) · £55–70K · remote]]></description>
   </item>
 </channel>
 </rss>
