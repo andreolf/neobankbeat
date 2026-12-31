@@ -1,7 +1,17 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-31",
  "total": 394,
  "releases": [
+  {
+   "date": "2027-01-01",
+   "tag": "new",
+   "title": "The \"who owns\" pages answer in the title",
+   "body": "Each neobank has a page on who owns it, and its title used to repeat the question. It now gives the answer our record supports: the parent company, the buyer, the main backers, the founders, or that it is listed. More than fifty pages also gain an owner they did not name before, Sony Bank among them. Three records were out of date and now show their buyers: Brex (Capital One), Step (Beast Industries) and Curve (Lloyds Bank). Where our record is not clear, the title still asks.",
+   "links": [
+    "/n/sony-bank/who-owns/",
+    "/n/monzo/who-owns/"
+   ]
+  },
   {
    "date": "2027-01-01",
    "tag": "new",
@@ -553,6 +563,19 @@
   }
  ],
  "entries": [
+  {
+   "date": "2026-12-31",
+   "summary": "Who-owns titles answer the question; Brex, Step and Curve owners corrected.",
+   "subject": "feat: who-owns titles answer the question; Brex, Step and Curve owners corrected",
+   "total": 394,
+   "added": [],
+   "removed": [],
+   "updated": [
+    "Step",
+    "Brex",
+    "Curve"
+   ]
+  },
   {
    "date": "2026-12-26",
    "summary": "Eight delistings, the first full pass since October.",

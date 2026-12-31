@@ -56,6 +56,9 @@ const plainOf = subj => (PLAIN.find(([re]) => re.test(subj)) || [])[1] || humani
    whole language). The dataset section below is generated; this list is
    maintained by hand. Newest first; dates are the ship (merge) date. */
 const RELEASES = [
+  { date: '2027-01-01', tag: 'new', title: 'The "who owns" pages answer in the title',
+    body: 'Each neobank has a page on who owns it, and its title used to repeat the question. It now gives the answer our record supports: the parent company, the buyer, the main backers, the founders, or that it is listed. More than fifty pages also gain an owner they did not name before, Sony Bank among them. Three records were out of date and now show their buyers: Brex (Capital One), Step (Beast Industries) and Curve (Lloyds Bank). Where our record is not clear, the title still asks.',
+    links: [['/n/sony-bank/who-owns/', 'Sony Bank'], ['/n/monzo/who-owns/', 'Monzo']] },
   { date: '2027-01-01', tag: 'new', title: 'Subscribe from the jobs board',
     body: 'Every page of the jobs board now has a newsletter box: the board itself, each department, each employer and each role. The Brazilian pages have it in Portuguese, though the newsletter is in English. It is the same free weekly email as everywhere else on the site.',
     links: [['/jobs/', 'the jobs board'], ['/pt/jobs/', 'vagas no Brasil']] },
