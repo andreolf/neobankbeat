@@ -851,7 +851,7 @@
    "story": "Teen banking that builds credit history before 18 via a secured spend card.",
    "license": "Partner bank (Evolve)",
    "founders": "CJ MacDonald",
-   "funding": "~$175M+ raised",
+   "funding": "Acquired by Beast Industries (Feb 2026); ~$175M+ raised",
    "terms_url": "https://step.com/legal",
    "privacy_url": "https://step.com/policies/privacy",
    "x_handle": "step",
@@ -1378,11 +1378,11 @@
    "active_regions": [
     "North America"
    ],
-   "note": "Corporate cards + banking for startups.",
+   "note": "Corporate cards + banking for startups; part of Capital One since April 2026.",
    "story": "Two Brazilian teens who sold a payments company before 20 rebuilt corporate cards around startup underwriting.",
    "license": "Partner banks",
    "founders": "Henrique Dubugras, Pedro Franceschi",
-   "funding": "~$1.5B raised",
+   "funding": "Acquired by Capital One (Apr 2026); ~$1.5B raised",
    "terms_url": "https://www.brex.com/legal",
    "privacy_url": "https://www.brex.com/legal/privacy",
    "x_handle": "brexHQ",
@@ -1459,7 +1459,7 @@
     "kyc_provider": null,
     "card_network": null
    },
-   "funding_stage": "Series C+"
+   "funding_stage": "Acquired"
   },
   {
    "name": "Ramp",
@@ -4240,10 +4240,10 @@
    "active_regions": [
     "Europe"
    ],
-   "note": "All cards in one; go-back-in-time.",
+   "note": "All cards in one; go-back-in-time. Owned by Lloyds Bank since May 2026.",
    "license": "E-money institution (FCA UK, FRN 900926); EEA via Curve Europe UAB EMI (Bank of Lithuania)",
    "founders": "Shachar Bialick",
-   "funding": "~$250M raised",
+   "funding": "Acquired by Lloyds Bank (May 2026); ~$250M raised",
    "terms_url": "https://www.curve.com/en-gb/terms/",
    "privacy_url": "https://www.curve.com/en-gb/privacy/",
    "x_handle": "imaginecurve",
@@ -4297,7 +4297,7 @@
     "kyc_provider": null,
     "card_network": null
    },
-   "funding_stage": "Series B"
+   "funding_stage": "Acquired"
   },
   {
    "name": "Zempler Bank",
