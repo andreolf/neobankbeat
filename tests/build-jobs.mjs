@@ -829,6 +829,7 @@ ${(opts.alts || []).map(([hl, href]) => `<link rel="alternate" hreflang="${hl}" 
 <style>${CSS}</style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};window.nbevt=function(n,d){try{va('event',{name:n,data:d||{}})}catch(_){}try{gtag('event',n,d||{})}catch(_){}}</script>
 <script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/track.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-E3KE01L5DL"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());(function(){var s=screen.width+"x"+screen.height,go=function(){gtag("config","G-E3KE01L5DL")};if(navigator.webdriver||/^(800x600|1280x1200|1366x1366|1280x1600|1024x1024)$/.test(s))return;if(s=="1920x1080"&&/Linux/.test(navigator.platform)&&!/Android/.test(navigator.userAgent)&&!document.referrer){var e=["pointermove","keydown","wheel","touchstart"],h=function(){e.forEach(function(n){removeEventListener(n,h,true)});go()};e.forEach(function(n){addEventListener(n,h,true)});return}go()})()</script>
 <script type="application/ld+json">
@@ -849,12 +850,13 @@ ${navHtml('/jobs/')}
 `;
 
 const bwScript = `<script>(function(){var b=document.getElementById('bwtoggle');if(!b)return;function set(on){document.body.classList.toggle('bw',on);b.setAttribute('aria-pressed',String(on));b.textContent=on?'◑ color':'◐ black & white';try{localStorage.setItem('nbbw',on?'1':'0')}catch(e){}}try{if(localStorage.getItem('nbbw')==='1')set(true)}catch(e){}b.addEventListener('click',function(){set(!document.body.classList.contains('bw'))})})();
-/* job_apply: list clicks + detail-page apply button */
+/* job_open: a role opened from a list. job_apply: the apply button, which
+   leaves for the employer. Until January 2027 both were sent as job_apply. */
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.job,a.japply');if(!a)return;
 var co=(a.querySelector('.co')||{}).textContent||a.dataset.company||'';
 var ti=((a.querySelector('.t')||{}).textContent||a.dataset.title||'').slice(0,120);
 var dept=(a.querySelector('.jtag')||{}).textContent||a.dataset.dept||'';
-nbevt('job_apply',{company:co,title:ti,dept:dept,external:!!a.classList.contains('japply')})});</script>`;
+nbevt(a.classList.contains('japply')?'job_apply':'job_open',{company:co,title:ti,dept:dept})});</script>`;
 
 const foot = `
 ${FOOTER_HTML}
