@@ -4,6 +4,15 @@
  "releases": [
   {
    "date": "2027-01-01",
+   "tag": "fix",
+   "title": "Clearer visit counting",
+   "body": "Opening a role on the jobs board and clicking through to apply are now counted separately; both used to count as an application. We also count when a newsletter form is seen and when a message to us is delivered. No email addresses or typed text are included in these counts.",
+   "links": [
+    "/jobs/"
+   ]
+  },
+  {
+   "date": "2027-01-01",
    "tag": "new",
    "title": "The \"who owns\" pages answer in the title",
    "body": "Each neobank has a page on who owns it, and its title used to repeat the question. It now gives the answer our record supports: the parent company, the buyer, the main backers, the founders, or that it is listed. More than fifty pages also gain an owner they did not name before, Sony Bank among them. Three records were out of date and now show their buyers: Brex (Capital One), Step (Beast Industries) and Curve (Lloyds Bank). Where our record is not clear, the title still asks.",
