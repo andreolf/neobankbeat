@@ -56,6 +56,9 @@ const plainOf = subj => (PLAIN.find(([re]) => re.test(subj)) || [])[1] || humani
    whole language). The dataset section below is generated; this list is
    maintained by hand. Newest first; dates are the ship (merge) date. */
 const RELEASES = [
+  { date: '2027-01-01', tag: 'new', title: 'Subscribe from the jobs board',
+    body: 'Every page of the jobs board now has a newsletter box: the board itself, each department, each employer and each role. The Brazilian pages have it in Portuguese, though the newsletter is in English. It is the same free weekly email as everywhere else on the site.',
+    links: [['/jobs/', 'the jobs board'], ['/pt/jobs/', 'vagas no Brasil']] },
   { date: '2026-12-26', tag: 'data', title: 'Eight neobanks to the graveyard, after the first full recheck since October',
     body: 'Nothing had checked the active list for closures since 13 October, so on 12 December every one of the 402 entries was rechecked: each homepage fetched, app-store listings read for the doubtful ones, and the news and regulator record searched for anything small, redirected or already flagged. Eight had closed or stopped taking customers. Greenwood closed every account on 19 November as its Coastal Community Bank program ended. MoCaFi filed for Chapter 7 in March. Paraguay\'s central bank put ueno bank into resolution on 2 November. Payy froze after a bridge exploit on 24 September and said its wallet would shut for good. Cypher was bought by Nium and switched off on 6 September. Buenbit became Nexo Argentina. Gnosis Pay and the 1inch Card had closed to new customers and announced their end for 20 and 18 December. Each is in the graveyard with its cause and date. 402 active becomes 394.',
     links: [['/graveyard/', 'the graveyard']] },

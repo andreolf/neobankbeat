@@ -3,6 +3,16 @@
  "total": 394,
  "releases": [
   {
+   "date": "2027-01-01",
+   "tag": "new",
+   "title": "Subscribe from the jobs board",
+   "body": "Every page of the jobs board now has a newsletter box: the board itself, each department, each employer and each role. The Brazilian pages have it in Portuguese, though the newsletter is in English. It is the same free weekly email as everywhere else on the site.",
+   "links": [
+    "/jobs/",
+    "/pt/jobs/"
+   ]
+  },
+  {
    "date": "2026-12-26",
    "tag": "data",
    "title": "Eight neobanks to the graveyard, after the first full recheck since October",
