@@ -56,9 +56,24 @@ const plainOf = subj => (PLAIN.find(([re]) => re.test(subj)) || [])[1] || humani
    whole language). The dataset section below is generated; this list is
    maintained by hand. Newest first; dates are the ship (merge) date. */
 const RELEASES = [
-  { date: '2026-12-26', tag: 'data', title: 'Wirex is now self-custodial, and Oversee Pay joins',
-    body: 'A reader asked us to add Wirex One. Checking it showed our Wirex profile was out of date: Wirex closed its old app on 30 September and moved customers to Wirex One, where the wallet keys sit with the user and not with Wirex. The profile now says so, with the new terms and the wirex.one address. The cashback and yield on it are the company\'s own "up to" figures. Oversee Pay is new: a dollar account for Pakistanis abroad, with account details in the US, UK, EU and UAE, run through regulated partners. Its card is still rolling out. Two other leads were checked and left out for now: Able Finance has no public site we could verify, and ZIG Finance sells yield products to apps and is not a neobank. 394 active becomes 395.',
+  { date: '2027-01-01', tag: 'data', title: 'Wirex is now self-custodial, and Oversee Pay joins',
+    body: 'A reader asked us to add Wirex One. Checking it showed our Wirex profile was out of date: Wirex closed its old app on 30 September and moved customers to Wirex One, where the wallet keys sit with the user and not with Wirex. The profile now says so, with the new terms and the wirex.one address. The cashback and yield on it are the company\'s own "up to" figures. The United States and Singapore are off the profile, because Wirex does not list them among its card countries. Oversee Pay is new: a dollar account for Pakistanis abroad, with account details in the US, UK, EU and UAE, run through regulated partners. Its card is announced but not out yet. Two other leads were checked and left out for now: Able Finance has no public site we could verify, and ZIG Finance sells yield products to apps and is not a neobank. 394 active becomes 395.',
     links: [['/n/wirex/', 'Wirex'], ['/n/oversee-pay/', 'Oversee Pay']] },
+  { date: '2027-01-01', tag: 'new', title: 'Sponsored roles on the jobs board',
+    body: 'The jobs board can now show sponsored roles in a separate block above the list. They are always labelled, have an end date, and disappear when the employer closes them. The list below keeps its order.',
+    links: [['/partner/#hiring', 'feature your roles']] },
+  { date: '2027-01-01', tag: 'new', title: 'A way in for employers on the jobs board',
+    body: 'Every jobs page now has one line for people who hire, leading to the partner page with hiring already selected. Featured roles are always labelled as sponsored and change nothing else about the board.',
+    links: [['/partner/#hiring', 'feature your roles']] },
+  { date: '2027-01-01', tag: 'fix', title: 'Clearer visit counting',
+    body: 'Opening a role on the jobs board and clicking through to apply are now counted separately; both used to count as an application. We also count when a newsletter form is seen and when a message to us is delivered. No email addresses or typed text are included in these counts.',
+    links: [['/jobs/', 'the jobs board']] },
+  { date: '2027-01-01', tag: 'new', title: 'The "who owns" pages answer in the title',
+    body: 'Each neobank has a page on who owns it, and its title used to repeat the question. It now gives the answer our record supports: the parent company, the buyer, the main backers, the founders, or that it is listed. More than fifty pages also gain an owner they did not name before, Sony Bank among them. Three records were out of date and now show their buyers: Brex (Capital One), Step (Beast Industries) and Curve (Lloyds Bank). Where our record is not clear, the title still asks.',
+    links: [['/n/sony-bank/who-owns/', 'Sony Bank'], ['/n/monzo/who-owns/', 'Monzo']] },
+  { date: '2027-01-01', tag: 'new', title: 'Subscribe from the jobs board',
+    body: 'Every page of the jobs board now has a newsletter box: the board itself, each department, each employer and each role. The Brazilian pages have it in Portuguese, though the newsletter is in English. It is the same free weekly email as everywhere else on the site.',
+    links: [['/jobs/', 'the jobs board'], ['/pt/jobs/', 'vagas no Brasil']] },
   { date: '2026-12-26', tag: 'data', title: 'Eight neobanks to the graveyard, after the first full recheck since October',
     body: 'Nothing had checked the active list for closures since 13 October, so on 12 December every one of the 402 entries was rechecked: each homepage fetched, app-store listings read for the doubtful ones, and the news and regulator record searched for anything small, redirected or already flagged. Eight had closed or stopped taking customers. Greenwood closed every account on 19 November as its Coastal Community Bank program ended. MoCaFi filed for Chapter 7 in March. Paraguay\'s central bank put ueno bank into resolution on 2 November. Payy froze after a bridge exploit on 24 September and said its wallet would shut for good. Cypher was bought by Nium and switched off on 6 September. Buenbit became Nexo Argentina. Gnosis Pay and the 1inch Card had closed to new customers and announced their end for 20 and 18 December. Each is in the graveyard with its cause and date. 402 active becomes 394.',
     links: [['/graveyard/', 'the graveyard']] },
@@ -343,6 +358,7 @@ const html = `<!DOCTYPE html>
 <link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="stylesheet" href="${BLOG_CSS_HREF}">
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};window.nbevt=function(n,d){try{va("event",{name:n,data:d||{}})}catch(_){}try{gtag("event",n,d||{})}catch(_){}}</script><script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/track.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-E3KE01L5DL"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());(function(){var s=screen.width+"x"+screen.height,go=function(){gtag("config","G-E3KE01L5DL")};if(navigator.webdriver||/^(800x600|1280x1200|1366x1366|1280x1600|1024x1024)$/.test(s))return;if(s=="1920x1080"&&/Linux/.test(navigator.platform)&&!/Android/.test(navigator.userAgent)&&!document.referrer){var e=["pointermove","keydown","wheel","touchstart"],h=function(){e.forEach(function(n){removeEventListener(n,h,true)});go()};e.forEach(function(n){addEventListener(n,h,true)});return}go()})()</script>
 <style>

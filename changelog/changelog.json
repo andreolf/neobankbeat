@@ -1,15 +1,62 @@
 {
- "generated": "2026-12-26",
+ "generated": "2027-01-01",
  "total": 395,
  "releases": [
   {
-   "date": "2026-12-26",
+   "date": "2027-01-01",
    "tag": "data",
    "title": "Wirex is now self-custodial, and Oversee Pay joins",
-   "body": "A reader asked us to add Wirex One. Checking it showed our Wirex profile was out of date: Wirex closed its old app on 30 September and moved customers to Wirex One, where the wallet keys sit with the user and not with Wirex. The profile now says so, with the new terms and the wirex.one address. The cashback and yield on it are the company's own \"up to\" figures. Oversee Pay is new: a dollar account for Pakistanis abroad, with account details in the US, UK, EU and UAE, run through regulated partners. Its card is still rolling out. Two other leads were checked and left out for now: Able Finance has no public site we could verify, and ZIG Finance sells yield products to apps and is not a neobank. 394 active becomes 395.",
+   "body": "A reader asked us to add Wirex One. Checking it showed our Wirex profile was out of date: Wirex closed its old app on 30 September and moved customers to Wirex One, where the wallet keys sit with the user and not with Wirex. The profile now says so, with the new terms and the wirex.one address. The cashback and yield on it are the company's own \"up to\" figures. The United States and Singapore are off the profile, because Wirex does not list them among its card countries. Oversee Pay is new: a dollar account for Pakistanis abroad, with account details in the US, UK, EU and UAE, run through regulated partners. Its card is announced but not out yet. Two other leads were checked and left out for now: Able Finance has no public site we could verify, and ZIG Finance sells yield products to apps and is not a neobank. 394 active becomes 395.",
    "links": [
     "/n/wirex/",
     "/n/oversee-pay/"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "tag": "new",
+   "title": "Sponsored roles on the jobs board",
+   "body": "The jobs board can now show sponsored roles in a separate block above the list. They are always labelled, have an end date, and disappear when the employer closes them. The list below keeps its order.",
+   "links": [
+    "/partner/#hiring"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "tag": "new",
+   "title": "A way in for employers on the jobs board",
+   "body": "Every jobs page now has one line for people who hire, leading to the partner page with hiring already selected. Featured roles are always labelled as sponsored and change nothing else about the board.",
+   "links": [
+    "/partner/#hiring"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "tag": "fix",
+   "title": "Clearer visit counting",
+   "body": "Opening a role on the jobs board and clicking through to apply are now counted separately; both used to count as an application. We also count when a newsletter form is seen and when a message to us is delivered. No email addresses or typed text are included in these counts.",
+   "links": [
+    "/jobs/"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "tag": "new",
+   "title": "The \"who owns\" pages answer in the title",
+   "body": "Each neobank has a page on who owns it, and its title used to repeat the question. It now gives the answer our record supports: the parent company, the buyer, the main backers, the founders, or that it is listed. More than fifty pages also gain an owner they did not name before, Sony Bank among them. Three records were out of date and now show their buyers: Brex (Capital One), Step (Beast Industries) and Curve (Lloyds Bank). Where our record is not clear, the title still asks.",
+   "links": [
+    "/n/sony-bank/who-owns/",
+    "/n/monzo/who-owns/"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "tag": "new",
+   "title": "Subscribe from the jobs board",
+   "body": "Every page of the jobs board now has a newsletter box: the board itself, each department, each employer and each role. The Brazilian pages have it in Portuguese, though the newsletter is in English. It is the same free weekly email as everywhere else on the site.",
+   "links": [
+    "/jobs/",
+    "/pt/jobs/"
    ]
   },
   {
@@ -553,6 +600,35 @@
   }
  ],
  "entries": [
+  {
+   "date": "2027-01-01",
+   "summary": "Merge origin/main; Wirex without the US, Oversee Pay's card not out yet.",
+   "subject": "Merge origin/main; Wirex without the US, Oversee Pay's card not out yet",
+   "total": 395,
+   "added": [
+    "Oversee Pay"
+   ],
+   "removed": [],
+   "updated": [
+    "Wirex"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "summary": "Who-owns titles answer the question; Brex, Step and Curve owners corrected.",
+   "subject": "feat: who-owns titles answer the question; Brex, Step and Curve owners corrected",
+   "total": 394,
+   "added": [],
+   "removed": [
+    "Oversee Pay"
+   ],
+   "updated": [
+    "Step",
+    "Brex",
+    "Curve",
+    "Wirex"
+   ]
+  },
   {
    "date": "2026-12-26",
    "summary": "Wirex goes self-custodial, Oversee Pay in.",

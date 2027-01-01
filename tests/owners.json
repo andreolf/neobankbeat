@@ -1,0 +1,15 @@
+{
+  "_comment": "Parent companies for the who-owns pages. Only owners our own record states (note, license or funding field). Two names = joint venture. Leave a neobank out when the record is vague: no entry means the page falls back to backers, founders or the plain question. _answers holds the few that need their own wording.",
+  "_answers": { "GoHenry": { "title": "Acorns in the US, Barclays in the UK", "line": "GoHenry was bought by Acorns in 2023. The US product is now Acorns Early, and the UK business went to Barclays in 2026." } },
+  "Marcus": ["Goldman Sachs"], "Till Financial": ["Western & Southern"], "EQ Bank": ["Equitable Bank"], "Chase UK": ["JPMorganChase"], "Chase Germany": ["JPMorganChase"],
+  "C24 Bank": ["CHECK24"], "Fyrst": ["Deutsche Bank"], "BoursoBank": ["Société Générale"], "Hello bank!": ["BNP Paribas"], "Fortuneo": ["Crédit Mutuel Arkéa"],
+  "Hype": ["Banca Sella"], "Flowe": ["Banca Mediolanum"], "buddybank": ["UniCredit"], "isybank": ["Intesa Sanpaolo"], "Openbank": ["Santander"], "imagin": ["CaixaBank"],
+  "MyInvestor": ["Andbank"], "Salt Bank": ["Banca Transilvania"], "Enpara": ["QNB"], "TBC UZ": ["TBC Bank Group"], "Daviplata": ["Davivienda"], "Naranja X": ["Grupo Galicia"],
+  "Qik": ["Grupo Popular"], "MariBank": ["Sea Group"], "SeaBank": ["Sea Group"], "UnionDigital": ["UnionBank"], "Blu by BCA": ["BCA"], "Allo Bank": ["CT Corp"],
+  "TNEX": ["Maritime Bank"], "ALAT by Wema": ["Wema Bank"], "Liv.": ["Emirates NBD"], "ila Bank": ["Bank ABC"], "Weyay": ["NBK"], "Zak": ["Bank Cler"],
+  "Mashreq Neo": ["Mashreq"], "Sony Bank": ["Sony Financial Group"], "AMP Bank GO": ["AMP"], "Always.bank": ["22nd State Banking Company"], "Newtek Bank": ["NewtekOne"],
+  "Blink": ["Capital Bank of Jordan"], "Casas Bahia Pay": ["Casas Bahia"], "GoPay": ["GoTo"], "GrabPay": ["Grab"], "ZaloPay": ["VNG"], "Shine": ["Ageras"],
+  "GXS Bank": ["Grab", "Singtel"], "Trust Bank": ["Standard Chartered", "FairPrice"], "GoTyme Bank": ["Tyme", "Gokongwei"], "LINE BK": ["LINE", "KBank"], "RappiPay": ["Rappi", "Davivienda"],
+  "Cash App": ["Block"], "Venmo": ["PayPal"], "Coinbase Card": ["Coinbase"], "Mercado Pago": ["Mercado Libre"], "eToro Money": ["eToro"],
+  "Monese": ["Pockit"], "Helios": ["Younited"], "Ping An Digital Bank": ["Lufax"]
+}

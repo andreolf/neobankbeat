@@ -11,6 +11,7 @@ import path from 'node:path';
 import { BLOG_CSS_HREF, FOOTER_HTML, navHtml } from './footer.mjs';
 import { clampDesc, crumbs } from './meta.mjs';
 import { readHomepageJs } from './homepage-js.mjs';
+import { activePins, pinGroups } from './pinned.mjs';
 import { jobMatchCss, jobMatchHtml, jobMatchScript } from './job-match.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -593,6 +594,31 @@ const ALERT_WORDS = {
   pt: { cta: 'Receber alertas', ph: 'voce@exemplo.com', note: 'No máximo um e-mail por semana, só quando houver novidade. Cancelamento em um clique. Guardamos seu endereço e esta escolha, mais nada.', how: 'Como funciona',
     ok: 'Veja sua caixa de entrada: confirme no link que acabamos de enviar e o alerta fica ativo.', email: 'Isso não parece um endereço de e-mail.', slow_down: 'Muitas tentativas daqui. Aguarde uma hora.', busy: 'As inscrições de hoje acabaram. Tente de novo amanhã.', server: 'Não deu certo. Tente de novo em instantes.' },
 };
+/* the newsletter box. Job pages are where people act most (one visitor in ten
+   clicks apply) and they had no way to subscribe. Same form and class as the
+   rest of the site; it stands in for the alert box until alerts are live. */
+const NEWS_COPY = {
+  en: { h: 'Who is hiring, who is closing, who just got a licence', ph: 'you@example.com', aria: 'Email address', cta: 'subscribe →', note: 'One email a week about neobanks. Free, via Substack, unsubscribe anytime.' },
+  pt: { h: 'Quem está contratando, quem fechou, quem ganhou licença', ph: 'voce@exemplo.com', aria: 'Endereço de e-mail', cta: 'assinar →', note: 'Um e-mail por semana sobre neobancos, em inglês. Grátis, via Substack, cancele quando quiser.' },
+};
+const newsBox = (lang = 'en') => {
+  const w = NEWS_COPY[lang];
+  return `<div class="jnews"><b>${w.h}</b><form class="nbform" action="https://neobankbeat.substack.com/subscribe" method="get" target="_blank" rel="noopener"><input type="email" name="email" required placeholder="${w.ph}" aria-label="${w.aria}"><button type="submit">${w.cta}</button></form><p>${w.note}</p></div>`;
+};
+/* the way in for employers. The partner page is where featured roles are sold,
+   and four people opened it in 28 days while these pages sent 458 clicks to
+   employers in two months. One quiet line, apart from the signup box so it
+   survives the switch to job alerts. #hiring preselects that on the form. */
+const HIRE_COPY = {
+  en: ['Hiring at a neobank?', co => `Work at ${co}?`, 'Feature your roles', 'Pin them to the top of this board, clearly labelled as sponsored.'],
+  pt: ['Contrata para um neobanco?', co => `Trabalha no ${co}?`, 'Destaque suas vagas', 'No topo deste painel, sempre identificadas como patrocinadas. Página em inglês.'],
+};
+const hireLine = (lang = 'en', co = '') => {
+  const [any, at, cta, note] = HIRE_COPY[lang];
+  return `<p class="jhire">${co ? at(esc(co)) : any} <a href="/partner/#hiring">${cta} →</a> <span>${note}</span></p>`;
+};
+const newsScript = `<script>document.addEventListener('submit',function(e){if(e.target.classList&&e.target.classList.contains('nbform'))try{window.nbevt&&nbevt('subscribe',{page:location.pathname,from:'jobs'})}catch(_){}},true);</script>`;
+
 /* the sign-up box: empty string until alerts are live, so a page never shows a
    form that cannot work */
 const alertBox = (topic, lang, heading) => {
@@ -720,6 +746,10 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
 .job .co{font-family:'Noto Sans Mono',monospace;font-size:11px;color:var(--acc);white-space:nowrap;flex:0 0 auto}
 .job .loc{font-family:'Noto Sans Mono',monospace;font-size:11px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:0 1 auto;max-width:200px}
 .job .sal{font-family:'Noto Sans Mono',monospace;font-size:10.5px;font-weight:700;color:var(--w,#BAF24A);border:1px solid color-mix(in srgb,var(--w,#BAF24A) 35%,transparent);border-radius:99px;padding:1px 8px;white-space:nowrap}
+.jpins{margin:0 0 22px}
+.jpins .joblist+.joblist{margin-top:6px}
+.jpins .job{border-color:color-mix(in srgb,var(--acc) 45%,var(--line))}
+.jspon{font-family:'Noto Sans Mono',monospace;font-size:9px;letter-spacing:.8px;text-transform:uppercase;color:var(--acc);border:1px solid color-mix(in srgb,var(--acc) 45%,transparent);border-radius:99px;padding:2px 8px;white-space:nowrap}
 .jtag{font-family:'Noto Sans Mono',monospace;font-size:9px;letter-spacing:.8px;text-transform:uppercase;color:var(--dim);border:1px solid var(--line);border-radius:99px;padding:2px 8px;white-space:nowrap}
 .jdate{font-family:'Noto Sans Mono',monospace;font-size:10.5px;color:var(--dim);white-space:nowrap}
 .job .apply{font-family:'Noto Sans Mono',monospace;font-size:12px;color:var(--acc);white-space:nowrap;margin-left:auto}
@@ -747,6 +777,17 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
 .jalert button{background:var(--acc);border:0;border-radius:9px;color:#0A0A10;font-family:'Noto Sans Mono',monospace;font-size:12.5px;font-weight:700;padding:10px 16px;cursor:pointer}
 .jalert button:disabled{opacity:.55;cursor:default}
 .jalert-note{font-size:12px;color:var(--muted);margin:9px 0 0;line-height:1.5}
+.jnews{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:18px 0;max-width:560px}
+.jhire{font-size:13px;color:var(--text);margin:14px 0 18px;max-width:560px;line-height:1.55}
+.jhire a{color:var(--acc);font-weight:600;text-decoration:none;white-space:nowrap}
+.jhire a:hover{text-decoration:underline}
+.jhire span{color:var(--muted)}
+.jnews b{display:block;font-size:14.5px;color:var(--text)}
+.jnews .nbform{display:flex;flex-direction:row;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+.jnews .nbform input{flex:1 1 200px;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:9px;color:var(--text);font-family:'Noto Sans Mono',monospace;font-size:13px;padding:10px 12px}
+.jnews .nbform input:focus{outline:none;border-color:var(--acc)}
+.jnews .nbform button{background:var(--acc);border:0;border-radius:9px;color:#0A0A10;font-family:'Noto Sans Mono',monospace;font-size:12.5px;font-weight:700;padding:10px 16px;cursor:pointer}
+.jnews p{font-size:12px;color:var(--muted);margin:9px 0 0;line-height:1.5}
 .jfoot{font-size:12px;color:var(--dim);margin-top:22px;max-width:760px;line-height:1.6}
 .jmore{text-align:center;margin:16px 0}
 .jmore button{font-family:'Noto Sans Mono',monospace;font-size:13px;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px 22px;cursor:pointer}
@@ -809,6 +850,7 @@ ${(opts.alts || []).map(([hl, href]) => `<link rel="alternate" hreflang="${hl}" 
 <style>${CSS}</style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};window.nbevt=function(n,d){try{va('event',{name:n,data:d||{}})}catch(_){}try{gtag('event',n,d||{})}catch(_){}}</script>
 <script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/track.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-E3KE01L5DL"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());(function(){var s=screen.width+"x"+screen.height,go=function(){gtag("config","G-E3KE01L5DL")};if(navigator.webdriver||/^(800x600|1280x1200|1366x1366|1280x1600|1024x1024)$/.test(s))return;if(s=="1920x1080"&&/Linux/.test(navigator.platform)&&!/Android/.test(navigator.userAgent)&&!document.referrer){var e=["pointermove","keydown","wheel","touchstart"],h=function(){e.forEach(function(n){removeEventListener(n,h,true)});go()};e.forEach(function(n){addEventListener(n,h,true)});return}go()})()</script>
 <script type="application/ld+json">
@@ -829,16 +871,18 @@ ${navHtml('/jobs/')}
 `;
 
 const bwScript = `<script>(function(){var b=document.getElementById('bwtoggle');if(!b)return;function set(on){document.body.classList.toggle('bw',on);b.setAttribute('aria-pressed',String(on));b.textContent=on?'◑ color':'◐ black & white';try{localStorage.setItem('nbbw',on?'1':'0')}catch(e){}}try{if(localStorage.getItem('nbbw')==='1')set(true)}catch(e){}b.addEventListener('click',function(){set(!document.body.classList.contains('bw'))})})();
-/* job_apply: list clicks + detail-page apply button */
+/* job_open: a role opened from a list. job_apply: the apply button, which
+   leaves for the employer. Until January 2027 both were sent as job_apply. */
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.job,a.japply');if(!a)return;
 var co=(a.querySelector('.co')||{}).textContent||a.dataset.company||'';
 var ti=((a.querySelector('.t')||{}).textContent||a.dataset.title||'').slice(0,120);
 var dept=(a.querySelector('.jtag')||{}).textContent||a.dataset.dept||'';
-nbevt('job_apply',{company:co,title:ti,dept:dept,external:!!a.classList.contains('japply')})});</script>`;
+nbevt(a.classList.contains('japply')?'job_apply':'job_open',{company:co,title:ti,dept:dept})});</script>`;
 
 const foot = `
 ${FOOTER_HTML}
 ${bwScript}
+${newsScript}
 </body>
 </html>
 `;
@@ -861,6 +905,30 @@ const jobCard = j => `<a class="job" href="${esc(j.path)}">
   ${j.posted && !Number.isNaN(Date.parse(j.posted)) ? `<span class="jdate">${ago(j.posted)}</span>` : ''}
   <span class="apply">check more →</span>
 </a>`;
+
+/* ── sponsored roles ── a labelled block above the list. The list itself does
+   not change: a pinned role keeps its usual place below. Hidden while someone
+   filters or searches, and after its last day even if a refresh fails. */
+const PINS = activePins(JSON.parse(fs.readFileSync(path.join(import.meta.dirname, 'pinned-roles.json'), 'utf8')).pins, all, TODAY);
+for (const p of PINS.problems) console.warn(`  !! pinned role skipped: ${p}`);
+if (PINS.rows.length) console.log(`pinned roles: ${PINS.rows.length}`);
+const PIN_COPY = {
+  en: { h: 'Featured roles', tag: 'sponsored', note: 'Sponsored placement. The list below is not affected.' },
+  pt: { h: 'Vagas em destaque', tag: 'patrocinada', note: 'Espaço patrocinado. A lista abaixo não muda.' },
+};
+const pinnedBlock = (keep, card = jobCard, lang = 'en') => {
+  const groups = pinGroups(PINS.rows.filter(r => keep(r.job)));
+  if (!groups.length) return '';
+  const w = PIN_COPY[lang];
+  return `<section class="jpins" id="jpins" aria-label="${w.h}">
+  <div class="jbar"><span><b>${w.h}</b></span><span>${w.note} <a href="/partner/#hiring" style="color:var(--acc);text-decoration:none">${HIRE_COPY[lang][2]} →</a></span></div>
+${groups.map(g => `  <div class="joblist" data-sponsor="${esc(g.company)}" data-until="${g.until}">
+${g.jobs.map(j => card(j).replace('<span class="jtag">', `<span class="jspon">${w.tag}</span>\n  <span class="jtag">`)).join('\n')}
+  </div>`).join('\n')}
+</section>
+<script>(function(){var s=document.getElementById('jpins'),d=new Date().toISOString().slice(0,10);s.querySelectorAll('[data-until]').forEach(function(g){if(g.getAttribute('data-until')<d)g.remove()});if(!s.querySelector('.job'))s.remove()})()</script>
+`;
+};
 
 /* ── sidebar: search + dot-matrix world map + department/region lists ── */
 const mapCols = Math.max(...GRID.map(r => r.length));
@@ -934,6 +1002,8 @@ const hits=JOBS.filter(match);
 document.querySelectorAll('#jcount').forEach(el=>el.textContent=hits.length.toLocaleString('en-US'));
 const batch=hits.slice(shown,shown+STEP);batch.forEach(j=>list.appendChild(card(j)));shown+=batch.length;
 more.style.display=shown<hits.length?'':'none';
+const busy=!!(f.region||f.q||f.sal||f.wp||f.visa||f.dept!==PRESET),pins=document.getElementById('jpins');
+if(pins)pins.hidden=busy;
 document.getElementById('jclear').style.display=(f.region||f.q||f.sal||f.wp||f.visa||(f.dept&&f.dept!==PRESET))?'block':'none'}
 more.querySelector('button').addEventListener('click',()=>render(false));
 document.getElementById('jsearch').addEventListener('input',e=>{f.q=e.target.value.toLowerCase().trim();render(true)});
@@ -1108,6 +1178,8 @@ function jobDetailHtml(j) {
     ${applyBtn}
     <div class="jdesc">${descBody(j.description)}</div>
     ${applyBtn}
+    ${newsBox()}
+    ${hireLine('en', j.company)}
   </article>
 ${moreRoles(j)}
   <article style="max-width:760px">
@@ -1139,11 +1211,13 @@ const indexHtml = head(
     <div class="jstat"><div class="n">${nCompanies}</div><div class="l">neobanks hiring</div></div>
     <div class="jstat"><div class="n">${salN}</div><div class="l">with disclosed salary</div></div>
   </div>
+  ${newsBox()}
+  ${hireLine()}
 
   <div class="jlayout">
     ${sidebar(null)}
     <div class="jmain">
-      <div class="jbar"><span><b id="jcount">${all.length.toLocaleString('en-US')}</b> roles</span><span>newest first · refreshed ${TODAY} · <a href="/jobs/match/" style="color:var(--acc);text-decoration:none">match your CV</a> · <a href="/partner/" style="color:var(--acc);text-decoration:none">hiring? feature your roles</a> · <a href="/jobs/feed.xml" style="color:var(--acc);text-decoration:none">rss</a></span></div>
+      ${pinnedBlock(() => true)}<div class="jbar"><span><b id="jcount">${all.length.toLocaleString('en-US')}</b> roles</span><span>newest first · refreshed ${TODAY} · <a href="/jobs/match/" style="color:var(--acc);text-decoration:none">match your CV</a> · <a href="/jobs/feed.xml" style="color:var(--acc);text-decoration:none">rss</a></span></div>
       <div class="joblist" id="jlist">
 ${all.slice(0, 80).map(jobCard).join('\n')}
       </div>
@@ -1219,14 +1293,15 @@ for (const [id, label] of [...DEPTS.map(d => [d[0], d[1]]), ['other', 'Other']])
   <article class="jhero">
   <h1>${label.toLowerCase()} <em>jobs</em> at neobanks</h1>
   <p class="meta"><b><span id="jcount">${rows.length}</span> live roles</b> at ${new Set(rows.map(r => r.company)).size} digital banks · ${DEPT_COPY[id] || ''} Refreshed ${TODAY}.</p>
-  ${alertBox(`dept:${id}`, 'en', `Email me new ${esc(label.toLowerCase())} roles`)}
+  ${alertBox(`dept:${id}`, 'en', `Email me new ${esc(label.toLowerCase())} roles`) || newsBox()}
+  ${hireLine()}
   ${followLine(`/jobs/${id}/feed.xml`, `${label.toLowerCase()} roles`)}
   </article>
 
   <div class="jlayout">
     ${sidebar(id)}
     <div class="jmain">
-      <div class="jbar"><span><b id="jcount">${rows.length}</b> roles</span><span>newest first · refreshed ${TODAY}</span></div>
+      ${pinnedBlock(j => j.dept === id)}<div class="jbar"><span><b id="jcount">${rows.length}</b> roles</span><span>newest first · refreshed ${TODAY}</span></div>
       <div class="joblist" id="jlist">
 ${rows.slice(0, 80).map(jobCard).join('\n')}
       </div>
@@ -1302,7 +1377,8 @@ const closedNotice = (text) => `<p class="meta" id="jclosed" hidden style="borde
 ${depts.map(([d, c]) => `    <a class="cocard" href="#${d}"><div><div class="n">${esc(deptLabel(d))}</div><div class="c">${c} open role${c === 1 ? '' : 's'}</div></div></a>`).join('\n')}
   </div>
   ${locs.length ? `<p class="meta"><b>Where:</b> ${locs.slice(0, 8).map(([l, c]) => `${esc(l)} (${c})`).join(' · ')}${locs.length > 8 ? ` · and ${locs.length - 8} more` : ''}</p>` : ''}
-  ${alertBox(`co:${companySlug(co)}`, 'en', `Email me new roles at ${esc(co)}`)}
+  ${alertBox(`co:${companySlug(co)}`, 'en', `Email me new roles at ${esc(co)}`) || newsBox()}
+  ${hireLine('en', co)}
   ${followLine(`${companyPath(co)}feed.xml`, `${esc(co)}`)}
   ${br ? `<p class="meta"><a href="/pt${companyPath(co)}" hreflang="pt-BR" lang="pt-BR">Ver esta página em português →</a></p>` : ''}
   </article>
@@ -1455,7 +1531,8 @@ const ptPages = [];
 ${depts.map(([d, c]) => `    <a class="cocard" href="#${d}"><div><div class="n">${esc(PT_DEPT[d] || PT_DEPT.other)}</div><div class="c">${vagas(c)}</div></div></a>`).join('\n')}
   </div>
   ${locs.length ? `<p class="meta"><b>Onde:</b> ${locs.slice(0, 8).map(([l, c]) => `${esc(l)} (${c})`).join(' · ')}${locs.length > 8 ? ` · e mais ${locs.length - 8}` : ''}</p>` : ''}
-  ${alertBox(`co:${companySlug(co)}`, 'pt', `Receba por e-mail as novas vagas do ${esc(co)}`)}
+  ${alertBox(`co:${companySlug(co)}`, 'pt', `Receba por e-mail as novas vagas do ${esc(co)}`) || newsBox('pt')}
+  ${hireLine('pt', co)}
   <p class="meta">Acompanhe as novas vagas do ${esc(co)}: <a href="${companyPath(co)}feed.xml">feed RSS</a>, para qualquer leitor de feeds ou serviço de feed por e-mail.</p>
   </article>
 
@@ -1492,8 +1569,10 @@ ${foot}`;
   <h1>Vagas em <em>neobancos</em> no Brasil</h1>
   <p class="meta"><b>${vagas(brRoles.length)}</b> em ${employers} empresas · direto das páginas oficiais de carreiras · atualizado em ${HOJE}.</p>
   <p>Todas as vagas abertas nos neobancos brasileiros acompanhados pelo neobankbeat, e as vagas baseadas no Brasil em neobancos de outros países. A candidatura é sempre feita no site da empresa; o neobankbeat é independente e não ganha nada com candidaturas.</p>
-  ${alertBox('br', 'pt', 'Receba por e-mail as novas vagas em neobancos no Brasil')}
+  ${alertBox('br', 'pt', 'Receba por e-mail as novas vagas em neobancos no Brasil') || newsBox('pt')}
+  ${hireLine('pt')}
   </article>
+  ${pinnedBlock(j => brRoles.includes(j), ptCard, 'pt')}
 
   <article>
   <h2>neobancos brasileiros contratando</h2>

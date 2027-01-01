@@ -156,6 +156,7 @@ ${hreflang}<meta name="theme-color" content="#0A0A10">
 <link rel="stylesheet" href="${BLOG_CSS_HREF}">
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};window.nbevt=function(n,d){try{va('event',{name:n,data:d||{}})}catch(_){}try{gtag('event',n,d||{})}catch(_){}}</script>
 <script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/track.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-E3KE01L5DL"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());(function(){var s=screen.width+"x"+screen.height,go=function(){gtag("config","G-E3KE01L5DL")};if(navigator.webdriver||/^(800x600|1280x1200|1366x1366|1280x1600|1024x1024)$/.test(s))return;if(s=="1920x1080"&&/Linux/.test(navigator.platform)&&!/Android/.test(navigator.userAgent)&&!document.referrer){var e=["pointermove","keydown","wheel","touchstart"],h=function(){e.forEach(function(n){removeEventListener(n,h,true)});go()};e.forEach(function(n){addEventListener(n,h,true)});return}go()})()</script>
 <script type="application/ld+json">
@@ -2280,6 +2281,10 @@ const whoOwnsSlugs = [], altSlugs = [];
       if (!infraOf.has(c)) infraOf.set(c, []);
       infraOf.get(c).push({ name: pname, type: v.type, domain: v.domain });
     }
+  const OWNERS = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, 'owners.json'), 'utf8'));
+  const ANSWERS = OWNERS._answers || {};
+  delete OWNERS._comment; delete OWNERS._answers;
+  for (const n of [...Object.keys(OWNERS), ...Object.keys(ANSWERS)]) if (!E.some(e => e.name === n)) console.warn(`owners.json: "${n}" is not in the dataset`);
   const vsSet = new Set(vsIndex.map(v => v.slug));
   const vsLinkFor = (e, o) => {
     const s1 = `${slugs.get(e.name)}-vs-${slugs.get(o.name)}`, s2 = `${slugs.get(o.name)}-vs-${slugs.get(e.name)}`;
@@ -2351,7 +2356,7 @@ const whoOwnsSlugs = [], altSlugs = [];
       safeAns = safeAns || `How your money is protected depends on ${e.name}'s license type — see the license detail on its profile and confirm the scheme that applies in your country.`;
     }
     const acqMatch = e.funding && e.funding.match(/Acquired by [^;]+/i);
-    const corpLine = acqMatch ? `${e.name} was ${acqMatch[0].replace(/^Acquired/i, 'acquired')} and continues to operate under its own name.` : '';
+    const corpLine = ANSWERS[e.name] ? ANSWERS[e.name].line : acqMatch ? `${e.name} was ${acqMatch[0].replace(/^Acquired/i, 'acquired')} and continues to operate under its own name.` : '';
     const backers = (e.investors || []).slice(0, 4).map(iv => iv.name);
     const backLine = backers.length ? `${e.name}'s most notable disclosed backers include ${nameList(backers)}.` : '';
     const foundLine = e.founders ? `${e.name} was founded by ${e.founders}${e.founded ? ` (${e.founded})` : ''}, headquartered in ${e.hq}.` : '';
@@ -2360,9 +2365,11 @@ const whoOwnsSlugs = [], altSlugs = [];
        who is behind it first, in words the data supports — a listed company, an
        acquirer, or the disclosed backers — and the license second. Nothing here
        claims a cap table: `investors` is notable backers from public rounds. */
-    const ownLine = acqMatch ? ''
+    const owner = OWNERS[e.name];
+    const ownLine = owner ? (owner.length > 1 ? `${e.name} is a joint venture of ${nameList(owner)}.` : `${e.name} is part of ${owner[0]}.`)
+      : acqMatch ? ''
       : e.funding_stage === 'Public' ? `${e.name} is a publicly listed company, so it is owned by its shareholders${e.founders ? `; it was founded by ${e.founders}` : ''}.`
-        : e.funding_stage === 'Bootstrapped' ? `${e.name} is bootstrapped${e.founders ? ` and was founded by ${e.founders}` : ''}; no outside investors are disclosed.`
+        : e.funding_stage === 'Bootstrapped' && !backers.length ? `${e.name} is bootstrapped${e.founders ? ` and was founded by ${e.founders}` : ''}; no outside investors are disclosed.`
           /* no "privately held": a stale funding stage would turn that into a
              false statement the day a company lists, as Chime's did */
           : backers.length ? `${e.founders ? `${e.name} was founded by ${e.founders}; its` : `${e.name}'s`} notable disclosed backers include ${nameList(backers)}.`
@@ -2372,7 +2379,24 @@ const whoOwnsSlugs = [], altSlugs = [];
     /* ── who-owns page ── */
     {
       const url = `${BASE}/n/${slug}/who-owns/`;
-      const title = `Who owns ${e.name}? Is ${e.name} a bank? · neobankbeat`;
+      /* The title used to ask the question twice and answer nothing: 64,571
+         impressions and 175 clicks in three months. The alternatives pages went
+         from 0.3% to 1.6% click-through once their titles named names, so this
+         one does the same, with whatever the record can support. */
+      const acq = acqMatch && acqMatch[0].match(/^acquired by ([^(,;]+?)(?:\s*\((?:[A-Z][a-z]{2} )?(\d{4}))?(?:[),;]|$)/i);
+      const founderNames = String(e.founders || '').split(/,\s*/);
+      const plainFounders = e.founders && founderNames.length <= 2 && !/[()\d+]|team|heritage|undisclosed|unknown/i.test(e.founders);
+      const q = `Who owns ${e.name}?`;
+      const tries = ANSWERS[e.name] ? [`${q} ${ANSWERS[e.name].title}`] : owner ? [owner.length > 1 ? `${q} ${owner.join(' and ')}` : `${q} It's part of ${owner[0]}`, `${q} ${owner.join(' + ')}`]
+        : acq ? [`${q} ${acq[1].trim()}${acq[2] ? `, since ${acq[2]}` : ''}`]
+          : e.funding_stage === 'Public' ? [`${q} It's a listed company`]
+            : e.funding_stage === 'Bootstrapped' ? []
+              : backers.length > 2 ? [`${q} Backed by ${backers[0]}, ${backers[1]} + more`, `${q} Backed by ${backers[0]} + more`]
+                : backers.length ? [`${q} Backed by ${backers.join(' + ')}`, `${q} Backed by ${backers[0]}`]
+                  : plainFounders ? [`${q} Founded by ${founderNames.join(' and ')}`] : [];
+      const picked = tries.find(t => t.length <= 62);
+      const title = !picked ? `${q} Is ${e.name} a bank? · neobankbeat`
+        : picked.length + ' · neobankbeat'.length <= 62 ? `${picked} · neobankbeat` : picked;
       const desc = ownAnswer.slice(0, 300);
       const faq = [
         [`Who owns ${e.name}?`, ownAnswer],

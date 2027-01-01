@@ -106,6 +106,17 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
 .jalert button{background:var(--acc);border:0;border-radius:9px;color:#0A0A10;font-family:'Noto Sans Mono',monospace;font-size:12.5px;font-weight:700;padding:10px 16px;cursor:pointer}
 .jalert button:disabled{opacity:.55;cursor:default}
 .jalert-note{font-size:12px;color:var(--muted);margin:9px 0 0;line-height:1.5}
+.jnews{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:18px 0;max-width:560px}
+.jhire{font-size:13px;color:var(--text);margin:14px 0 18px;max-width:560px;line-height:1.55}
+.jhire a{color:var(--acc);font-weight:600;text-decoration:none;white-space:nowrap}
+.jhire a:hover{text-decoration:underline}
+.jhire span{color:var(--muted)}
+.jnews b{display:block;font-size:14.5px;color:var(--text)}
+.jnews .nbform{display:flex;flex-direction:row;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+.jnews .nbform input{flex:1 1 200px;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:9px;color:var(--text);font-family:'Noto Sans Mono',monospace;font-size:13px;padding:10px 12px}
+.jnews .nbform input:focus{outline:none;border-color:var(--acc)}
+.jnews .nbform button{background:var(--acc);border:0;border-radius:9px;color:#0A0A10;font-family:'Noto Sans Mono',monospace;font-size:12.5px;font-weight:700;padding:10px 16px;cursor:pointer}
+.jnews p{font-size:12px;color:var(--muted);margin:9px 0 0;line-height:1.5}
 .jfoot{font-size:12px;color:var(--dim);margin-top:22px;max-width:760px;line-height:1.6}
 .jmore{text-align:center;margin:16px 0}
 .jmore button{font-family:'Noto Sans Mono',monospace;font-size:13px;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px 22px;cursor:pointer}
@@ -138,6 +149,7 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
 </style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};window.nbevt=function(n,d){try{va('event',{name:n,data:d||{}})}catch(_){}try{gtag('event',n,d||{})}catch(_){}}</script>
 <script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/track.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-E3KE01L5DL"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());(function(){var s=screen.width+"x"+screen.height,go=function(){gtag("config","G-E3KE01L5DL")};if(navigator.webdriver||/^(800x600|1280x1200|1366x1366|1280x1600|1024x1024)$/.test(s))return;if(s=="1920x1080"&&/Linux/.test(navigator.platform)&&!/Android/.test(navigator.userAgent)&&!document.referrer){var e=["pointermove","keydown","wheel","touchstart"],h=function(){e.forEach(function(n){removeEventListener(n,h,true)});go()};e.forEach(function(n){addEventListener(n,h,true)});return}go()})()</script>
 <script type="application/ld+json">
@@ -209,7 +221,7 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
   <article style="max-width:760px">
     <div class="eyebrow"><a href="/jobs/other/" style="color:inherit;text-decoration:none">other</a> · <a href="/jobs/at/robinhood/" style="color:inherit;text-decoration:none">Robinhood</a></div>
     <h1 class="jhead">Trading Specialist</h1>
-    <p class="jmeta"><span>New York, NY</span><span>Other</span><span>On-site</span><span>$124–143K</span><span>posted 9d ago</span></p>
+    <p class="jmeta"><span>New York, NY</span><span>Other</span><span>On-site</span><span>$124–143K</span><span>posted 15d ago</span></p>
     <a class="japply" href="https://boards.greenhouse.io/robinhood/jobs/8469737?t=gh_src=&amp;gh_jid=8469737" target="_blank" rel="noopener noreferrer" data-company="Robinhood" data-title="Trading Specialist" data-dept="Other">Apply on Robinhood →</a>
     <div class="jdesc"><p>Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading. About the team + role We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. We're looking for an exceptional Trading Specialist to help shape the future of our core platforms, products, and customer experiences. FinTech is one of the most complex and rapidly evolving spaces in technology, and the challenges we're tackling require deep innovation, critical thinking, and scale that don't always have strong precedents. You'll take on a highly influential role shaping vision and execution across key strategic initiatives. You'll partner with cross-functional leaders, contribute to high-impact decisions, guide complex projects from concept to completion, and mentor others on the team. This is a role for someone who leverages modern tools and cutting-edge methodologies as a core part of how they solve problems, and raises the bar for everyone around them.</p>
 <p>This role is based in our New York, NY, with in-person attendance expected at least three days per week. At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.</p>
@@ -242,14 +254,27 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
 <p>Application Limit: Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once. Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the Privacy Policy for your country of application.</p>
 </div>
     <a class="japply" href="https://boards.greenhouse.io/robinhood/jobs/8469737?t=gh_src=&amp;gh_jid=8469737" target="_blank" rel="noopener noreferrer" data-company="Robinhood" data-title="Trading Specialist" data-dept="Other">Apply on Robinhood →</a>
+    <div class="jnews"><b>Who is hiring, who is closing, who just got a licence</b><form class="nbform" action="https://neobankbeat.substack.com/subscribe" method="get" target="_blank" rel="noopener"><input type="email" name="email" required placeholder="you@example.com" aria-label="Email address"><button type="submit">subscribe →</button></form><p>One email a week about neobanks. Free, via Substack, unsubscribe anytime.</p></div>
+    <p class="jhire">Work at Robinhood? <a href="/partner/#hiring">Feature your roles →</a> <span>Pin them to the top of this board, clearly labelled as sponsored.</span></p>
   </article>
   <h2 style="max-width:760px;margin:38px 0 14px">more open roles at Robinhood</h2>
   <div class="joblist" style="max-width:960px">
-<a class="job" href="/jobs/j/robinhood-8379150/">
+<a class="job" href="/jobs/j/robinhood-8521259/">
   <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/robinhood-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=robinhood.com&amp;sz=64'">
-  <span class="t">Benefits Partner</span>
+  <span class="t">Insider Threat Investigator</span>
   <span class="co">Robinhood</span>
-  <span class="loc">Chicago, IL; Menlo Park, CA; New York, NY</span>
+  <span class="loc">US, Remote</span>
+  
+  
+  <span class="jtag">Other</span>
+  <span class="jdate">1d ago</span>
+  <span class="apply">check more →</span>
+</a>
+<a class="job" href="/jobs/j/robinhood-8374447/">
+  <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/robinhood-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=robinhood.com&amp;sz=64'">
+  <span class="t">Staff MarTech Manager</span>
+  <span class="co">Robinhood</span>
+  <span class="loc">Menlo Park, CA; New York, NY</span>
   
   
   <span class="jtag">Other</span>
@@ -264,7 +289,7 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
   
   
   <span class="jtag">Other</span>
-  <span class="jdate">3d ago</span>
+  <span class="jdate">9d ago</span>
   <span class="apply">check more →</span>
 </a>
 <a class="job" href="/jobs/j/robinhood-8458051/">
@@ -275,7 +300,7 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
   
   
   <span class="jtag">Other</span>
-  <span class="jdate">3d ago</span>
+  <span class="jdate">9d ago</span>
   <span class="apply">check more →</span>
 </a>
 <a class="job" href="/jobs/j/robinhood-8506828/">
@@ -286,24 +311,35 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
   
   
   <span class="jtag">Other</span>
-  <span class="jdate">3d ago</span>
-  <span class="apply">check more →</span>
-</a>
-<a class="job" href="/jobs/j/robinhood-8382041/">
-  <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/robinhood-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=robinhood.com&amp;sz=64'">
-  <span class="t">Senior Trump Accounts Representative, Social</span>
-  <span class="co">Robinhood</span>
-  <span class="loc">Denver, CO; Westlake, TX</span>
-  
-  
-  <span class="jtag">Other</span>
-  <span class="jdate">3d ago</span>
+  <span class="jdate">9d ago</span>
   <span class="apply">check more →</span>
 </a>
   </div>
-  <p class="meta" style="max-width:760px;margin:14px 0 0"><a href="/jobs/at/robinhood/">All 217 open roles at Robinhood →</a></p>
+  <p class="meta" style="max-width:760px;margin:14px 0 0"><a href="/jobs/at/robinhood/">All 199 open roles at Robinhood →</a></p>
   <h2 style="max-width:760px;margin:38px 0 14px">similar roles at other neobanks</h2>
   <div class="joblist" style="max-width:960px">
+<a class="job" href="/jobs/j/bybit-5048396101/">
+  <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/bybit-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=bybit.com&amp;sz=64'">
+  <span class="t">Product Expert, User Notification Control</span>
+  <span class="co">Bybit</span>
+  <span class="loc">Abu Dhabi, UAE; Kuala Lumpur, Malaysia</span>
+  
+  
+  <span class="jtag">Other</span>
+  <span class="jdate">1d ago</span>
+  <span class="apply">check more →</span>
+</a>
+<a class="job" href="/jobs/j/sofi-8238155003/">
+  <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/sofi-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=sofi.com&amp;sz=64'">
+  <span class="t">Recruiting Coordinator (Contract)</span>
+  <span class="co">SoFi</span>
+  <span class="loc">CA - San Francisco; WA - Seattle; NY - New York City</span>
+  
+  
+  <span class="jtag">Other</span>
+  <span class="jdate">1d ago</span>
+  <span class="apply">check more →</span>
+</a>
 <a class="job" href="/jobs/j/brex-8998896002/">
   <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/brex-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=brex.com&amp;sz=64'">
   <span class="t">Travel VIP Specialist</span>
@@ -312,7 +348,7 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
   <span class="sal">$64–80K</span>
   
   <span class="jtag">Other</span>
-  <span class="jdate">3d ago</span>
+  <span class="jdate">9d ago</span>
   <span class="apply">check more →</span>
 </a>
 <a class="job" href="/jobs/j/eq-bank-13783cc0-7311-42c8-b332-b06a86d817fa/">
@@ -323,18 +359,7 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
   
   
   <span class="jtag">Other</span>
-  <span class="jdate">4d ago</span>
-  <span class="apply">check more →</span>
-</a>
-<a class="job" href="/jobs/j/sofi-8241700003/">
-  <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/sofi-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=sofi.com&amp;sz=64'">
-  <span class="t">Senior Manager, SOX BP Testing PMO</span>
-  <span class="co">SoFi</span>
-  <span class="loc">United States</span>
-  
-  
-  <span class="jtag">Other</span>
-  <span class="jdate">4d ago</span>
+  <span class="jdate">10d ago</span>
   <span class="apply">check more →</span>
 </a>
 <a class="job" href="/jobs/j/banco-inter-4697715005/">
@@ -345,24 +370,13 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
   
   
   <span class="jtag">Other</span>
-  <span class="jdate">9d ago</span>
-  <span class="apply">check more →</span>
-</a>
-<a class="job" href="/jobs/j/chime-8904561002/">
-  <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/chime-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=chime.com&amp;sz=64'">
-  <span class="t">Associate, Assurance &amp; Testing</span>
-  <span class="co">Chime</span>
-  <span class="loc">Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA</span>
-  
-  
-  <span class="jtag">Other</span>
-  <span class="jdate">9d ago</span>
+  <span class="jdate">15d ago</span>
   <span class="apply">check more →</span>
 </a>
   </div>
   <p class="meta" style="max-width:760px"><a href="/jobs/other/">All other roles →</a></p>
   <article style="max-width:760px">
-    <p class="jfoot">Listing synced from Robinhood's official careers API · refreshed 2026-12-26 · <a href="/jobs/at/robinhood/">all Robinhood jobs</a> · <a href="/n/robinhood/">Robinhood profile</a> · <a href="/jobs/">more neobank jobs</a>. neobankbeat is independent — we earn nothing from applications.</p>
+    <p class="jfoot">Listing synced from Robinhood's official careers API · refreshed 2027-01-01 · <a href="/jobs/at/robinhood/">all Robinhood jobs</a> · <a href="/n/robinhood/">Robinhood profile</a> · <a href="/jobs/">more neobank jobs</a>. neobankbeat is independent — we earn nothing from applications.</p>
   </article>
 </main>
 <script>
@@ -385,11 +399,13 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
   <div class="fmeta"><span>© neobankbeat · MIT</span><span class="langbar">🌐 <a href="/" onclick="window.nbevt&&nbevt('lang_switch',{to:'en'})">EN</a> · <a href="/de/" onclick="window.nbevt&&nbevt('lang_switch',{to:'de'})">DE</a> · <a href="/it/" onclick="window.nbevt&&nbevt('lang_switch',{to:'it'})">IT</a> · <a href="/fr/" onclick="window.nbevt&&nbevt('lang_switch',{to:'fr'})">FR</a> · <a href="/es/" onclick="window.nbevt&&nbevt('lang_switch',{to:'es'})">ES</a> · <a href="/pt/" onclick="window.nbevt&&nbevt('lang_switch',{to:'pt'})">PT</a></span></div>
 <script>document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('.ndclose');if(c){c.closest('details').removeAttribute('open');return}document.querySelectorAll('.navdrawer[open],.langmenu[open]').forEach(function(d){if(!d.contains(e.target)||e.target===d)d.removeAttribute('open')})});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.navdrawer[open],.langmenu[open]').forEach(function(d){d.removeAttribute('open')})})</script></div></footer>
 <script>(function(){var b=document.getElementById('bwtoggle');if(!b)return;function set(on){document.body.classList.toggle('bw',on);b.setAttribute('aria-pressed',String(on));b.textContent=on?'◑ color':'◐ black & white';try{localStorage.setItem('nbbw',on?'1':'0')}catch(e){}}try{if(localStorage.getItem('nbbw')==='1')set(true)}catch(e){}b.addEventListener('click',function(){set(!document.body.classList.contains('bw'))})})();
-/* job_apply: list clicks + detail-page apply button */
+/* job_open: a role opened from a list. job_apply: the apply button, which
+   leaves for the employer. Until January 2027 both were sent as job_apply. */
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.job,a.japply');if(!a)return;
 var co=(a.querySelector('.co')||{}).textContent||a.dataset.company||'';
 var ti=((a.querySelector('.t')||{}).textContent||a.dataset.title||'').slice(0,120);
 var dept=(a.querySelector('.jtag')||{}).textContent||a.dataset.dept||'';
-nbevt('job_apply',{company:co,title:ti,dept:dept,external:!!a.classList.contains('japply')})});</script>
+nbevt(a.classList.contains('japply')?'job_apply':'job_open',{company:co,title:ti,dept:dept})});</script>
+<script>document.addEventListener('submit',function(e){if(e.target.classList&&e.target.classList.contains('nbform'))try{window.nbevt&&nbevt('subscribe',{page:location.pathname,from:'jobs'})}catch(_){}},true);</script>
 </body>
 </html>

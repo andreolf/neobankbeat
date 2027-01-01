@@ -21,6 +21,7 @@
  * data/traffic/ is in .gitignore: the repository and the site are public, and
  * search queries and visit counts are the owner's to publish or not.
  *
+ *   node tests/traffic.mjs --clicks        what people click, and the signup funnels
  *   node tests/traffic.mjs --login         one-time browser consent
  *
  * ── one-time setup ────────────────────────────────────────────────────────
@@ -71,6 +72,7 @@ const ONLY_GA = has('--ga');
 const ONLY_GSC = has('--gsc');
 const WEEKLY = has('--weekly');
 const HISTORY = has('--history');
+const CLICKS = has('--clicks');
 const WEEK_DIR = path.join(ROOT, 'data', 'traffic', 'weeks');
 /* Analytics went live on Sunday 5 July 2026; the first whole week starts here. */
 const FIRST_WEEK = '2026-07-06';
@@ -460,6 +462,91 @@ async function weekly() {
     made++;
   }
   if (!made) console.error('every finished week is already saved');
+}
+
+/* ── clicks and funnels ──────────────────────────────────────────────────
+   Outbound links come from Google Analytics' own "click" event, which carries
+   the address without any custom dimension. The rest is events by name. */
+const ATS = /greenhouse|lever\.co|ashbyhq|smartrecruiters|workable|gupy|workday|teamtailor|recruitee|personio|breezy|bamboohr|icims|jobvite/;
+const linkKind = (u) => {
+  if (/^mailto:/i.test(u)) return ['email', 'email'];
+  let x; try { x = new URL(u); } catch { return ['other', u]; }
+  const h = x.hostname.replace(/^www\./, '');
+  if (ATS.test(h) || /career|\bjobs?\b|vacanc|position/i.test(u)) {
+    const m = u.match(/(?:greenhouse\.io|lever\.co|ashbyhq\.com|smartrecruiters\.com|apply\.workable\.com)\/([\w.-]+)/i);
+    return ['job listings', (m ? m[1] : h.replace(/\.(gupy|teamtailor|recruitee|workable).*$/, '')).toLowerCase()];
+  }
+  if (/substack\.com$/.test(h)) return ['newsletter', h];
+  if (/^(x\.com|twitter\.com|linkedin\.com|t\.me|instagram\.com)$/.test(h)) return ['social', h + x.pathname];
+  if (h === 'github.com') return ['github', h + x.pathname];
+  return ['company and other sites', h];
+};
+async function clicks() {
+  const prop = process.env.GA4_PROPERTY_ID;
+  if (!prop) throw new Error('GA4_PROPERTY_ID is unset (the numeric property id, not the G-XXXX measurement id)');
+  const tok = await token('https://www.googleapis.com/auth/analytics.readonly');
+  const base = `https://analyticsdata.googleapis.com/v1beta/properties/${prop}:runReport`;
+  const dateRanges = [{ startDate: iso(START), endDate: iso(END) }];
+  const metrics = [{ name: 'eventCount' }, { name: 'totalUsers' }];
+  const dimensionFilter = { filter: { fieldName: 'eventName', stringFilter: { value: 'click' } } };
+  const [links, ev, partner] = await Promise.all([
+    api(base, { dateRanges, metrics, dimensionFilter, dimensions: [{ name: 'linkUrl' }, { name: 'pagePath' }], limit: 100000 }, tok),
+    api(base, { dateRanges, metrics, dimensions: [{ name: 'eventName' }], limit: 200 }, tok),
+    api(base, { dateRanges, metrics: [{ name: 'screenPageViews' }, { name: 'totalUsers' }], dimensions: [{ name: 'pagePath' }],
+      dimensionFilter: { filter: { fieldName: 'pagePath', stringFilter: { value: '/partner/' } } } }, tok),
+  ]);
+  /* per sponsor: needs the "sponsor" custom dimension, added 31 December 2026 */
+  let sponsors = [];
+  try {
+    const s = await api(base, { dateRanges, metrics, dimensions: [{ name: 'customEvent:sponsor' }, { name: 'eventName' }],
+      dimensionFilter: { filter: { fieldName: 'eventName', inListFilter: { values: ['sponsor_view', 'sponsor_click'] } } }, limit: 200 }, tok);
+    const by = {};
+    for (const r of s.rows || []) {
+      const [who, e] = r.dimensionValues.map((d) => d.value);
+      (by[who] ||= { key: who, views: 0, clicks: 0 })[e === 'sponsor_view' ? 'views' : 'clicks'] = +r.metricValues[0].value;
+    }
+    sponsors = Object.values(by).sort((a, b) => b.clicks - a.clicks);
+  } catch (e) { console.error(`sponsor breakdown unavailable: ${e.message}`); }
+  const kinds = {}, names = {}, from = {};
+  let total = 0;
+  for (const r of links.rows || []) {
+    const [u, p] = r.dimensionValues.map((d) => d.value), n = +r.metricValues[0].value;
+    const [k, name] = linkKind(u);
+    total += n;
+    kinds[k] = (kinds[k] || 0) + n;
+    from[sectionOf(p)] = (from[sectionOf(p)] || 0) + n;
+    (names[k] ||= {})[name] = (names[k][name] || 0) + n;
+  }
+  const top = (o, n = 10) => Object.entries(o || {}).sort((a, b) => b[1] - a[1]).slice(0, n).map(([key, v]) => ({ key, n: v }));
+  const E = Object.fromEntries((ev.rows || []).map((r) => [r.dimensionValues[0].value, { n: +r.metricValues[0].value, users: +r.metricValues[1].value }]));
+  E['/partner/ viewed'] = { n: +(partner.rows?.[0]?.metricValues[0].value || 0), users: +(partner.rows?.[0]?.metricValues[1].value || 0) };
+  const steps = (...k) => k.map((key) => ({ key, ...(E[key] || { n: 0, users: 0 }) }));
+  return {
+    total, sponsors, kinds: top(kinds), from: top(from), employers: top(names['job listings'], 15), sites: top(names['company and other sites'], 15),
+    funnels: {
+      visits: steps('session_start', 'real_visit'),
+      jobs: steps('job_open', 'job_apply'),
+      newsletter: steps('signup_view', 'subscribe', 'report_subscribe'),
+      partners: steps('partner_click', '/partner/ viewed', 'partner_start', 'partner_submit', 'partner_sent', 'partner_email_click'),
+      sponsors: steps('sponsor_view', 'sponsor_click'),
+    },
+  };
+}
+
+if (CLICKS) {
+  let c;
+  try { c = await clicks(); } catch (e) { console.error(`\n✗ ${e.message}`); process.exit(1); }
+  if (JSON_OUT) { console.log(JSON.stringify({ window: `${iso(START)} → ${iso(END)}`, ...c }, null, 2)); process.exit(0); }
+  console.log(`neobankbeat clicks · ${iso(START)} → ${iso(END)} (${DAYS} days) · ${num(c.total)} links out`);
+  const line = (r, m) => `${String(num(r.n)).padStart(7)}  ${bar(r.n, m, 16)} ${r.key}`;
+  table('where they went', c.kinds, line);
+  table('which pages sent them', c.from, line);
+  table('employers', c.employers, line);
+  table('companies and other sites', c.sites, line);
+  for (const [k, s] of Object.entries(c.funnels)) table(`funnel: ${k} (times · people)`, s, (r) => `${String(num(r.n)).padStart(7)} · ${String(num(r.users)).padStart(5)}  ${r.key}`);
+  if (c.sponsors.length) table('each sponsor (views · clicks)', c.sponsors, (r) => `${String(num(r.views)).padStart(7)} · ${String(num(r.clicks)).padStart(5)}  ${r.key}`);
+  console.log('\n(events added in January 2027 read 0 before then; job_apply also counted opened roles until then)');
+  process.exit(0);
 }
 
 if (HISTORY) { printHistory(); process.exit(0); }

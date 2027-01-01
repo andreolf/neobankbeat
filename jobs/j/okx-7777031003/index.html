@@ -106,6 +106,17 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
 .jalert button{background:var(--acc);border:0;border-radius:9px;color:#0A0A10;font-family:'Noto Sans Mono',monospace;font-size:12.5px;font-weight:700;padding:10px 16px;cursor:pointer}
 .jalert button:disabled{opacity:.55;cursor:default}
 .jalert-note{font-size:12px;color:var(--muted);margin:9px 0 0;line-height:1.5}
+.jnews{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:18px 0;max-width:560px}
+.jhire{font-size:13px;color:var(--text);margin:14px 0 18px;max-width:560px;line-height:1.55}
+.jhire a{color:var(--acc);font-weight:600;text-decoration:none;white-space:nowrap}
+.jhire a:hover{text-decoration:underline}
+.jhire span{color:var(--muted)}
+.jnews b{display:block;font-size:14.5px;color:var(--text)}
+.jnews .nbform{display:flex;flex-direction:row;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+.jnews .nbform input{flex:1 1 200px;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:9px;color:var(--text);font-family:'Noto Sans Mono',monospace;font-size:13px;padding:10px 12px}
+.jnews .nbform input:focus{outline:none;border-color:var(--acc)}
+.jnews .nbform button{background:var(--acc);border:0;border-radius:9px;color:#0A0A10;font-family:'Noto Sans Mono',monospace;font-size:12.5px;font-weight:700;padding:10px 16px;cursor:pointer}
+.jnews p{font-size:12px;color:var(--muted);margin:9px 0 0;line-height:1.5}
 .jfoot{font-size:12px;color:var(--dim);margin-top:22px;max-width:760px;line-height:1.6}
 .jmore{text-align:center;margin:16px 0}
 .jmore button{font-family:'Noto Sans Mono',monospace;font-size:13px;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px 22px;cursor:pointer}
@@ -138,6 +149,7 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
 </style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};window.nbevt=function(n,d){try{va('event',{name:n,data:d||{}})}catch(_){}try{gtag('event',n,d||{})}catch(_){}}</script>
 <script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/track.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-E3KE01L5DL"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());(function(){var s=screen.width+"x"+screen.height,go=function(){gtag("config","G-E3KE01L5DL")};if(navigator.webdriver||/^(800x600|1280x1200|1366x1366|1280x1600|1024x1024)$/.test(s))return;if(s=="1920x1080"&&/Linux/.test(navigator.platform)&&!/Android/.test(navigator.userAgent)&&!document.referrer){var e=["pointermove","keydown","wheel","touchstart"],h=function(){e.forEach(function(n){removeEventListener(n,h,true)});go()};e.forEach(function(n){addEventListener(n,h,true)});return}go()})()</script>
 <script type="application/ld+json">
@@ -209,7 +221,7 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
   <article style="max-width:760px">
     <div class="eyebrow"><a href="/jobs/engineering/" style="color:inherit;text-decoration:none">engineering</a> · <a href="/jobs/at/okx/" style="color:inherit;text-decoration:none">OKX</a></div>
     <h1 class="jhead">Senior Staff Software Engineer, Mobile Infrastructure</h1>
-    <p class="jmeta"><span>Singapore, Singapore</span><span>Engineering</span><span>On-site</span><span>posted 16d ago</span></p>
+    <p class="jmeta"><span>Singapore, Singapore</span><span>Engineering</span><span>On-site</span><span>posted 22d ago</span></p>
     <a class="japply" href="https://job-boards.greenhouse.io/okx/jobs/7777031003" target="_blank" rel="noopener noreferrer" data-company="OKX" data-title="Senior Staff Software Engineer, Mobile Infrastructure" data-dept="Engineering">Apply on OKX →</a>
     <div class="jdesc"><p>OKX will be prioritising applicants who have a current right to work in Singapore, and do not require OKX's sponsorship of a visa. Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.</p>
 <p>Across our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things Done. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every OK-er. OKX is part of OKG, a group that brings the value of Blockchain to users around the world, through our leading products OKX, OKX Wallet, OKLink and more. About The Opportunity We are looking for a Senior Staff Mobile Engineer to join our Mobile Infrastructure team, the foundational engineering group that powers the OKX app for millions of daily active users. This is not a feature delivery role. You will work at the platform layer, building the tools, frameworks, and systems that enable product engineering teams to move faster, ship higher quality code, and scale reliably.</p>
@@ -257,77 +269,101 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
 <p>All official OKX vacancies are published on this website. While roles may appear on selected third-party platforms from time to time, information on other sites may be inaccurate or outdated. If in doubt, please apply directly through our official careers website. Information collected and processed as part of the recruitment process of any job application you choose to submit is subject to OKX's Candidate Privacy Notice.</p>
 </div>
     <a class="japply" href="https://job-boards.greenhouse.io/okx/jobs/7777031003" target="_blank" rel="noopener noreferrer" data-company="OKX" data-title="Senior Staff Software Engineer, Mobile Infrastructure" data-dept="Engineering">Apply on OKX →</a>
+    <div class="jnews"><b>Who is hiring, who is closing, who just got a licence</b><form class="nbform" action="https://neobankbeat.substack.com/subscribe" method="get" target="_blank" rel="noopener"><input type="email" name="email" required placeholder="you@example.com" aria-label="Email address"><button type="submit">subscribe →</button></form><p>One email a week about neobanks. Free, via Substack, unsubscribe anytime.</p></div>
+    <p class="jhire">Work at OKX? <a href="/partner/#hiring">Feature your roles →</a> <span>Pin them to the top of this board, clearly labelled as sponsored.</span></p>
   </article>
   <h2 style="max-width:760px;margin:38px 0 14px">more open roles at OKX</h2>
   <div class="joblist" style="max-width:960px">
-<a class="job" href="/jobs/j/okx-8225270003/">
+<a class="job" href="/jobs/j/okx-6543531003/">
   <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/okx-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=okx.com&amp;sz=64'">
-  <span class="t">Senior / Staff Engineer, Frontend Liquidity Platform</span>
+  <span class="t">Senior/Staff Engineer - Trading Exchange Middle Platform</span>
   <span class="co">OKX</span>
-  <span class="loc">Hong Kong, Hong Kong SAR</span>
+  <span class="loc">Singapore, Singapore</span>
   
   
   <span class="jtag">Engineering</span>
   <span class="jdate">2d ago</span>
   <span class="apply">check more →</span>
 </a>
-<a class="job" href="/jobs/j/okx-8010225003/">
+<a class="job" href="/jobs/j/okx-7786381003/">
   <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/okx-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=okx.com&amp;sz=64'">
-  <span class="t">Technology and Security Risk Director</span>
+  <span class="t">Senior/Staff Software Engineer, Mobile Trading</span>
   <span class="co">OKX</span>
-  <span class="loc">Singapore, Singapore</span>
+  <span class="loc">San Jose, California, United States</span>
   
   
   <span class="jtag">Engineering</span>
   <span class="jdate">3d ago</span>
   <span class="apply">check more →</span>
 </a>
-<a class="job" href="/jobs/j/okx-8010243003/">
+<a class="job" href="/jobs/j/okx-8187582003/">
   <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/okx-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=okx.com&amp;sz=64'">
-  <span class="t">Technology and Security Risk Director</span>
+  <span class="t">Sr Machine Learning Engineer, Data Infrastructure</span>
   <span class="co">OKX</span>
-  <span class="loc">Hong Kong, Hong Kong SAR</span>
-  
+  <span class="loc">San Jose, California, United States</span>
+  <span class="sal">$179–268K</span>
   
   <span class="jtag">Engineering</span>
   <span class="jdate">3d ago</span>
   <span class="apply">check more →</span>
 </a>
-<a class="job" href="/jobs/j/okx-7673170003/">
+<a class="job" href="/jobs/j/okx-8042376003/">
   <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/okx-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=okx.com&amp;sz=64'">
-  <span class="t">VP/ Senior Engineering Director, Trading Services</span>
+  <span class="t">Staff Engineer, Cloud Infrastructure</span>
   <span class="co">OKX</span>
-  <span class="loc">Hong Kong, Hong Kong SAR; Singapore, Singapore</span>
-  
+  <span class="loc">San Jose, California, United States</span>
+  <span class="sal">$215–322K</span>
   
   <span class="jtag">Engineering</span>
   <span class="jdate">3d ago</span>
   <span class="apply">check more →</span>
 </a>
-<a class="job" href="/jobs/j/okx-8014194003/">
+<a class="job" href="/jobs/j/okx-8209786003/">
   <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/okx-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=okx.com&amp;sz=64'">
-  <span class="t">Rust Developer, Exchange OS Trading Engine</span>
+  <span class="t">Staff Engineer, Payment</span>
   <span class="co">OKX</span>
-  <span class="loc">Hong Kong, Hong Kong SAR; Singapore, Singapore</span>
+  <span class="loc">San Jose, California, United States</span>
+  <span class="sal">$268–313K</span>
+  
+  <span class="jtag">Engineering</span>
+  <span class="jdate">3d ago</span>
+  <span class="apply">check more →</span>
+</a>
+  </div>
+  <p class="meta" style="max-width:760px;margin:14px 0 0"><a href="/jobs/at/okx/">All 421 open roles at OKX →</a></p>
+  <h2 style="max-width:760px;margin:38px 0 14px">similar roles at other neobanks</h2>
+  <div class="joblist" style="max-width:960px">
+<a class="job" href="/jobs/j/crypto-com-80ffdf38-b4ab-4130-a2cf-be643c99b220/">
+  <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/crypto-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=crypto.com&amp;sz=64'">
+  <span class="t">Security IT Support Engineer</span>
+  <span class="co">Crypto.com</span>
+  <span class="loc">Hong Kong</span>
+  
+  
+  <span class="jtag">Engineering</span>
+  <span class="jdate">2d ago</span>
+  <span class="apply">check more →</span>
+</a>
+<a class="job" href="/jobs/j/wise-744000169354379/">
+  <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/wise-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=wise.com&amp;sz=64'">
+  <span class="t">Engineering Manager - APAC KYC and Onboarding</span>
+  <span class="co">Wise</span>
+  <span class="loc">Hyderabad, IN</span>
+  
+  
+  <span class="jtag">Engineering</span>
+  <span class="jdate">2d ago</span>
+  <span class="apply">check more →</span>
+</a>
+<a class="job" href="/jobs/j/bybit-5078872101/">
+  <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/bybit-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=bybit.com&amp;sz=64'">
+  <span class="t">Blockchain Risk Control Analyst</span>
+  <span class="co">Bybit</span>
+  <span class="loc">Kuala Lumpur, Malaysia</span>
   
   
   <span class="jtag">Engineering</span>
   <span class="jdate">4d ago</span>
-  <span class="apply">check more →</span>
-</a>
-  </div>
-  <p class="meta" style="max-width:760px;margin:14px 0 0"><a href="/jobs/at/okx/">All 423 open roles at OKX →</a></p>
-  <h2 style="max-width:760px;margin:38px 0 14px">similar roles at other neobanks</h2>
-  <div class="joblist" style="max-width:960px">
-<a class="job" href="/jobs/j/bybit-5088792101/">
-  <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/bybit-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=bybit.com&amp;sz=64'">
-  <span class="t">Backend Engineering Intern - Golang/Java</span>
-  <span class="co">Bybit</span>
-  <span class="loc">Hong Kong SAR; Kuala Lumpur, Malaysia</span>
-  
-  
-  <span class="jtag">Engineering</span>
-  <span class="jdate">1d ago</span>
   <span class="apply">check more →</span>
 </a>
 <a class="job" href="/jobs/j/tide-8216874003/">
@@ -338,18 +374,7 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
   
   
   <span class="jtag">Engineering</span>
-  <span class="jdate">2d ago</span>
-  <span class="apply">check more →</span>
-</a>
-<a class="job" href="/jobs/j/crypto-com-0c0a5ea3-b922-41df-918d-87e55603bdc6/">
-  <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/crypto-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=crypto.com&amp;sz=64'">
-  <span class="t">Product Operations Associate</span>
-  <span class="co">Crypto.com</span>
-  <span class="loc">Hong Kong</span>
-  
-  
-  <span class="jtag">Engineering</span>
-  <span class="jdate">3d ago</span>
+  <span class="jdate">8d ago</span>
   <span class="apply">check more →</span>
 </a>
 <a class="job" href="/jobs/j/youtrip-cc73e8db94/">
@@ -360,24 +385,13 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
   
   
   <span class="jtag">Engineering</span>
-  <span class="jdate">3d ago</span>
-  <span class="apply">check more →</span>
-</a>
-<a class="job" href="/jobs/j/wise-744000167810509/">
-  <img class="jlogo" loading="lazy" alt="" src="/logos/jobs/wise-com.png" onerror="this.onerror=null;this.src='https://www.google.com/s2/favicons?domain=wise.com&amp;sz=64'">
-  <span class="t">APAC Regional Technical Compliance Lead</span>
-  <span class="co">Wise</span>
-  <span class="loc">Singapore, SG</span>
-  
-  
-  <span class="jtag">Engineering</span>
-  <span class="jdate">8d ago</span>
+  <span class="jdate">9d ago</span>
   <span class="apply">check more →</span>
 </a>
   </div>
   <p class="meta" style="max-width:760px"><a href="/jobs/engineering/">All engineering roles →</a></p>
   <article style="max-width:760px">
-    <p class="jfoot">Listing synced from OKX's official careers API · refreshed 2026-12-26 · <a href="/jobs/at/okx/">all OKX jobs</a> · <a href="/n/okx-card/">OKX profile</a> · <a href="/jobs/">more neobank jobs</a>. neobankbeat is independent — we earn nothing from applications.</p>
+    <p class="jfoot">Listing synced from OKX's official careers API · refreshed 2027-01-01 · <a href="/jobs/at/okx/">all OKX jobs</a> · <a href="/n/okx-card/">OKX profile</a> · <a href="/jobs/">more neobank jobs</a>. neobankbeat is independent — we earn nothing from applications.</p>
   </article>
 </main>
 <script>
@@ -400,11 +414,13 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
   <div class="fmeta"><span>© neobankbeat · MIT</span><span class="langbar">🌐 <a href="/" onclick="window.nbevt&&nbevt('lang_switch',{to:'en'})">EN</a> · <a href="/de/" onclick="window.nbevt&&nbevt('lang_switch',{to:'de'})">DE</a> · <a href="/it/" onclick="window.nbevt&&nbevt('lang_switch',{to:'it'})">IT</a> · <a href="/fr/" onclick="window.nbevt&&nbevt('lang_switch',{to:'fr'})">FR</a> · <a href="/es/" onclick="window.nbevt&&nbevt('lang_switch',{to:'es'})">ES</a> · <a href="/pt/" onclick="window.nbevt&&nbevt('lang_switch',{to:'pt'})">PT</a></span></div>
 <script>document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('.ndclose');if(c){c.closest('details').removeAttribute('open');return}document.querySelectorAll('.navdrawer[open],.langmenu[open]').forEach(function(d){if(!d.contains(e.target)||e.target===d)d.removeAttribute('open')})});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.navdrawer[open],.langmenu[open]').forEach(function(d){d.removeAttribute('open')})})</script></div></footer>
 <script>(function(){var b=document.getElementById('bwtoggle');if(!b)return;function set(on){document.body.classList.toggle('bw',on);b.setAttribute('aria-pressed',String(on));b.textContent=on?'◑ color':'◐ black & white';try{localStorage.setItem('nbbw',on?'1':'0')}catch(e){}}try{if(localStorage.getItem('nbbw')==='1')set(true)}catch(e){}b.addEventListener('click',function(){set(!document.body.classList.contains('bw'))})})();
-/* job_apply: list clicks + detail-page apply button */
+/* job_open: a role opened from a list. job_apply: the apply button, which
+   leaves for the employer. Until January 2027 both were sent as job_apply. */
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.job,a.japply');if(!a)return;
 var co=(a.querySelector('.co')||{}).textContent||a.dataset.company||'';
 var ti=((a.querySelector('.t')||{}).textContent||a.dataset.title||'').slice(0,120);
 var dept=(a.querySelector('.jtag')||{}).textContent||a.dataset.dept||'';
-nbevt('job_apply',{company:co,title:ti,dept:dept,external:!!a.classList.contains('japply')})});</script>
+nbevt(a.classList.contains('japply')?'job_apply':'job_open',{company:co,title:ti,dept:dept})});</script>
+<script>document.addEventListener('submit',function(e){if(e.target.classList&&e.target.classList.contains('nbform'))try{window.nbevt&&nbevt('subscribe',{page:location.pathname,from:'jobs'})}catch(_){}},true);</script>
 </body>
 </html>

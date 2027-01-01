@@ -1361,6 +1361,59 @@ console.log('— flow 43: a country typed into search points at that country\'s 
   ok(box.hidden&&!d.querySelector('#grid .empty'),'clearing the search clears both');
 }
 
+console.log('— flow 44: clicks and funnel steps are counted, without personal data');
+{
+  const {JSDOM}=require('jsdom'),path=require('path'),root=path.join(__dirname,'..');
+  const src=fs.readFileSync(path.join(root,'track.js'),'utf8');
+  const sent=[];let io;
+  const t=new JSDOM(`<header><a id="m" href="/partner/">partner</a></header><a id="o" href="/jobs/">jobs</a>
+    <div data-sponsor="Acme"><a id="s" href="https://acme.test/">Acme</a></div>
+    <form class="nbform"><input type="email" value="someone@example.com"></form>
+    <form id="pform"><input id="pe"><input id="pc"></form><footer><a id="e" href="mailto:neobanks@swissintech.com">mail</a></footer>`,
+    {runScripts:'outside-only',url:'https://www.neobankbeat.com/x/'});
+  const tw=t.window,td=tw.document;
+  tw.gtag=(k,n,p)=>sent.push([n,p]);
+  tw.IntersectionObserver=function(cb){io=this;this.n=[];this.observe=x=>this.n.push(x);this.unobserve=()=>{};this.fire=()=>cb(this.n.map(x=>({isIntersecting:true,target:x})))};
+  let clock=1e6;tw.Date.now=()=>clock;
+  tw.eval(src);tw.eval(src);
+  const names=()=>sent.map(x=>x[0]).join(',');
+  const click=id=>td.getElementById(id).dispatchEvent(new tw.MouseEvent('click',{bubbles:true,cancelable:true}));
+  click('o');ok(sent.length===0,'an ordinary internal link sends nothing');
+  click('m');ok(names()==='partner_click'&&sent[0][1].place==='menu','a partner link is counted once, with its place');
+  click('e');ok(sent[1]&&sent[1][0]==='partner_email_click','the partner email address is counted on its own');
+  click('s');ok(sent[2]&&sent[2][0]==='sponsor_click'&&sent[2][1].sponsor==='Acme','a sponsor click names the sponsor');
+  sent.length=0;
+  for(const i of ['pe','pc'])td.getElementById(i).dispatchEvent(new tw.FocusEvent('focusin',{bubbles:true}));
+  ok(names()==='partner_start','starting the partner form is counted once');
+  sent.length=0;io.fire();
+  ok(names().split(',').sort().join()==='signup_view,sponsor_view','a signup form and a sponsor coming on screen are counted');
+  sent.length=0;
+  tw.dispatchEvent(new tw.Event('pointermove'));ok(sent.length===0,'moving the mouse at once is not yet a real visit');
+  clock+=11000;tw.dispatchEvent(new tw.Event('pointermove'));tw.dispatchEvent(new tw.Event('pointermove'));
+  ok(names()==='real_visit','a person still there after ten seconds is one real visit');
+  ok(!/value|\.email/.test(src.replace(/\/\*[\s\S]*?\*\//g,'')),'the script never reads what is typed');
+  const bare=['index.html','partner/index.html','n/revolut/index.html','report/index.html','changelog/index.html','vs/index.html'].filter(f=>!fs.readFileSync(path.join(root,f),'utf8').includes('src="/track.js"'));
+  ok(bare.length===0,'every section loads it'+(bare.length?' (missing: '+bare.join(', ')+')':''));
+}
+
+console.log('— flow 45: sponsored roles show only when they should');
+{
+  const {activePins,pinGroups}=await import('./pinned.mjs');
+  const jobs=[{id:'wise-1',company:'Wise',url:'https://jobs.test/wise/1?x=1'},{id:'wise-2',company:'Wise',url:'https://jobs.test/wise/2'},{id:'ramp-1',company:'Ramp',url:'https://jobs.test/ramp/1'}];
+  const p=(role,from='2027-01-10',until='2027-02-09')=>({role,from,until});
+  const ids=(pins,day)=>activePins(pins,jobs,day).rows.map(r=>r.job.id).join();
+  const one=[p('https://www.neobankbeat.com/jobs/j/wise-1/')];
+  ok(ids(one,'2027-01-09')===''&&ids(one,'2027-01-10')==='wise-1','a role starts on its first day');
+  ok(ids(one,'2027-02-09')==='wise-1'&&ids(one,'2027-02-10')==='','and is gone after its last');
+  ok(ids([p('https://jobs.test/ramp/1')],'2027-01-20')==='ramp-1','the employer posting address works too');
+  const bad=activePins([p('https://www.neobankbeat.com/jobs/j/gone-9/'),p('https://jobs.test/ramp/1','2027-03-01','2027-01-01'),{role:'x'},...one],jobs,'2027-01-20');
+  ok(bad.rows.length===1&&bad.problems.length===3,'closed, mistyped or undated roles are reported and skipped');
+  const g=pinGroups(activePins([...one,p('https://jobs.test/ramp/1'),p('https://jobs.test/wise/2')],jobs,'2027-01-20').rows);
+  ok(g.length===2&&g[0].jobs.length===2,'roles from one employer are one group, counted as one view');
+  const real=JSON.parse(fs.readFileSync(require('path').join(__dirname,'pinned-roles.json'),'utf8')).pins;
+  ok(Array.isArray(real)&&real.every(x=>x.role&&/^\d{4}-\d{2}-\d{2}$/.test(x.from)&&/^\d{4}-\d{2}-\d{2}$/.test(x.until)&&x.from<=x.until),'every entry in the list is complete');
+}
+
 console.log(passes+' passed, '+fails.length+' failed');
 if(fails.length){console.log('FAILED:',fails.join(' | '));process.exit(1)}
 console.log('ALL FLOWS PASS ✓');
