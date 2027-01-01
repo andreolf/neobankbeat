@@ -5,8 +5,24 @@
   <link>https://www.neobankbeat.com/jobs/product/</link>
   <description>The newest product roles at hiring neobanks, from official career APIs.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 31 Dec 2026 14:12:52 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 00:43:27 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/product/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title><![CDATA[Senior Product Manager (PayAdmin) — Branch]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/branch-8225841003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/branch-8225841003/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Product</category>
+    <description><![CDATA[Branch · Remote, US · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Product Manager (Tax) — Branch]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/branch-8225846003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/branch-8225846003/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Product</category>
+    <description><![CDATA[Branch · Remote, US · remote]]></description>
+  </item>
   <item>
     <title><![CDATA[Product Director, Flex (Borrowing) — Monzo]]></title>
     <link>https://www.neobankbeat.com/jobs/j/monzo-7775842/</link>
@@ -14,6 +30,14 @@
     <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
     <category>Product</category>
     <description><![CDATA[Monzo · London · onsite · visa sponsorship]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Product Manager — SoFi]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/sofi-8008387003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/sofi-8008387003/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Product</category>
+    <description><![CDATA[SoFi · CA - San Francisco; NY - New York City; WA - Seattle · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Payments Product Owner — Bybit]]></title>
@@ -184,22 +208,6 @@
     <description><![CDATA[PayPay · Hybrid · hybrid]]></description>
   </item>
   <item>
-    <title><![CDATA[Senior Product Manager (PayAdmin) — Branch]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/branch-8225841003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/branch-8225841003/</guid>
-    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Product</category>
-    <description><![CDATA[Branch · Remote, US · remote]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Product Manager (Tax) — Branch]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/branch-8225846003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/branch-8225846003/</guid>
-    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Product</category>
-    <description><![CDATA[Branch · Remote, US · remote]]></description>
-  </item>
-  <item>
     <title><![CDATA[Lending Product Manager — Chime]]></title>
     <link>https://www.neobankbeat.com/jobs/j/chime-8996193002/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/chime-8996193002/</guid>
@@ -225,19 +233,19 @@
   </item>
   <item>
     <title><![CDATA[(Senior) Product Manager, Wallet as a Service (WaaS) - Enterprise Wallet — OKX]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/okx-8239897003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-8239897003/</guid>
-    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Product</category>
-    <description><![CDATA[OKX · Singapore, Singapore · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[(Senior) Product Manager, Wallet as a Service (WaaS) - Enterprise Wallet — OKX]]></title>
     <link>https://www.neobankbeat.com/jobs/j/okx-8239882003/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-8239882003/</guid>
     <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
     <category>Product</category>
     <description><![CDATA[OKX · Hong Kong, Hong Kong SAR · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[(Senior) Product Manager, Wallet as a Service (WaaS) - Enterprise Wallet — OKX]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/okx-8239897003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-8239897003/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Product</category>
+    <description><![CDATA[OKX · Singapore, Singapore · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Principal Product Manager — SoFi]]></title>
@@ -417,19 +425,19 @@
   </item>
   <item>
     <title><![CDATA[Senior/Principal Product Manager, DEX Trading — OKX]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/okx-7671615003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-7671615003/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Product</category>
-    <description><![CDATA[OKX · Hong Kong, Hong Kong SAR · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior/Principal Product Manager, DEX Trading — OKX]]></title>
     <link>https://www.neobankbeat.com/jobs/j/okx-7671614003/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-7671614003/</guid>
     <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
     <category>Product</category>
     <description><![CDATA[OKX · Singapore, Singapore · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior/Principal Product Manager, DEX Trading — OKX]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/okx-7671615003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-7671615003/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Product</category>
+    <description><![CDATA[OKX · Hong Kong, Hong Kong SAR · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Senior Product Manager, Asset (Fund Movement, Deposit & Withdrawal) — OKX]]></title>
@@ -457,19 +465,19 @@
   </item>
   <item>
     <title><![CDATA[Product Manager / Director, Trading Products — OKX]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/okx-7712845003/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-7712845003/</guid>
-    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Product</category>
-    <description><![CDATA[OKX · Hong Kong, Hong Kong SAR · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Product Manager / Director, Trading Products — OKX]]></title>
     <link>https://www.neobankbeat.com/jobs/j/okx-7712844003/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-7712844003/</guid>
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
     <category>Product</category>
     <description><![CDATA[OKX · Singapore, Singapore · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Product Manager / Director, Trading Products — OKX]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/okx-7712845003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/okx-7712845003/</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Product</category>
+    <description><![CDATA[OKX · Hong Kong, Hong Kong SAR · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Brokerage Risk, Senior Program Manager — Robinhood]]></title>
@@ -478,14 +486,6 @@
     <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
     <category>Product</category>
     <description><![CDATA[Robinhood · Chicago, IL; Denver, CO; Lake Mary, FL; New York, NY · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Product Manager, Capital Markets — Robinhood]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/robinhood-8204521/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/robinhood-8204521/</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Product</category>
-    <description><![CDATA[Robinhood · Menlo Park, CA; New York, NY · onsite]]></description>
   </item>
 </channel>
 </rss>

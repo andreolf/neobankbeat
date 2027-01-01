@@ -5,8 +5,56 @@
   <link>https://www.neobankbeat.com/jobs/</link>
   <description>The newest roles at 62 hiring neobanks, pulled directly from official career APIs. Full board: neobankbeat.com/jobs — raw data: /jobs/data.json.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 31 Dec 2026 14:12:52 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 00:43:27 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title><![CDATA[Android Engineer — Branch]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/branch-8207537003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/branch-8207537003/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Branch · Remote, US · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Paralegal — Branch]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/branch-8227809003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/branch-8227809003/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>People &amp; Legal</category>
+    <description><![CDATA[Branch · Remote, US · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Counsel — Branch]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/branch-8225869003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/branch-8225869003/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>People &amp; Legal</category>
+    <description><![CDATA[Branch · Remote, US · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Product Designer — Branch]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/branch-8230267003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/branch-8230267003/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Design</category>
+    <description><![CDATA[Branch · Remote, US · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Product Manager (PayAdmin) — Branch]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/branch-8225841003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/branch-8225841003/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Product</category>
+    <description><![CDATA[Branch · Remote, US · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Product Manager (Tax) — Branch]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/branch-8225846003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/branch-8225846003/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Product</category>
+    <description><![CDATA[Branch · Remote, US · remote]]></description>
+  </item>
   <item>
     <title><![CDATA[Executive Assistant — Bybit]]></title>
     <link>https://www.neobankbeat.com/jobs/j/bybit-5085155101/</link>
@@ -40,6 +88,14 @@
     <description><![CDATA[Bybit · Istanbul, Turkey · onsite]]></description>
   </item>
   <item>
+    <title><![CDATA[Product Expert, User Notification Control — Bybit]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/bybit-5048396101/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5048396101/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Other</category>
+    <description><![CDATA[Bybit · Abu Dhabi, UAE; Kuala Lumpur, Malaysia · onsite]]></description>
+  </item>
+  <item>
     <title><![CDATA[Senior Office Administration Specialist, Brazil — Bybit]]></title>
     <link>https://www.neobankbeat.com/jobs/j/bybit-5088469101/</link>
     <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/bybit-5088469101/</guid>
@@ -62,6 +118,38 @@
     <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Software Engineer, Native Mobile - International — Coinbase]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/coinbase-8349028/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/coinbase-8349028/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Coinbase · Remote - Singapore · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Engineering Manager, Back Office Operations Engineering — EQ Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/eq-bank-5a110fff-2d09-41e5-9d2e-505c04a2d33f/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/eq-bank-5a110fff-2d09-41e5-9d2e-505c04a2d33f/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[EQ Bank · Toronto · hybrid]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Engineering Manager, Contact Centre Servicing Platform — EQ Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/eq-bank-25563f80-7fad-4486-ad69-a728755742e8/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/eq-bank-25563f80-7fad-4486-ad69-a728755742e8/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[EQ Bank · Toronto · hybrid]]></description>
+  </item>
+  <item>
+    <title><![CDATA[RPA Engineer II (& Power Platform) — EQ Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/eq-bank-4a7ba42b-fd91-4ef0-8824-38e567347a4b/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/eq-bank-4a7ba42b-fd91-4ef0-8824-38e567347a4b/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[EQ Bank · Toronto · hybrid]]></description>
   </item>
   <item>
     <title><![CDATA[Android Engineer — Monzo]]></title>
@@ -398,94 +486,6 @@
     <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
     <category>Other</category>
     <description><![CDATA[Monzo · UK · £60–75K · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Financial Control Analyst, 9 Month Fixed Term Contract — Monzo]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/monzo-8378844/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8378844/</guid>
-    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Other</category>
-    <description><![CDATA[Monzo · London · £56–75K · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Financial Crime Investigator, EU (Spanish Speaking) — Monzo]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/monzo-8485370/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8485370/</guid>
-    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Compliance &amp; Risk</category>
-    <description><![CDATA[Monzo · Remote (UK) · £31–39K · remote]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior FinCrime & Fraud Analyst — Monzo]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/monzo-8498522/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8498522/</guid>
-    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Compliance &amp; Risk</category>
-    <description><![CDATA[Monzo · Dublin · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Machine Learning Manager, Borrowing — Monzo]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/monzo-7996955/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-7996955/</guid>
-    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Data &amp; AI</category>
-    <description><![CDATA[Monzo · UK · £138–176K · onsite · visa sponsorship]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Manager, Supplier Performance — Monzo]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/monzo-8365388/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8365388/</guid>
-    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Other</category>
-    <description><![CDATA[Monzo · UK · £68–87K · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Manager, Supplier Performance, FinCrime, Fraud & Disputes — Monzo]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/monzo-8367351/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8367351/</guid>
-    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Compliance &amp; Risk</category>
-    <description><![CDATA[Monzo · UK · £68–87K · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Operations Manager, Complaints — Monzo]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/monzo-8493840/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8493840/</guid>
-    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Customer Support</category>
-    <description><![CDATA[Monzo · Remote (UK) · £68–87K · remote]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Product Marketing Manager — Monzo]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/monzo-7861991/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-7861991/</guid>
-    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Marketing &amp; Growth</category>
-    <description><![CDATA[Monzo · UK · £70–105K · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Product Marketing Manager, Business Banking — Monzo]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/monzo-8121253/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8121253/</guid>
-    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Marketing &amp; Growth</category>
-    <description><![CDATA[Monzo · UK · £80–105K · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Regulatory Reporting Analyst — Monzo]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/monzo-8385865/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8385865/</guid>
-    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Compliance &amp; Risk</category>
-    <description><![CDATA[Monzo · London · £56–64K · hybrid]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Senior Software Engineer — Monzo]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/monzo-8392754/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/monzo-8392754/</guid>
-    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[Monzo · Barcelona · hybrid]]></description>
   </item>
 </channel>
 </rss>

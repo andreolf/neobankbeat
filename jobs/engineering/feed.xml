@@ -5,8 +5,16 @@
   <link>https://www.neobankbeat.com/jobs/engineering/</link>
   <description>The newest engineering roles at hiring neobanks, from official career APIs.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 31 Dec 2026 14:12:52 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 00:43:27 +0000</lastBuildDate>
   <atom:link href="https://www.neobankbeat.com/jobs/engineering/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title><![CDATA[Android Engineer — Branch]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/branch-8207537003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/branch-8207537003/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Branch · Remote, US · remote]]></description>
+  </item>
   <item>
     <title><![CDATA[Analista de Atendimento Jr | C6 Benefícios — C6 Bank]]></title>
     <link>https://www.neobankbeat.com/jobs/j/c6-bank-4760105005/</link>
@@ -22,6 +30,38 @@
     <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Software Engineer, Native Mobile - International — Coinbase]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/coinbase-8349028/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/coinbase-8349028/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[Coinbase · Remote - Singapore · remote]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Engineering Manager, Back Office Operations Engineering — EQ Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/eq-bank-5a110fff-2d09-41e5-9d2e-505c04a2d33f/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/eq-bank-5a110fff-2d09-41e5-9d2e-505c04a2d33f/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[EQ Bank · Toronto · hybrid]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Engineering Manager, Contact Centre Servicing Platform — EQ Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/eq-bank-25563f80-7fad-4486-ad69-a728755742e8/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/eq-bank-25563f80-7fad-4486-ad69-a728755742e8/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[EQ Bank · Toronto · hybrid]]></description>
+  </item>
+  <item>
+    <title><![CDATA[RPA Engineer II (& Power Platform) — EQ Bank]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/eq-bank-4a7ba42b-fd91-4ef0-8824-38e567347a4b/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/eq-bank-4a7ba42b-fd91-4ef0-8824-38e567347a4b/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[EQ Bank · Toronto · hybrid]]></description>
   </item>
   <item>
     <title><![CDATA[Android Engineer — Monzo]]></title>
@@ -142,6 +182,14 @@
     <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[Robinhood · Menlo Park, CA · onsite]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Senior Staff Engineer, Protect — SoFi]]></title>
+    <link>https://www.neobankbeat.com/jobs/j/sofi-8051251003/</link>
+    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/sofi-8051251003/</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Engineering</category>
+    <description><![CDATA[SoFi · WA - Seattle · onsite]]></description>
   </item>
   <item>
     <title><![CDATA[Lead IT Engineer — Bybit]]></title>
@@ -438,54 +486,6 @@
     <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
     <category>Engineering</category>
     <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Gerente de Negócios Veículos | Americana - São Paulo — C6 Bank]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4676100005/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4676100005/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[C6 Bank · Americana - São Paulo · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Gerente de Negócios Veículos | Araçatuba - São Paulo — C6 Bank]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4736119005/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4736119005/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[C6 Bank · Araçatuba, Sao Paulo, Brazil · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Gerente de Negócios Veículos | Balneário Camboriú - Santa Catarina — C6 Bank]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4694077005/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4694077005/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[C6 Bank · Balneário Camboriú, Santa Catarina, Brazil · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Gerente de Negócios Veículos | Bauru - São Paulo — C6 Bank]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4720609005/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4720609005/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[C6 Bank · São Paulo, Brazil · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Gerente de Negócios Veículos | Belo Horizonte - Minas Gerais — C6 Bank]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4694082005/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4694082005/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[C6 Bank · Belo Horizonte, Minas Gerais, Brazil · onsite]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Gerente de Negócios Veículos | Blumenau - Santa Catarina — C6 Bank]]></title>
-    <link>https://www.neobankbeat.com/jobs/j/c6-bank-4679139005/</link>
-    <guid isPermaLink="true">https://www.neobankbeat.com/jobs/j/c6-bank-4679139005/</guid>
-    <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Engineering</category>
-    <description><![CDATA[C6 Bank · Blumenau, Santa Catarina, Brazil · onsite]]></description>
   </item>
 </channel>
 </rss>
