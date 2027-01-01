@@ -235,37 +235,37 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
       <div class="jmaplabel" id="jmaplabel">click a region to filter</div>
     </div>
     <div class="jsec">department</div>
-    <div class="sidelist"><a class="srow" href="/jobs/engineering/">Engineering<span class="c">1124</span></a>
+    <div class="sidelist"><a class="srow" href="/jobs/engineering/">Engineering<span class="c">1120</span></a>
 <a class="srow" href="/jobs/data/">Data & AI<span class="c">176</span></a>
 <a class="srow" href="/jobs/product/">Product<span class="c">212</span></a>
 <a class="srow" href="/jobs/design/">Design<span class="c">125</span></a>
-<a class="srow" href="/jobs/compliance/">Compliance & Risk<span class="c">300</span></a>
+<a class="srow" href="/jobs/compliance/">Compliance & Risk<span class="c">298</span></a>
 <a class="srow on" href="/jobs/">Onboarding & KYC<span class="c">25</span></a>
 <a class="srow" href="/jobs/support/">Customer Support<span class="c">94</span></a>
-<a class="srow" href="/jobs/sales/">Sales & Partnerships<span class="c">367</span></a>
-<a class="srow" href="/jobs/marketing/">Marketing & Growth<span class="c">184</span></a>
-<a class="srow" href="/jobs/finance/">Finance & Treasury<span class="c">91</span></a>
+<a class="srow" href="/jobs/sales/">Sales & Partnerships<span class="c">366</span></a>
+<a class="srow" href="/jobs/marketing/">Marketing & Growth<span class="c">183</span></a>
+<a class="srow" href="/jobs/finance/">Finance & Treasury<span class="c">88</span></a>
 <a class="srow" href="/jobs/operations/">Operations<span class="c">115</span></a>
-<a class="srow" href="/jobs/people/">People & Legal<span class="c">147</span></a>
-<a class="srow" href="/jobs/other/">Other<span class="c">513</span></a></div>
+<a class="srow" href="/jobs/people/">People & Legal<span class="c">146</span></a>
+<a class="srow" href="/jobs/other/">Other<span class="c">510</span></a></div>
     <div class="jsec">workplace</div>
     <div class="sidelist">
       <button class="srow" data-wp="remote">Remote only<span class="c">546</span></button>
       <button class="srow" data-wp="hybrid">Hybrid<span class="c">1008</span></button>
-      <button class="srow" data-wp="onsite">On-site<span class="c">1919</span></button>
+      <button class="srow" data-wp="onsite">On-site<span class="c">1904</span></button>
       <button class="srow" data-visa="1">Visa sponsorship<span class="c">41</span></button>
       <button class="srow" data-sal="1">Salary disclosed<span class="c">454</span></button>
     </div>
     <div class="jsec">region</div>
     <div class="sidelist"><button class="srow" data-region="remote">Remote<span class="c">827</span></button>
 <button class="srow" data-region="europe">Europe<span class="c">555</span></button>
-<button class="srow" data-region="north-america">North America<span class="c">862</span></button>
+<button class="srow" data-region="north-america">North America<span class="c">852</span></button>
 <button class="srow" data-region="latin-america">Latin America<span class="c">253</span></button>
 <button class="srow" data-region="africa">Africa<span class="c">26</span></button>
 <button class="srow" data-region="mena">MENA<span class="c">66</span></button>
 <button class="srow" data-region="asia">Asia<span class="c">584</span></button>
 <button class="srow" data-region="oceania">Oceania<span class="c">34</span></button>
-<button class="srow" data-region="other">Other<span class="c">266</span></button></div>
+<button class="srow" data-region="other">Other<span class="c">261</span></button></div>
     <button class="jclear" id="jclear">× clear all filters</button>
   </aside>
     <div class="jmain">
@@ -559,7 +559,7 @@ const PRESET='onboarding';
 const STEP=80,list=document.getElementById('jlist'),more=document.getElementById('jmore');
 const deptName={"engineering":"Engineering","data":"Data & AI","product":"Product","design":"Design","compliance":"Compliance & Risk","onboarding":"Onboarding & KYC","support":"Customer Support","sales":"Sales & Partnerships","marketing":"Marketing & Growth","finance":"Finance & Treasury","operations":"Operations","people":"People & Legal"};deptName.other='Other';
 const regName={"remote":"Remote","europe":"Europe","north-america":"North America","latin-america":"Latin America","africa":"Africa","mena":"MENA","asia":"Asia","oceania":"Oceania","other":"Other"};
-const regCount={"remote":827,"europe":555,"mena":66,"north-america":862,"latin-america":253,"other":266,"asia":584,"africa":26,"oceania":34};
+const regCount={"north-america":852,"remote":827,"europe":555,"mena":66,"latin-america":253,"other":261,"asia":584,"africa":26,"oceania":34};
 fetch('/jobs/data.json').then(r=>r.json()).then(d=>{JOBS=d.jobs;LOGOS=d.logos||{};render(true)});
 function match(j){return (!f.dept||j.dept===f.dept)&&(!f.region||j.region===f.region)&&(!f.sal||j.salary)&&(!f.wp||j.wp===f.wp)&&(!f.visa||j.visa)&&(!f.q||(j.title+' '+j.company+' '+j.location).toLowerCase().includes(f.q))}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
