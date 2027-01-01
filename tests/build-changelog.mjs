@@ -56,6 +56,9 @@ const plainOf = subj => (PLAIN.find(([re]) => re.test(subj)) || [])[1] || humani
    whole language). The dataset section below is generated; this list is
    maintained by hand. Newest first; dates are the ship (merge) date. */
 const RELEASES = [
+  { date: '2027-01-02', tag: 'fix', title: 'Subscribing takes one step',
+    body: 'The newsletter boxes used to open Substack, where you had to press Subscribe again. Anyone who stopped there was not signed up. The boxes now hold the real form, so it happens on the page. We also corrected a line that said there is no paid tier: the newsletter is free, and paying to support it is optional.',
+    links: [['/report/', 'get the report']] },
   { date: '2027-01-01', tag: 'fix', title: 'A clearer report page',
     body: 'The newsletter signup and the download now come first, and all six editions are shown with their covers. Until today the page still said "inside the august edition" and the homepage linked to July. That list now updates itself.',
     links: [['/report/#editions', 'all editions']] },
