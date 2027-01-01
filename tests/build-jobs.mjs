@@ -11,6 +11,7 @@ import path from 'node:path';
 import { BLOG_CSS_HREF, FOOTER_HTML, navHtml } from './footer.mjs';
 import { clampDesc, crumbs } from './meta.mjs';
 import { readHomepageJs } from './homepage-js.mjs';
+import { activePins, pinGroups } from './pinned.mjs';
 import { jobMatchCss, jobMatchHtml, jobMatchScript } from './job-match.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -745,6 +746,10 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
 .job .co{font-family:'Noto Sans Mono',monospace;font-size:11px;color:var(--acc);white-space:nowrap;flex:0 0 auto}
 .job .loc{font-family:'Noto Sans Mono',monospace;font-size:11px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:0 1 auto;max-width:200px}
 .job .sal{font-family:'Noto Sans Mono',monospace;font-size:10.5px;font-weight:700;color:var(--w,#BAF24A);border:1px solid color-mix(in srgb,var(--w,#BAF24A) 35%,transparent);border-radius:99px;padding:1px 8px;white-space:nowrap}
+.jpins{margin:0 0 22px}
+.jpins .joblist+.joblist{margin-top:6px}
+.jpins .job{border-color:color-mix(in srgb,var(--acc) 45%,var(--line))}
+.jspon{font-family:'Noto Sans Mono',monospace;font-size:9px;letter-spacing:.8px;text-transform:uppercase;color:var(--acc);border:1px solid color-mix(in srgb,var(--acc) 45%,transparent);border-radius:99px;padding:2px 8px;white-space:nowrap}
 .jtag{font-family:'Noto Sans Mono',monospace;font-size:9px;letter-spacing:.8px;text-transform:uppercase;color:var(--dim);border:1px solid var(--line);border-radius:99px;padding:2px 8px;white-space:nowrap}
 .jdate{font-family:'Noto Sans Mono',monospace;font-size:10.5px;color:var(--dim);white-space:nowrap}
 .job .apply{font-family:'Noto Sans Mono',monospace;font-size:12px;color:var(--acc);white-space:nowrap;margin-left:auto}
@@ -901,6 +906,30 @@ const jobCard = j => `<a class="job" href="${esc(j.path)}">
   <span class="apply">check more →</span>
 </a>`;
 
+/* ── sponsored roles ── a labelled block above the list. The list itself does
+   not change: a pinned role keeps its usual place below. Hidden while someone
+   filters or searches, and after its last day even if a refresh fails. */
+const PINS = activePins(JSON.parse(fs.readFileSync(path.join(import.meta.dirname, 'pinned-roles.json'), 'utf8')).pins, all, TODAY);
+for (const p of PINS.problems) console.warn(`  !! pinned role skipped: ${p}`);
+if (PINS.rows.length) console.log(`pinned roles: ${PINS.rows.length}`);
+const PIN_COPY = {
+  en: { h: 'Featured roles', tag: 'sponsored', note: 'Sponsored placement. The list below is not affected.' },
+  pt: { h: 'Vagas em destaque', tag: 'patrocinada', note: 'Espaço patrocinado. A lista abaixo não muda.' },
+};
+const pinnedBlock = (keep, card = jobCard, lang = 'en') => {
+  const groups = pinGroups(PINS.rows.filter(r => keep(r.job)));
+  if (!groups.length) return '';
+  const w = PIN_COPY[lang];
+  return `<section class="jpins" id="jpins" aria-label="${w.h}">
+  <div class="jbar"><span><b>${w.h}</b></span><span>${w.note} <a href="/partner/#hiring" style="color:var(--acc);text-decoration:none">${HIRE_COPY[lang][2]} →</a></span></div>
+${groups.map(g => `  <div class="joblist" data-sponsor="${esc(g.company)}" data-until="${g.until}">
+${g.jobs.map(j => card(j).replace('<span class="jtag">', `<span class="jspon">${w.tag}</span>\n  <span class="jtag">`)).join('\n')}
+  </div>`).join('\n')}
+</section>
+<script>(function(){var s=document.getElementById('jpins'),d=new Date().toISOString().slice(0,10);s.querySelectorAll('[data-until]').forEach(function(g){if(g.getAttribute('data-until')<d)g.remove()});if(!s.querySelector('.job'))s.remove()})()</script>
+`;
+};
+
 /* ── sidebar: search + dot-matrix world map + department/region lists ── */
 const mapCols = Math.max(...GRID.map(r => r.length));
 const mapDots = GRID.map(row => {
@@ -973,6 +1002,8 @@ const hits=JOBS.filter(match);
 document.querySelectorAll('#jcount').forEach(el=>el.textContent=hits.length.toLocaleString('en-US'));
 const batch=hits.slice(shown,shown+STEP);batch.forEach(j=>list.appendChild(card(j)));shown+=batch.length;
 more.style.display=shown<hits.length?'':'none';
+const busy=!!(f.region||f.q||f.sal||f.wp||f.visa||f.dept!==PRESET),pins=document.getElementById('jpins');
+if(pins)pins.hidden=busy;
 document.getElementById('jclear').style.display=(f.region||f.q||f.sal||f.wp||f.visa||(f.dept&&f.dept!==PRESET))?'block':'none'}
 more.querySelector('button').addEventListener('click',()=>render(false));
 document.getElementById('jsearch').addEventListener('input',e=>{f.q=e.target.value.toLowerCase().trim();render(true)});
@@ -1186,7 +1217,7 @@ const indexHtml = head(
   <div class="jlayout">
     ${sidebar(null)}
     <div class="jmain">
-      <div class="jbar"><span><b id="jcount">${all.length.toLocaleString('en-US')}</b> roles</span><span>newest first · refreshed ${TODAY} · <a href="/jobs/match/" style="color:var(--acc);text-decoration:none">match your CV</a> · <a href="/jobs/feed.xml" style="color:var(--acc);text-decoration:none">rss</a></span></div>
+      ${pinnedBlock(() => true)}<div class="jbar"><span><b id="jcount">${all.length.toLocaleString('en-US')}</b> roles</span><span>newest first · refreshed ${TODAY} · <a href="/jobs/match/" style="color:var(--acc);text-decoration:none">match your CV</a> · <a href="/jobs/feed.xml" style="color:var(--acc);text-decoration:none">rss</a></span></div>
       <div class="joblist" id="jlist">
 ${all.slice(0, 80).map(jobCard).join('\n')}
       </div>
@@ -1270,7 +1301,7 @@ for (const [id, label] of [...DEPTS.map(d => [d[0], d[1]]), ['other', 'Other']])
   <div class="jlayout">
     ${sidebar(id)}
     <div class="jmain">
-      <div class="jbar"><span><b id="jcount">${rows.length}</b> roles</span><span>newest first · refreshed ${TODAY}</span></div>
+      ${pinnedBlock(j => j.dept === id)}<div class="jbar"><span><b id="jcount">${rows.length}</b> roles</span><span>newest first · refreshed ${TODAY}</span></div>
       <div class="joblist" id="jlist">
 ${rows.slice(0, 80).map(jobCard).join('\n')}
       </div>
@@ -1541,6 +1572,7 @@ ${foot}`;
   ${alertBox('br', 'pt', 'Receba por e-mail as novas vagas em neobancos no Brasil') || newsBox('pt')}
   ${hireLine('pt')}
   </article>
+  ${pinnedBlock(j => brRoles.includes(j), ptCard, 'pt')}
 
   <article>
   <h2>neobancos brasileiros contratando</h2>
