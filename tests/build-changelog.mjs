@@ -56,6 +56,9 @@ const plainOf = subj => (PLAIN.find(([re]) => re.test(subj)) || [])[1] || humani
    whole language). The dataset section below is generated; this list is
    maintained by hand. Newest first; dates are the ship (merge) date. */
 const RELEASES = [
+  { date: '2027-01-01', tag: 'new', title: 'Sponsored roles on the jobs board',
+    body: 'The jobs board can now show sponsored roles in a separate block above the list. They are always labelled, have an end date, and disappear when the employer closes them. The list below keeps its order.',
+    links: [['/partner/#hiring', 'feature your roles']] },
   { date: '2027-01-01', tag: 'new', title: 'A way in for employers on the jobs board',
     body: 'Every jobs page now has one line for people who hire, leading to the partner page with hiring already selected. Featured roles are always labelled as sponsored and change nothing else about the board.',
     links: [['/partner/#hiring', 'feature your roles']] },

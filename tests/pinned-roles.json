@@ -1,0 +1,4 @@
+{
+  "_comment": "Sponsored roles pinned above the jobs board. Each entry: role (its neobankbeat page or the employer's own posting URL), from, until (both dates included, YYYY-MM-DD). Example: {\"role\": \"https://www.neobankbeat.com/jobs/j/wise-744000166238179/\", \"from\": \"2027-01-11\", \"until\": \"2027-02-10\"}. The daily refresh shows a role from its first day and drops it after its last, or as soon as the employer closes it.",
+  "pins": []
+}

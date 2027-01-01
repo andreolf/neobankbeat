@@ -1396,6 +1396,24 @@ console.log('— flow 44: clicks and funnel steps are counted, without personal 
   ok(bare.length===0,'every section loads it'+(bare.length?' (missing: '+bare.join(', ')+')':''));
 }
 
+console.log('— flow 45: sponsored roles show only when they should');
+{
+  const {activePins,pinGroups}=await import('./pinned.mjs');
+  const jobs=[{id:'wise-1',company:'Wise',url:'https://jobs.test/wise/1?x=1'},{id:'wise-2',company:'Wise',url:'https://jobs.test/wise/2'},{id:'ramp-1',company:'Ramp',url:'https://jobs.test/ramp/1'}];
+  const p=(role,from='2027-01-10',until='2027-02-09')=>({role,from,until});
+  const ids=(pins,day)=>activePins(pins,jobs,day).rows.map(r=>r.job.id).join();
+  const one=[p('https://www.neobankbeat.com/jobs/j/wise-1/')];
+  ok(ids(one,'2027-01-09')===''&&ids(one,'2027-01-10')==='wise-1','a role starts on its first day');
+  ok(ids(one,'2027-02-09')==='wise-1'&&ids(one,'2027-02-10')==='','and is gone after its last');
+  ok(ids([p('https://jobs.test/ramp/1')],'2027-01-20')==='ramp-1','the employer posting address works too');
+  const bad=activePins([p('https://www.neobankbeat.com/jobs/j/gone-9/'),p('https://jobs.test/ramp/1','2027-03-01','2027-01-01'),{role:'x'},...one],jobs,'2027-01-20');
+  ok(bad.rows.length===1&&bad.problems.length===3,'closed, mistyped or undated roles are reported and skipped');
+  const g=pinGroups(activePins([...one,p('https://jobs.test/ramp/1'),p('https://jobs.test/wise/2')],jobs,'2027-01-20').rows);
+  ok(g.length===2&&g[0].jobs.length===2,'roles from one employer are one group, counted as one view');
+  const real=JSON.parse(fs.readFileSync(require('path').join(__dirname,'pinned-roles.json'),'utf8')).pins;
+  ok(Array.isArray(real)&&real.every(x=>x.role&&/^\d{4}-\d{2}-\d{2}$/.test(x.from)&&/^\d{4}-\d{2}-\d{2}$/.test(x.until)&&x.from<=x.until),'every entry in the list is complete');
+}
+
 console.log(passes+' passed, '+fails.length+' failed');
 if(fails.length){console.log('FAILED:',fails.join(' | '));process.exit(1)}
 console.log('ALL FLOWS PASS ✓');

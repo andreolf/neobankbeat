@@ -495,6 +495,18 @@ async function clicks() {
     api(base, { dateRanges, metrics: [{ name: 'screenPageViews' }, { name: 'totalUsers' }], dimensions: [{ name: 'pagePath' }],
       dimensionFilter: { filter: { fieldName: 'pagePath', stringFilter: { value: '/partner/' } } } }, tok),
   ]);
+  /* per sponsor: needs the "sponsor" custom dimension, added 31 December 2026 */
+  let sponsors = [];
+  try {
+    const s = await api(base, { dateRanges, metrics, dimensions: [{ name: 'customEvent:sponsor' }, { name: 'eventName' }],
+      dimensionFilter: { filter: { fieldName: 'eventName', inListFilter: { values: ['sponsor_view', 'sponsor_click'] } } }, limit: 200 }, tok);
+    const by = {};
+    for (const r of s.rows || []) {
+      const [who, e] = r.dimensionValues.map((d) => d.value);
+      (by[who] ||= { key: who, views: 0, clicks: 0 })[e === 'sponsor_view' ? 'views' : 'clicks'] = +r.metricValues[0].value;
+    }
+    sponsors = Object.values(by).sort((a, b) => b.clicks - a.clicks);
+  } catch (e) { console.error(`sponsor breakdown unavailable: ${e.message}`); }
   const kinds = {}, names = {}, from = {};
   let total = 0;
   for (const r of links.rows || []) {
@@ -510,7 +522,7 @@ async function clicks() {
   E['/partner/ viewed'] = { n: +(partner.rows?.[0]?.metricValues[0].value || 0), users: +(partner.rows?.[0]?.metricValues[1].value || 0) };
   const steps = (...k) => k.map((key) => ({ key, ...(E[key] || { n: 0, users: 0 }) }));
   return {
-    total, kinds: top(kinds), from: top(from), employers: top(names['job listings'], 15), sites: top(names['company and other sites'], 15),
+    total, sponsors, kinds: top(kinds), from: top(from), employers: top(names['job listings'], 15), sites: top(names['company and other sites'], 15),
     funnels: {
       visits: steps('session_start', 'real_visit'),
       jobs: steps('job_open', 'job_apply'),
@@ -532,6 +544,7 @@ if (CLICKS) {
   table('employers', c.employers, line);
   table('companies and other sites', c.sites, line);
   for (const [k, s] of Object.entries(c.funnels)) table(`funnel: ${k} (times · people)`, s, (r) => `${String(num(r.n)).padStart(7)} · ${String(num(r.users)).padStart(5)}  ${r.key}`);
+  if (c.sponsors.length) table('each sponsor (views · clicks)', c.sponsors, (r) => `${String(num(r.views)).padStart(7)} · ${String(num(r.clicks)).padStart(5)}  ${r.key}`);
   console.log('\n(events added in January 2027 read 0 before then; job_apply also counted opened roles until then)');
   process.exit(0);
 }
