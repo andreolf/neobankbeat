@@ -4,6 +4,16 @@
  "releases": [
   {
    "date": "2027-01-01",
+   "tag": "new",
+   "title": "The State of Neobanks № 06 — January 2027",
+   "body": "The January edition: 61 pages on 395 verified-active neobanks. There was no December edition, so it covers two months: 21 arrived and 8 left. New this time is a page on who owns the neobanks: 67 belong to a larger group, and seven sales from 2026 are listed with their buyers. Older sentences were corrected too. Earlier editions still held up Gnosis Pay and Payy as model crypto cards, and both have since closed.",
+   "links": [
+    "/report/",
+    "/report/2027-01/"
+   ]
+  },
+  {
+   "date": "2027-01-01",
    "tag": "data",
    "title": "Wirex is now self-custodial, and Oversee Pay joins",
    "body": "A reader asked us to add Wirex One. Checking it showed our Wirex profile was out of date: Wirex closed its old app on 30 September and moved customers to Wirex One, where the wallet keys sit with the user and not with Wirex. The profile now says so, with the new terms and the wirex.one address. The cashback and yield on it are the company's own \"up to\" figures. The United States and Singapore are off the profile, because Wirex does not list them among its card countries. Oversee Pay is new: a dollar account for Pakistanis abroad, with account details in the US, UK, EU and UAE, run through regulated partners. Its card is announced but not out yet. Two other leads were checked and left out for now: Able Finance has no public site we could verify, and ZIG Finance sells yield products to apps and is not a neobank. 394 active becomes 395.",

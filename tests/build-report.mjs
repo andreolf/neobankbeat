@@ -21,8 +21,8 @@ import { withCrumbs } from './meta.mjs';
 const ROOT = path.resolve(import.meta.dirname, '..');
 
 /* ── edition constants ─────────────────────────────────────────── */
-const ED_SLUG = '2026-11';
-const ASOF = 'data as of 2 November 2026';
+const ED_SLUG = '2027-01';
+const ASOF = 'data as of 1 January 2027';
 
 /* Every edition that has pinned its data, oldest first. An edition is a
    directory under report/ holding its own data-snapshot.json — the same
@@ -109,6 +109,7 @@ const peakYr = [...yearArr].filter(([y]) => y >= 2010).sort((a, b) => b[1] - a[1
 const stables = E.filter(e => e.stablecoins).length;
 const stByCat = { T: byCat.traditional.filter(e => e.stablecoins).length, H: byCat.hybrid.filter(e => e.stablecoins).length, W: byCat['web3-native'].filter(e => e.stablecoins).length };
 const noKyc = E.filter(e => e.kyc === 'No');
+const noKycCards = noKyc.filter(e => e.card_network).map(e => e.name);
 const cardOnly = E.filter(e => e.kyc === 'Card only').length;
 const visa = E.filter(e => e.card_network?.includes('Visa')).length;
 const mc = E.filter(e => e.card_network?.includes('MC')).length;
@@ -134,6 +135,19 @@ const w2020s = E.filter(e => e.category === 'web3-native' && e.founded >= 2020).
 const all2020s = E.filter(e => e.founded >= 2020).length;
 const cohortPct = (d, fn) => { const c = E.filter(e => e.founded >= d && e.founded < d + 10); return c.length ? Math.round(c.filter(fn).length / c.length * 100) : 0; };
 const sc2020pct = cohortPct(2020, e => /self-custod/i.test(e.custody || '')), sc2010pct = cohortPct(2010, e => /self-custod/i.test(e.custody || ''));
+/* typed figures went stale one by one (2.7%, "a quarter of the peak", "two MPC
+   entries"), so the prose reads them from here */
+const stTpct = (stByCat.T / T * 100).toFixed(1);
+const SC = a => cntBy(a, e => /self-custod/i.test(e.custody || '') && !/^Mixed/.test(e.custody));
+const scNow = SC(E), scPrev = P ? SC(P) : null, wPrev = prevCat('web3-native');
+const MPCn = cust['MPC self-custodial'] || 0;
+const WORD = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+const word = k => WORD[k] ?? String(k);
+/* months since the edition compared against: one is a normal month */
+const GAP = PREV_SLUG ? (+ED_SLUG.slice(0, 4) - +PREV_SLUG.slice(0, 4)) * 12 + +ED_SLUG.slice(5) - +PREV_SLUG.slice(5) : 1;
+/* owners, pinned with the edition like the data */
+const OWN_SRC = path.join(ROOT, 'report', ED_SLUG, 'owners-snapshot.json');
+const OWNERS = fs.existsSync(OWN_SRC) ? JSON.parse(fs.readFileSync(OWN_SRC, 'utf8')) : null;
 const w2020pct = Math.round(w2020s / all2020s * 100), w2010pct = cohortPct(2010, e => e.category === 'web3-native');
 
 /* ── palette / css ─────────────────────────────────────────────── */
@@ -173,7 +187,7 @@ a{color:var(--acc);text-decoration:none}
 .chartbox{background:var(--panel);border:.5pt solid var(--line);border-radius:3mm;padding:5mm;margin:4mm 0}
 .chartbox .ct2{font-family:'Noto Sans Mono',monospace;font-size:7.4pt;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);margin-bottom:3.5mm}
 .src{font-family:'Noto Sans Mono',monospace;font-size:6.8pt;color:var(--dim);margin-top:2.5mm}
-.toc td{padding:2.4mm 2mm;font-size:10pt}
+.toc td{padding:2.1mm 2mm;font-size:10pt}
 .toc .pg{font-family:'Noto Sans Mono',monospace;color:var(--acc);text-align:right}
 .cover{display:flex;flex-direction:column;justify-content:space-between}
 .bigbar{position:absolute;left:0;right:0;bottom:0;height:5mm;display:flex}
@@ -281,7 +295,7 @@ page(`
 <li><b>Sources:</b> regulatory registers (ESMA, EBA, FCA, NMLS, national registers), audited filings and IR disclosures, official terms-of-service documents, and provider websites.</li>
 <li><b>Verification tiers:</b> ${termsN} of ${N} entities carry verified legal-document links; ${xN} carry verified official X handles. Fields that fail verification are null.</li>
 <li><b>Reproducibility:</b> every figure in this report can be recomputed from <span class="mono">neobankbeat.com/data.json</span> (MIT license). The report itself is generated from that file.</li>
-<li><b>Independence:</b> no affiliate links, no sponsored placements, no issuer relationships. Errors are fixed in the open on GitHub.</li>
+<li><b>Independence:</b> no affiliate links, and nobody can pay to be listed, ranked or mentioned here. The jobs board and newsletter may carry placements, always labelled as sponsored; they never touch the data. Errors are fixed in the open on GitHub.</li>
 </ul>
 <div class="callout"><span class="k">citation</span><p>"neobankbeat, The State of Neobanks — ${MONTH} (${EDITION}), ${ASOF}." Link: <a href="https://www.neobankbeat.com/report/">neobankbeat.com/report</a></p></div>
 <p style="color:var(--dim);font-size:8.6pt">Figures are compiled from public sources for comparison and research, and are not financial advice. Cashback and yield figures are "up to" headline rates that change constantly — always confirm with the issuer. © ${MONTH.split(' ')[1]} neobankbeat · Francesco Andreoli · MIT.</p>`);
@@ -304,9 +318,9 @@ page(`
   <div class="stat"><div class="n">${Math.round(nicheTotal / N * 100)}%</div><div class="l">serve a named niche audience</div></div>
   <div class="stat"><div class="n">${noKyc.length}</div><div class="l">usable with no KYC at all</div></div>
 </div>
-<p>The founding boom that created this industry is over: among today's survivors, new-neobank formation peaked at <b>${peakYr[1]} in ${peakYr[0]}</b> and has collapsed to ${f2025} in 2025 — a quarter of the peak. What replaced volume is structural change — the marginal new neobank is dramatically more likely to be <b>self-custodial</b> (${sc2020pct}% of the 2020s cohort vs ${sc2010pct}% of the 2010s), more likely to be <b>niche-first</b>, and near-certain to touch <b>stablecoins</b>.</p>
-<p>Meanwhile the industry's centre of gravity sits where the marketing isn't: <b>Latin America, Africa and Asia grow the giants</b> (${esc(topUsers[0].name)}'s ${topUsers[0].reported_users.value_millions}M and Nubank's ${nubankM}M dwarf every Western player), while Europe hosts the greatest density of players (${regCount['Europe']} active). And beneath everything runs the report's core tension: only <b>${(licBanks / N * 100).toFixed(0)}% of neobanks are licensed banks</b> — the remaining <b>${N - licBanks}</b> rest on partner banks, e-money safeguarding, crypto licenses, or no custodian at all. The gap between what apps imply and what their legal structure delivers remains the industry's biggest consumer risk, and its least covered story.</p>
-<div class="callout"><span class="k">the one-sentence take</span><p>Banking's interesting boundary is no longer bank vs fintech — it is custodial vs self-custodial, and every quarter moves more of the industry across it.</p></div>`);
+<p>The founding boom that created this industry is over: among today's survivors, new-neobank formation peaked at <b>${peakYr[1]} in ${peakYr[0]}</b> and has collapsed to ${f2025} in 2025, ${f2025 / peakYr[1] < .29 ? 'about a quarter' : 'about a third'} of the peak. What replaced volume is structural change — the marginal new neobank is dramatically more likely to be <b>self-custodial</b> (${sc2020pct}% of the 2020s cohort vs ${sc2010pct}% of the 2010s), more likely to be <b>niche-first</b>, and near-certain to touch <b>stablecoins</b>.</p>
+<p>Meanwhile the industry's centre of gravity sits where the marketing isn't: <b>Latin America, Africa and Asia grow the giants</b> (${esc(topUsers[0].name)}'s ${topUsers[0].reported_users.value_millions}M and Nubank's ${nubankM}M lead markets most Western apps never entered), while Europe hosts the greatest density of players (${regCount['Europe']} active). And beneath everything runs the report's core tension: only <b>${(licBanks / N * 100).toFixed(0)}% of neobanks are licensed banks</b> — the remaining <b>${N - licBanks}</b> rest on partner banks, e-money safeguarding, crypto licenses, or no custodian at all. The gap between what apps imply and what their legal structure delivers remains the industry's biggest consumer risk, and its least covered story.</p>
+<div class="callout"><span class="k">the one-sentence take</span><p>Banking's interesting boundary is no longer bank vs fintech — it is custodial vs self-custodial. The newest cohort leans across it, but the line did not move this time: ${scNow} self-custodial apps now, ${scPrev ?? '—'} in ${PREV_MONTH}.</p></div>`);
 
 /* ═══ MONTH-OVER-MONTH METRICS (executive summary) ═══ */
 const selfNow = (cust['Self-custodial'] || 0) + (cust['MPC self-custodial'] || 0);
@@ -390,20 +404,20 @@ const deathBlock = DEATH_MODES.map(([m, col, label, gloss]) => {
   if (!ds.length) return '';
   return `<h2 style="color:${col};margin:16px 0 3px">${label}</h2>
 <p style="font-size:8.4pt;color:var(--dim);margin:0 0 8px">${gloss}</p>` +
-    ds.map(n => `<p style="margin:0 0 9px"><b>${esc(n)}</b> <span class="mono" style="font-size:8.2pt;color:var(--dim)">${DEATH_DETAIL[n].meta}</span><br>${DEATH_DETAIL[n].why}</p>`).join('\n');
+    ds.map(n => `<p style="margin:0 0 7px"><b>${esc(n)}</b> <span class="mono" style="font-size:8.2pt;color:var(--dim)">${DEATH_DETAIL[n].meta}</span><br>${DEATH_DETAIL[n].why}</p>`).join('\n');
 }).join('\n');
 const otherDeaths = deaths.filter(n => !DEATH_DETAIL[n]);
 page(`
 <div class="eyebrow">${PREV_MONTH} → ${MONTH.split(' ')[0]} · the graveyard</div>
 <h1>${deaths.length ? `Why ${deaths.length} neobank${deaths.length === 1 ? '' : 's'} died` : 'Nobody died this month'}</h1>
-<p>A directory is only as honest as its removals. Neobanks rarely fail with a bang — usually an app just stops updating and support goes quiet. ${deaths.length
+<p>A directory is only as honest as its removals. ${deaths.length
   ? `The ${deaths.length} that left the active list since ${EDITION_PREV}, and why:`
   : `No neobank left the active list since ${EDITION_PREV}.`}${renamed.length
   ? ` ${renamed.map(esc).join(', ')} ${renamed.length === 1 ? 'was' : 'were'} renamed or merged rather than shut down, so ${renamed.length === 1 ? 'it is' : 'they are'} recorded as a change of name, not a death.`
   : ''}</p>
 ${deathBlock}
 ${otherDeaths.length ? `<p style="margin:0 0 9px"><b>Also delisted:</b> ${otherDeaths.map(esc).join(', ')} — see the changelog for each.</p>` : ''}
-<p style="font-size:8.4pt;color:var(--dim);margin-top:10px">Sources are on each entity's profile; the running death log is the public <a href="https://www.neobankbeat.com/changelog/">changelog</a>, and the deeper pattern is dissected in <a href="https://www.neobankbeat.com/blog/why-neobanks-die/">"why neobanks die"</a> and the deposit-risk essay <a href="https://www.neobankbeat.com/blog/who-holds-your-money/">"who actually holds your money?"</a></p>`);
+<p style="font-size:8.4pt;color:var(--dim);margin-top:10px">The running log is the public <a href="https://www.neobankbeat.com/changelog/">changelog</a>, and the deeper pattern is dissected in <a href="https://www.neobankbeat.com/blog/why-neobanks-die/">"why neobanks die"</a> and the deposit-risk essay <a href="https://www.neobankbeat.com/blog/who-holds-your-money/">"who actually holds your money?"</a></p>`);
 
 /* ═══ NEW ARRIVALS + LIVE-PLATFORM CTAs ═══ */
 /* Described from the arrivals themselves. The fixed line here claimed every
@@ -420,7 +434,7 @@ const arrivalSentence = (() => {
 })();
 page(`
 <div class="eyebrow">${PREV_MONTH} → ${MONTH.split(' ')[0]} · new arrivals</div>
-<h1>${added.length} arrived this month</h1>
+<h1>${added.length} arrived ${GAP > 1 ? `since ${PREV_MONTH}` : 'this month'}</h1>
 <p>Verified additions since ${EDITION_PREV} — community-submitted or found in our discovery sweep, then checked before listing.${arrivalSentence}</p>
 <p class="mono" style="font-size:9.5pt;line-height:1.85;color:var(--muted)">${added.map(esc).join('  ·  ')}</p>
 <div class="callout"><span class="k">this PDF is a snapshot — the platform isn't</span><p style="line-height:1.95;margin:0">Every figure here is live and updated continuously. Explore all ${N}:<br>
@@ -432,14 +446,14 @@ page(`
 chapter('The ten findings');
 const FINDINGS = [
   ['The founding boom is over', `Foundings among survivors: ${peakYr[1]} (${peakYr[0]}, the peak) → ${years[2023]} (2023) → ${years[2024]} (2024) → ${years[2025]} (2025). "Another challenger bank" stopped being fundable around 2022; what raises now is niche underwriting edges and stablecoin-native architecture.`],
-  ['A third of the new generation is self-custodial', `${w2020s} of ${all2020s} survivors founded in the 2020s (${w2020pct}%) are web3-native, vs ${w2010pct}% of the 2010s cohort. The industry's marginal energy has moved to the model where no company holds the balance.`],
-  [`Stablecoins: ${Math.round(stByCat.W / W * 100)}% / ${Math.round(stByCat.H / H * 100)}% / ${(stByCat.T / T * 100).toFixed(1)}%`, `All ${W} web3-native and ${stByCat.H} of ${H} hybrids support stablecoins — but only ${stByCat.T} of ${T} traditional neobanks do. That 2.7% is either a ceiling or the floor of the next migration. We think floor.`],
+  [`${w2020pct}% of the new generation is web3-native`, `${w2020s} of ${all2020s} survivors founded in the 2020s (${w2020pct}%) are web3-native, vs ${w2010pct}% of the 2010s cohort. But the wave itself is no longer growing: ${W} active now, ${wPrev ?? '—'} in ${PREV_MONTH}, after several self-custodial cards closed.`],
+  [`Stablecoins: ${Math.round(stByCat.W / W * 100)}% / ${Math.round(stByCat.H / H * 100)}% / ${(stByCat.T / T * 100).toFixed(1)}%`, `All ${W} web3-native and ${stByCat.H} of ${H} hybrids support stablecoins — but only ${stByCat.T} of ${T} traditional neobanks do. That ${stTpct}% is either a ceiling or the floor of the next migration. We think floor.`],
   [`Only ${Math.round(licBanks / N * 100)}% are licensed banks`, `${licBanks} of ${N} hold a charter. The rest: ${regTypes.find(r=>r[0]==='Partner-bank model')?.[1] ?? 20} partner-bank models, ${regTypes.find(r=>r[0]==='E-money institution')?.[1] ?? 8} e-money institutions, ${regTypes.find(r=>r[0]==='Self-custodial software')?.[1] ?? 39} self-custodial software, and a long unclassifiable tail. Deposit insurance is rarer than landing pages suggest.`],
   ['Cards are universal; the economics aren\u2019t', `${N - noCard} of ${N} issue a card (${visa} Visa, ${mc} Mastercard programmes). ${cashback} advertise cashback, ${yieldN} offer yield — nearly all behind "up to" tiers. Interchange-only economics are visibly straining.`],
-  ['Europe has the density, the South has the giants', `Active presence: Europe ${regCount['Europe']}, Asia ${regCount['Asia']}, North America ${regCount['North America']}, LatAm ${regCount['Latin America']}, Africa ${regCount['Africa']}. But the largest customer bases are all emerging-market.`],
+  ['Europe has the density, the South has the giants', `Active presence: Europe ${regCount['Europe']}, Asia ${regCount['Asia']}, North America ${regCount['North America']}, LatAm ${regCount['Latin America']}, Africa ${regCount['Africa']}. But the two largest customer bases, PhonePe and WeBank, are both in Asia.`],
   ['One in three picks an audience first', `${nicheTotal} of ${N} serve a named niche — SMB (${nOf('SMB & startups')}), underbanked (${nOf('underbanked')}), freelancers (${nOf('freelancers & creators')}), gen z (${nOf('gen z & students')}), immigrants (${nOf('immigrants & migrants')}), kids (${nOf('gen alpha · kids & family')}), faith-based (${nOf('faith-based')}) and a dozen more. "Right bank for someone" beats "better bank for everyone".`],
   ['No-KYC stays a rounding error — by design', `${noKyc.length} of ${N} are usable with no identity check at all; all are self-custodial wallets; none issues a card without KYC. The line is structural, not cultural.`],
-  ['Legal-link hygiene is poor', `Official terms documents verifiable for only ${termsN} of ${N} — after an audit that repaired 60 dead legal links and removed 53 that resolve nowhere. For an industry holding money, basic document hygiene remains weak.`],
+  ['Legal-link hygiene is poor', `Official terms documents verifiable for only ${termsN} of ${N} even after our audit for the first edition repaired 60 dead legal links and removed 53. For an industry holding money, basic document hygiene remains weak.`],
   ['The categories are dissolving', `Traditional players add stablecoin rails; web3-native apps acquire e-money licenses and IBANs. Our own three-way classification gets harder to maintain each quarter — which is itself the finding.`],
 ];
 page(`
@@ -464,7 +478,7 @@ function divider(num, title, sub, quote) {
 </div>${catbar}`, { footer: false });
 }
 
-divider('01', 'The landscape', 'Taxonomy, history and formation: what a neobank is in 2026, where today\u2019s industry came from, and why the founding boom ended.',
+divider('01', 'The landscape', 'Taxonomy, history and formation: what a neobank is today, where today\u2019s industry came from, and why the founding boom ended.',
   'The interesting boundary is no longer bank vs. fintech — it is custodial vs. self-custodial.');
 
 /* ═══ CH: THE THREE WAVES ═══ */
@@ -479,7 +493,7 @@ page(`
 <h3><span class="ch">Wave two — hybrid (${H})</span></h3>
 <p>Fiat plus custodial crypto in one app, arriving ~2017 from two directions: banking apps adding trading (Revolut, Cash App) and exchanges adding cards (Crypto.com, Coinbase, Binance). One counterparty holds everything.</p>
 <h3><span class="cw">Wave three — web3-native (${W})</span></h3>
-<p>Self-custodial apps where the user holds the keys and the company holds nothing: wallets that grew cards (MetaMask, Phantom), and card programmes built on smart accounts (Gnosis Pay, EtherFi Cash, Payy). No deposit, no deposit insurance, no custodian to fail.</p>`);
+<p>Self-custodial apps where the user holds the keys and the company holds nothing: wallets that grew cards (MetaMask, Phantom), and card programmes built on smart accounts (EtherFi Cash, Ready, Solid). No deposit, no deposit insurance, no custodian to fail. The card is the weak link: four self-custodial cards closed in the second half of 2026 (Gnosis Pay, Payy, Cypher and the 1inch Card).</p>`);
 
 page(`
 <div class="eyebrow">chapter 1 · taxonomy</div>
@@ -492,7 +506,7 @@ page(`
 <tr><td>Main failure mode</td><td>Bank failure / ledger gaps</td><td>Custodian failure</td><td>Key loss, issuer or contract risk</td></tr>
 <tr><td>KYC</td><td>Always</td><td>Always</td><td>Card-only or none</td></tr>
 <tr><td>Stablecoin support</td><td>${stByCat.T} of ${T} (${(stByCat.T / T * 100).toFixed(1)}%)</td><td>${stByCat.H} of ${H} (${Math.round(stByCat.H / H * 100)}%)</td><td>${W} of ${W} (100%)</td></tr>
-<tr><td>Archetypes</td><td>Nubank, Chime, Monzo</td><td>Revolut, Cash App, Crypto.com</td><td>MetaMask, Gnosis Pay, Payy</td></tr>
+<tr><td>Archetypes</td><td>Nubank, Chime, Monzo</td><td>Revolut, Cash App, Crypto.com</td><td>MetaMask, Phantom, EtherFi Cash</td></tr>
 </table>
 <h2>Era mix: where each wave was born</h2>
 <div class="chartbox"><div class="ct2">category share of surviving foundings, by decade</div>
@@ -507,7 +521,7 @@ ${(() => { const era = (lo, hi, c) => E.filter(e => e.founded >= lo && e.founded
   ['2020s · web3', era(2020, 2029, 'web3-native'), '#BAF24A'],
 ], { labelW: 190 }); })()}
 <div class="src">survivors only — defunct entities excluded by design · source: neobankbeat dataset, ${MONTH}</div></div>
-<p>The 2010s produced a traditional-wave industry with a hybrid fringe. The 2020s cohort is a different animal: <b>web3-native is its second-largest wave</b>, larger than hybrid, and growing while overall formation shrinks.</p>`);
+<p>The 2010s produced a traditional-wave industry with a hybrid fringe. The 2020s cohort is a different animal: <b>web3-native is its second-largest wave</b>, larger than hybrid.</p>`);
 
 /* ═══ GLOSSARY ═══ */
 chapter('Glossary: how to read this report');
@@ -560,7 +574,7 @@ page(`
 <tr><td class="mono">2023</td><td>Gnosis Pay ships the first self-custodial Visa card at scale</td><td>Wave three gets its archetype: smart account + card rails</td></tr>
 <tr><td class="mono">2024</td><td>Synapse collapse strands partner-bank customers; MiCA phases in</td><td>The pass-through model's weakest joint fails in public</td></tr>
 <tr><td class="mono">2025</td><td>GENIUS Act; FDIC recordkeeping rule; wallet-card wave (MetaMask, Phantom)</td><td>Stablecoins become supervised instruments; wallets become neobanks</td></tr>
-<tr><td class="mono">2026</td><td>MiCA grandfathering closes; traditional-wave stablecoin pilots begin</td><td>The migration this report exists to measure</td></tr>
+<tr><td class="mono">2026</td><td>MiCA's transition ends (1 July); Capital One buys Brex, Lloyds buys Curve; Gnosis Pay closes its consumer card</td><td>Incumbents buy in, and wave three learns that a card needs a business model</td></tr>
 </table>
 <p style="color:var(--dim)">Deeper cuts on each era: the blog series at <a href="https://www.neobankbeat.com/blog/">neobankbeat.com/blog</a>, starting with "the three waves of neobanks".</p>`);
 page(`
@@ -594,9 +608,9 @@ ${hbar([
 ], { labelW: 190 })}
 <div class="src">neobankbeat dataset, ${MONTH}</div></div>
 <p><b>${cust['Custodial']} of ${N}</b> neobanks are custodial — a company (or its partner bank) holds the balance, and everything about your protection depends on which legal wrapper that company wears (next chapter). The <b>${(cust['Self-custodial'] || 0) + (cust['MPC self-custodial'] || 0)} self-custodial</b> apps invert the model: keys with the user, meaning bankruptcy-remoteness by construction — a wallet balance was never part of anyone's estate.</p>
-<p>The two MPC entries (threshold cryptography instead of a seed phrase) and the single mixed-mode entry are small in count but directionally important: they're attempts to keep self-custody's guarantees while fixing its unforgiving UX — the recovery problem is where this whole segment wins or dies.</p>
+<p>The ${word(MPCn)} MPC entries (threshold cryptography instead of a seed phrase) and the single mixed-mode entry are small in count but directionally important: they're attempts to keep self-custody's guarantees while fixing its unforgiving UX — the recovery problem is where this whole segment wins or dies.</p>
 <h2>Why custody is the report's spine</h2>
-<p>Every consumer question about a neobank — is my money safe, can it freeze, what happens in a bankruptcy, who can see my transactions — resolves through custody before it resolves through anything else. Feature comparisons are entertainment; custody comparisons are due diligence. It's why the directory puts the custody spectrum above the fold, and why this report keeps returning to one number: the share of the industry where <b>there is no custodian at all</b> — currently ${(((cust['Self-custodial'] || 0) + (cust['MPC self-custodial'] || 0)) / N * 100).toFixed(1)}% and rising with each cohort.</p>`);
+<p>Every consumer question about a neobank — is my money safe, can it freeze, what happens in a bankruptcy, who can see my transactions — resolves through custody before it resolves through anything else. Feature comparisons are entertainment; custody comparisons are due diligence. It's why the directory puts the custody spectrum above the fold, and why this report keeps returning to one number: the share of the industry where <b>there is no custodian at all</b> — currently ${(((cust['Self-custodial'] || 0) + (cust['MPC self-custodial'] || 0)) / N * 100).toFixed(1)}%${P ? `, against ${(scPrev / P.length * 100).toFixed(1)}% in ${PREV_MONTH}` : ''}.</p>`);
 
 /* ═══ CH: REGULATION (2pp) ═══ */
 chapter('Regulation & licenses');
@@ -614,7 +628,7 @@ page(`
 <h3>MiCA (EU, phased 2024–25)</h3>
 <p>One rulebook for crypto services across 27 markets. CASP authorisation passports the whole EU/EEA — among tracked neobanks, Crypto.com, Coinbase, OKX, Bitpanda and Kraken's Krak operate under it. The e-money-token rules made compliant euro stablecoins (EURe, EURC) the legally clean settlement asset for European crypto cards, and pushed non-compliant issuance off European venues. Grandfathering windows have been expiring country by country through 2025–26; "operating under transitional measures" is a weaker claim than a register entry — ESMA's register is public, and every relevant directory profile links it.</p>
 <h3>GENIUS Act (US, July 2025)</h3>
-<p>A federal regime for payment stablecoins: full reserves, audits, redemption rights. It turned the largest stablecoins from regulatory grey zones into supervised instruments — the precondition for traditional neobanks (and their partner banks) to touch stablecoin rails at all. The 2.7% traditional-wave adoption figure in this report is best read as the starting line of the post-GENIUS migration, not its result.</p>
+<p>A federal regime for payment stablecoins: full reserves, audits, redemption rights. It turned the largest stablecoins from regulatory grey zones into supervised instruments — the precondition for traditional neobanks (and their partner banks) to touch stablecoin rails at all. The ${stTpct}% traditional-wave adoption figure in this report is best read as the starting line of the post-GENIUS migration, not its result.</p>
 <h3>FDIC recordkeeping rule (US, 2025)</h3>
 <p>The direct regulatory answer to Synapse: custodial deposit accounts must maintain ledgers that let the FDIC identify beneficial owners in a failure. It hardens the pass-through model's weakest joint — the bookkeeping between app and bank.</p>
 <div class="callout"><span class="k">the consumer takeaway</span><p>Five questions before depositing: Who legally holds my money? Which insurance scheme, and does it cover <i>me</i>? Is there middleware between app and bank? What happens to the crypto side? Where does the yield come from?</p></div>`);
@@ -695,7 +709,7 @@ ${hbar([
 chapter('Stablecoins');
 page(`
 <div class="eyebrow">chapter 7 · stablecoins</div>
-<h1>The 2.7% that will<br>define the decade</h1>
+<h1>The ${stTpct}% that will<br>define the decade</h1>
 <div class="chartbox"><div class="ct2">stablecoin support by wave</div>
 ${hbar([
   [`web3-native (${W})`, stByCat.W, '#BAF24A'],
@@ -703,8 +717,8 @@ ${hbar([
   [`traditional (${T})`, stByCat.T, '#89B0FF'],
 ], { labelW: 190, valFmt: v => v })}
 <div class="src">any stablecoin support: balances, rails, cards or transfers · neobankbeat dataset</div></div>
-<p>Adoption is total in wave three (100%), near-total in wave two (${Math.round(stByCat.H / H * 100)}%) — and <b>2.7% in the wave that has the users</b>. That asymmetry is the most important strategic fact in this report. Stablecoin capability is table stakes where it's easy and existential where it's hard: a traditional neobank adding stablecoin rails must answer custody, licensing, accounting and banking-partner questions that a wallet never faces.</p>
-<p>Why we read 2.7% as a floor: GENIUS and MiCA turned the instruments into supervised, fully-reserved assets; the card networks now settle directly in USDC with crypto-native issuers; and the commercial prize — instant, global, programmable dollars attached to existing user bases of tens of millions — is the largest unclaimed feature in consumer fintech. Each traditional player that flips the switch moves more users onto stablecoin rails in a week than the web3-native wave has acquired in total. <i>(Reading, not fact — flagged accordingly.)</i></p>
+<p>Adoption is total in wave three (100%), near-total in wave two (${Math.round(stByCat.H / H * 100)}%) — and <b>${stTpct}% in the wave that has the users</b>. That asymmetry is the most important strategic fact in this report. Stablecoin capability is table stakes where it's easy and existential where it's hard: a traditional neobank adding stablecoin rails must answer custody, licensing, accounting and banking-partner questions that a wallet never faces.</p>
+<p>Why we read ${stTpct}% as a floor: GENIUS and MiCA turned the instruments into supervised, fully-reserved assets; the card networks now settle directly in USDC with crypto-native issuers; and the commercial prize — instant, global, programmable dollars attached to existing user bases of tens of millions — is the largest unclaimed feature in consumer fintech. Each traditional player that flips the switch moves more users onto stablecoin rails in a week than the web3-native wave has acquired in total. <i>(Reading, not fact — flagged accordingly.)</i></p>
 <div class="callout"><span class="k">watch next month</span><p>We track announcements vs verified launches separately — the gap between "plans stablecoin support" press releases and live rails is where this migration's real pace shows.</p></div>`);
 
 page(`
@@ -714,7 +728,7 @@ page(`
 <tr><th scope="col">instrument</th><th scope="col">regime</th><th scope="col">role in the neobank stack</th></tr>
 <tr><td>USDC</td><td>GENIUS-aligned (US); MiCA EMT via EU entity</td><td>Default settlement asset for compliant card programmes; direct network settlement live</td></tr>
 <tr><td>USDT</td><td>Offshore; delisted from MiCA-regulated EU venues</td><td>Still the emerging-market street dollar — dominant in the LatAm/Africa dollar-account apps</td></tr>
-<tr><td>EURe / EURC</td><td>MiCA e-money tokens</td><td>The legally clean euro rail — EURe settles Gnosis Pay, the archetype self-custodial card</td></tr>
+<tr><td>EURe / EURC</td><td>MiCA e-money tokens</td><td>The legally clean euro rail — EURe settled Gnosis Pay's consumer card until it closed on 20 December 2026</td></tr>
 <tr><td>PYUSD, bank coins</td><td>GENIUS-era issuance</td><td>Distribution plays: existing fintech user bases handed a native dollar token</td></tr>
 <tr><td>Yield-bearing dollars (sUSDe et al.)</td><td>Varies; generally not "payment stablecoins"</td><td>The yield engine behind several web3-native cards — highest yield, most moving parts</td></tr>
 </table>
@@ -727,7 +741,7 @@ chapter('KYC & the permissionless edge');
 page(`
 <div class="eyebrow">chapter 8 · identity</div>
 <h1>The ${noKyc.length} apps that<br>never ask your name</h1>
-<p>Exactly <b>${noKyc.length} of ${N}</b> tracked neobanks operate without identity checks — ${(noKyc.length / N * 100).toFixed(1)}% of the industry. All are self-custodial. None issues a card without KYC. A further <b>${cardOnly}</b> are "card-only" KYC: permissionless wallet, identified cardholder.</p>
+<p>Exactly <b>${noKyc.length} of ${N}</b> tracked neobanks operate without identity checks — ${(noKyc.length / N * 100).toFixed(1)}% of the industry. All are self-custodial. ${noKycCards.length ? `Only ${noKycCards.map(esc).join(' and ')} also ${noKycCards.length > 1 ? 'sell' : 'sells'} a card.` : 'None issues a card without KYC.'} A further <b>${cardOnly}</b> are "card-only" KYC: permissionless wallet, identified cardholder.</p>
 <table>
 <tr><th scope="col">app</th><th scope="col">hq</th><th scope="col">est.</th><th scope="col">what it is</th></tr>
 ${noKyc.map(e => `<tr><td>${esc(e.name)}</td><td>${esc(e.hq)}</td><td>${e.founded}</td><td>${esc((e.note || '').length > 80 ? (e.note || '').slice(0, 79).replace(/\s+\S*$/, '') + '…' : (e.note || ''))}</td></tr>`).join('\n')}
@@ -775,6 +789,39 @@ ${topUsers.slice(0, 5).map(e => `<tr><td><b>${esc(e.name)}</b><br><span class="m
 <p>Notice what's absent: not one of the five is a 2010s Western app-first challenger, and not one grew primarily on cashback. All five compounded on <b>distribution the incumbents didn't have</b> — credit access, super-app ecosystems, agent networks, telco channels. Scale in this industry has never been won on interface polish; it is won on being the first workable financial rail for a population that lacked one.</p>
 <div class="callout"><span class="k">the western counter-model</span><p>Revolut (${E.find(e => e.name === 'Revolut')?.reported_users?.value_millions}M) is the exception that tests the rule — scaled across 35+ countries on product breadth and FX, now converting that base onto its own banking licenses. Whether breadth can compound like distribution is the most interesting open experiment in wave two.</p></div>`);
 
+/* ═══ CH: OWNERSHIP — first in № 06, drawn from the owners pinned with the edition ═══ */
+if (OWNERS) {
+  const kind = e => OWNERS[e.name] || OWNERS._answers?.[e.name] || /acquired by/i.test(e.funding || '') ? 'group'
+    : e.funding_stage === 'Public' ? 'listed' : (e.investors || []).length ? 'backed' : 'none';
+  const k = E.reduce((m, e) => { const x = kind(e); m[x] = (m[x] || 0) + 1; return m; }, {});
+  chapter('Who owns the neobanks');
+  page(`
+<div class="eyebrow">chapter 9 · ownership · new in this edition</div>
+<h1>The challengers are<br>being bought</h1>
+<div class="chartbox"><div class="ct2">who is behind ${N} neobanks</div>
+${hbar([
+    ['Part of a larger group', k.group || 0, '#FF5C16'],
+    ['Listed on its own', k.listed || 0, '#89B0FF'],
+    ['Named outside investors', k.backed || 0, '#D075FF'],
+    ['No owner or investor on record', k.none || 0, '#55555F'],
+  ], { labelW: 230 })}
+<div class="src">each neobank counted once, in the first row that fits · last row means our record names nobody, not that nobody exists · neobankbeat dataset, ${MONTH}</div></div>
+<p><b>${k.group} of ${N}</b> neobanks we track belong to a larger company. Some were born that way: Marcus at Goldman Sachs, Openbank at Santander, Sony Bank at Sony Financial Group. Others were challengers first, and 2026 added several.</p>
+<h2>Some that changed hands in 2026</h2>
+<table>
+<tr><th scope="col">neobank</th><th scope="col">buyer</th><th scope="col">when</th><th scope="col">what it was</th></tr>
+<tr><td>Pomelo</td><td>Zepz</td><td class="mono">January</td><td>US credit card that sends money home; paused and folded in</td></tr>
+<tr><td>Step</td><td>Beast Industries</td><td class="mono">February</td><td>US teen banking; the buyer is MrBeast's company</td></tr>
+<tr><td>Brex</td><td>Capital One</td><td class="mono">April</td><td>US corporate cards and banking for startups</td></tr>
+<tr><td>Zengo</td><td>eToro</td><td class="mono">April</td><td>Self-custodial wallet without a seed phrase</td></tr>
+<tr><td>Curve</td><td>Lloyds Bank</td><td class="mono">May</td><td>UK app that puts every card into one</td></tr>
+<tr><td>Cypher</td><td>Nium</td><td class="mono">July</td><td>Crypto card, switched off within two months</td></tr>
+<tr><td>Bluevine</td><td>Valley National</td><td class="mono">agreed Sept</td><td>US small-business banking; not completed yet</td></tr>
+</table>
+<p>Look at the buyers. Two of the largest banks in the US and the UK bought apps built to replace them. For a customer, the useful question after a sale is not the brand but the wrapper: whether the account, the licence and the insurer stay the same.</p>
+<div class="callout"><span class="k">look one up</span><p>Every profile now has an ownership page, for example <a href="https://www.neobankbeat.com/n/brex/who-owns/">neobankbeat.com/n/brex/who-owns</a>. Sources for each sale are company announcements, SEC filings and Companies House.</p></div>`);
+}
+
 /* ═══ CH: GEOGRAPHY — overview + 7 region pages ═══ */
 chapter('Geography: seven regional markets');
 page(`
@@ -789,7 +836,7 @@ ${hbar(REGIONS.map(r => [r, regCount[r]]), { labelW: 170 })}
 const REGION_COPY = {
   'Europe': ['License-dense, margin-thin', 'The deepest bench of licensed digital banks (Monzo, Starling, bunq, N26) plus the EMI capital of the world. MiCA has made it the clearest jurisdiction for crypto neobanks; profitability, not regulation, is the binding constraint. Watch: euro-stablecoin card programmes scaling under the EMT regime.'],
   'Asia': ['Licensed giants & superapp gravity', 'KakaoBank and Toss Bank turned messaging distribution into top-tier banks; Singapore and Hong Kong minted purpose-built digital licenses (GXS, MariBank, ZA, Mox); the Philippines and Indonesia run wallet-first (GCash, Maya, DANA). The scale ceiling here is national population, and it is high.'],
-  'North America': ['Partner-bank capital of the world', 'The US model: tech company in front, sponsor bank behind — Chime, Current, Dave, Mercury, Brex. Post-Synapse, direct bank integration became the trust differentiator; post-GENIUS, the stablecoin question moved from whether to when. Canada runs a small licensed cluster (EQ, Neo, KOHO, Wealthsimple).'],
+  'North America': ['Partner-bank capital of the world', 'The US model: tech company in front, sponsor bank behind — Chime, Current, Dave, Mercury. That is changing: Chime agreed to buy its sponsor bank, Nubank and Revolut hold conditional approvals for charters of their own, and Capital One bought Brex. Canada runs a small licensed cluster (EQ, Neo, KOHO, Wealthsimple).'],
   'Latin America': ['The Nubank effect', `The region that proved neobanking at civilisational scale: Nubank (${nubankM}M), Mercado Pago, PicPay, PagBank, plus strong national champions (Ualá, Klar, Stori, Nequi, Daviplata). Default-yield accounts are table stakes; dollar-stablecoin demand (DolarApp, El Dorado, Lemon) is the fastest-moving frontier.`],
   'Africa': ['Payments first, banking second', 'Agent networks and mobile money built the rails; neobanking is being layered on top. Nigeria is the epicentre — OPay and PalmPay at mass scale, Moniepoint as SMB backbone, Kuda on a microfinance license. TymeBank (SA) proved kiosk+app hybrid onboarding; francophone West Africa (Djamo, Wave) is the next density play.'],
   'MENA': ['Regulator-minted digital banks', 'The Gulf hands out purpose-built licenses (D360, Vision Bank, Zand, Wio, stc bank) with sovereign capital behind them; Egypt banks the informal economy (Khazna, MNT-Halan, Telda); Türkiye runs bank-backed super-wallets (Enpara, Papara). Islamic digital banking is the structural niche with global export potential.'],
@@ -865,7 +912,7 @@ page(`
   <div class="stat"><div class="n">60</div><div class="l">repaired to live documents</div></div>
   <div class="stat"><div class="n">53</div><div class="l">removed as unresolvable</div></div>
 </div>
-<p>In preparing the dataset behind this report we audited every outbound URL — official sites, terms of service, privacy policies, registers. The result is a small case study in industry hygiene: <b>113 legal-document links returned hard 404s</b>. Sixty could be repaired by locating the moved document on the same domain; fifty-three resolve nowhere we could verify, and were removed under our no-guessed-links rule.</p>
+<p>Before the first edition, in July 2026, we audited every outbound URL — official sites, terms of service, privacy policies, registers. The result is a small case study in industry hygiene: <b>113 legal-document links returned hard 404s</b>. Sixty could be repaired by locating the moved document on the same domain; fifty-three resolve nowhere we could verify, and were removed under our no-guessed-links rule.</p>
 <p>Why it matters beyond pedantry: the terms document is where the actual custody and insurance arrangement lives — the difference between "FDIC insured" as legal fact and as vibe. An industry that moves its legal documents without redirects, or removes them entirely, is an industry whose fine print effectively expires. Of ${N} tracked entities, only <b>${termsN} currently carry a verified, live terms link</b>.</p>
 <div class="callout"><span class="k">a standing offer</span><p>Any neobank that maintains stable, linkable legal documents gets them verified in the directory within days — issue templates at github.com/andreolf/neobankbeat.</p></div>`);
 
@@ -884,7 +931,7 @@ page(`
 page(`
 <div class="eyebrow">chapter 13 · future narratives</div>
 <h3>04 · The neobank as protocol</h3>
-<p>Wave three's logical endpoint: the "account" is a smart contract standard, cards and IBANs are interchangeable modules from regulated partners, and the app is just one of many front-ends. Gnosis Pay already works this way — the card rail is a platform other wallets plug into. If that pattern spreads, this directory's unit of analysis shifts from companies to <i>stacks</i>.</p>
+<p>Wave three's logical endpoint: the "account" is a smart contract standard, cards and IBANs are interchangeable modules from regulated partners, and the app is just one of many front-ends. Gnosis Pay chose this path outright: it closed its own consumer card in December 2026 to supply the rail to others. If that pattern spreads, this directory's unit of analysis shifts from companies to <i>stacks</i>.</p>
 <h3>05 · AI-native banking: the interface dissolves</h3>
 <p>Chat-first money management is the shallow version. The deep version is delegation: an agent that idles your balance into yield, times FX, disputes fees and switches providers — the neobank's relationship moving from "user opens app" to "agent negotiates with API". Loyalty, the industry's scarcest asset, becomes a parameter in someone else's optimiser.</p>
 <h3>06 · Identity without documents</h3>
@@ -894,7 +941,7 @@ page(`
 <tr><td>Agentic commerce</td><td>First entities with agent-specific products; x402-payable services</td><td>precursors only (${noKyc.length} no-KYC self-custodial apps)</td></tr>
 <tr><td>Stablecoin payroll</td><td>Payroll/payout features in the immigrant &amp; freelancer niches</td><td>early (${niches.find(n=>/immigrant/i.test(n[0]))?.[1] ?? 9} immigrant-focused players)</td></tr>
 <tr><td>Tokenized deposits</td><td>Licensed banks (${licBanks} tracked) shipping token-settled consumer money</td><td>pilots, no consumer rails yet</td></tr>
-<tr><td>Neobank as protocol</td><td>Multiple front-ends sharing one card/account rail</td><td>live (Gnosis Pay partners)</td></tr>
+<tr><td>Neobank as protocol</td><td>Multiple front-ends sharing one card/account rail</td><td>early: Gnosis Pay moved from its own card to white-label</td></tr>
 <tr><td>AI-native banking</td><td>Agent/automation features as primary interface</td><td>chat assistants only</td></tr>
 <tr><td>Identity without documents</td><td>First zk-credential onboarding accepted by a card programme</td><td>not yet observed</td></tr>
 </table>
@@ -905,17 +952,17 @@ chapter('Outlook & watchlist');
 page(`
 <div class="eyebrow">chapter 14 · outlook</div>
 <h1>What we're watching<br>into ${monthName(NEXT_SLUG)}</h1>
-<h3>01 · The traditional-wave stablecoin flip</h3>
-<p>The 2.7% number is the one to re-check monthly. Watch announcements-to-launch conversion, and which partner banks let US neobanks touch supervised stablecoins first.</p>
-<h3>02 · MiCA grandfathering endgame</h3>
-<p>As national transition windows close, expect a visible sorting: authorised CASPs consolidating European volume, and a quiet exit tail. Register entries beat press releases.</p>
-<h3>03 · Self-custody UX unlock</h3>
-<p>Passkey wallets, MPC recovery and smart-account cards are converging on "self-custody that feels like an app". Each release chips at the biggest objection to wave three.</p>
-<h3>04 · Agent wallets</h3>
-<p>Software agents that hold keys and spend within contract-enforced limits are the strangest new constituency in the dataset — and the first genuinely new "customer type" since teenagers got debit cards. We expect the first mainstream agent-payments controversy within twelve months. <i>(Speculative, flagged.)</i></p>
-<h3>05 · The niche graveyard's next entries</h3>
-<p>Niche banking works until the niche's unit economics don't. Watch subscription-dependent kids' banks and thin-margin travel cards as funding stays tight.</p>
-<div class="callout"><span class="k">next edition</span><p>The State of Neobanks — ${NEXT_MONTH} ships early next month: same method, fresh data, deltas tracked against this edition. Subscribe at neobankbeat.substack.com.</p></div>`);
+<h3>01 · 18 January: the US stablecoin law takes effect</h3>
+<p>The GENIUS Act applies from 18 January 2027. The OCC's and FDIC's rules are final; the Treasury's main rule was still pending in mid-December, and no issuer held a licence then. Only ${stByCat.T} of ${T} traditional neobanks support stablecoins today. If the law matters to them, that is the number that moves.</p>
+<h3>02 · Three apps trying to become American banks</h3>
+<p>Nubank has to fund its US bank by the end of January and open it by the end of July. Chime expects to own Stride, the bank behind it, by June. Revolut aims to open during 2027. All three still need regulators to finish saying yes, and we expect at least one date to slip. <i>(Our reading.)</i></p>
+<h3>03 · Europe after the transition</h3>
+<p>MiCA's transition ended on 1 July 2026: a crypto firm serving EU customers now needs its own authorisation. Register entries beat press releases.</p>
+<h3>04 · Cards for people who hold their own keys</h3>
+<p>Four closed in half a year, for different reasons: a hack, a sale, a change of strategy, and one that gave none. We think they shared one problem: a card costs money to run, and few people used it. Watch who issues the next one, and who pays for it. <i>(Our reading.)</i></p>
+<h3>05 · More neobanks changing hands</h3>
+<p>Valley National expects to complete its purchase of Bluevine in early 2027. Banks used to copy neobanks. In 2026 they started buying them (see chapter 9).</p>
+<div class="callout"><span class="k">next edition</span><p>The State of Neobanks — ${NEXT_MONTH} ships early next month: same method, fresh data, deltas tracked against this edition.${GAP > 1 ? ' There was no December edition, so this one covers two months.' : ''} Subscribe at neobankbeat.substack.com.</p></div>`);
 
 /* ═══ CH: METHOD IN FULL ═══ */
 chapter('Method, in full');
@@ -1215,7 +1262,7 @@ ${lockedChapters.map(t => `      <li>${esc(t)}</li>`).join('\n')}
   <div class="doneui">
     <span class="k">✓ thanks</span>
     <div class="big">Your download is starting…</div>
-    <p>If it didn't, <a href="${PDF_URL}" download rel="nofollow" style="color:var(--acc)">download the PDF directly</a>. Not subscribed yet? Use the box above — the September edition ships there.</p>
+    <p>If it didn't, <a href="${PDF_URL}" download rel="nofollow" style="color:var(--acc)">download the PDF directly</a>. Not subscribed yet? Use the box above — the ${NEXT_MONTH.split(' ')[0]} edition ships there.</p>
   </div>
 </div>
 <div class="wfoot">© neobankbeat · MIT — cite freely with attribution · <a href="/" style="color:var(--acc)">directory</a> · <a href="/blog/" style="color:var(--acc)">blog</a> · <a href="/faq/" style="color:var(--acc)">faq</a> · <a href="/glossary/" style="color:var(--acc)">glossary</a> · <a href="/investors/" style="color:var(--acc)">investors</a> · <a href="https://neobankbeat.substack.com" style="color:var(--acc)">newsletter</a></div>
@@ -1297,6 +1344,12 @@ document.querySelectorAll('.stat .n').forEach(s => cu.observe(s));
 ${FOOTER_HTML}
 </body>
 </html>`;
+/* A closed neobank may be mentioned as closed, never as a living example: №
+   05's wave-three archetypes were two cards already on their way out. */
+{
+  const quiet = pages.map((p, i) => [i + 1, p.html.replace(/<[^>]+>/g, ' ')]).filter(([, h]) => !/clos|shut|wound|graveyard|died|changed hands/i.test(h));
+  for (const [no, h] of quiet) for (const g of GRAVE) if (g.length > 4 && !nowNames.has(g) && h.includes(` ${g}`)) console.warn(`  !! page ${no} names ${g}, which is in the graveyard`);
+}
 fs.mkdirSync(path.join(ROOT, 'report', ED_SLUG), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'report', ED_SLUG, 'index.html'), webHtml);
 console.log(`web edition written · report/${ED_SLUG}/`);
