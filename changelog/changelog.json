@@ -4,6 +4,15 @@
  "releases": [
   {
    "date": "2027-01-01",
+   "tag": "new",
+   "title": "A way in for employers on the jobs board",
+   "body": "Every jobs page now has one line for people who hire, leading to the partner page with hiring already selected. Featured roles are always labelled as sponsored and change nothing else about the board.",
+   "links": [
+    "/partner/#hiring"
+   ]
+  },
+  {
+   "date": "2027-01-01",
    "tag": "fix",
    "title": "Clearer visit counting",
    "body": "Opening a role on the jobs board and clicking through to apply are now counted separately; both used to count as an application. We also count when a newsletter form is seen and when a message to us is delivered. No email addresses or typed text are included in these counts.",

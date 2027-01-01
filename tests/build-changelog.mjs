@@ -56,6 +56,9 @@ const plainOf = subj => (PLAIN.find(([re]) => re.test(subj)) || [])[1] || humani
    whole language). The dataset section below is generated; this list is
    maintained by hand. Newest first; dates are the ship (merge) date. */
 const RELEASES = [
+  { date: '2027-01-01', tag: 'new', title: 'A way in for employers on the jobs board',
+    body: 'Every jobs page now has one line for people who hire, leading to the partner page with hiring already selected. Featured roles are always labelled as sponsored and change nothing else about the board.',
+    links: [['/partner/#hiring', 'feature your roles']] },
   { date: '2027-01-01', tag: 'fix', title: 'Clearer visit counting',
     body: 'Opening a role on the jobs board and clicking through to apply are now counted separately; both used to count as an application. We also count when a newsletter form is seen and when a message to us is delivered. No email addresses or typed text are included in these counts.',
     links: [['/jobs/', 'the jobs board']] },

@@ -114,6 +114,11 @@ const n = (before, want, after) => {
   return { re: new RegExp(`(${before})(\\d+)(${after})`, 'g'), want };
 };
 const RULES = {
+  /* hand-written, and the page sponsors read: it sat at 368 and 106 until January 2027 */
+  'partner/index.html': [
+    n('open database of <b>', S.entities, ' neobanks</b>'),
+    n('</b>, ', S.infra, ' infrastructure providers'),
+  ],
   /* The RSS channel description restates the dataset size to every feed reader
      and nothing was checking it — it sat at 368 while the dataset reached 381. */
   'blog/feed.xml': [

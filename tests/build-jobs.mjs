@@ -604,6 +604,18 @@ const newsBox = (lang = 'en') => {
   const w = NEWS_COPY[lang];
   return `<div class="jnews"><b>${w.h}</b><form class="nbform" action="https://neobankbeat.substack.com/subscribe" method="get" target="_blank" rel="noopener"><input type="email" name="email" required placeholder="${w.ph}" aria-label="${w.aria}"><button type="submit">${w.cta}</button></form><p>${w.note}</p></div>`;
 };
+/* the way in for employers. The partner page is where featured roles are sold,
+   and four people opened it in 28 days while these pages sent 458 clicks to
+   employers in two months. One quiet line, apart from the signup box so it
+   survives the switch to job alerts. #hiring preselects that on the form. */
+const HIRE_COPY = {
+  en: ['Hiring at a neobank?', co => `Work at ${co}?`, 'Feature your roles', 'Pin them to the top of this board, clearly labelled as sponsored.'],
+  pt: ['Contrata para um neobanco?', co => `Trabalha no ${co}?`, 'Destaque suas vagas', 'No topo deste painel, sempre identificadas como patrocinadas. Página em inglês.'],
+};
+const hireLine = (lang = 'en', co = '') => {
+  const [any, at, cta, note] = HIRE_COPY[lang];
+  return `<p class="jhire">${co ? at(esc(co)) : any} <a href="/partner/#hiring">${cta} →</a> <span>${note}</span></p>`;
+};
 const newsScript = `<script>document.addEventListener('submit',function(e){if(e.target.classList&&e.target.classList.contains('nbform'))try{window.nbevt&&nbevt('subscribe',{page:location.pathname,from:'jobs'})}catch(_){}},true);</script>`;
 
 /* the sign-up box: empty string until alerts are live, so a page never shows a
@@ -761,8 +773,12 @@ footer .fwrap{max-width:1150px} /* footer follows the wide jobs layout, not the 
 .jalert button:disabled{opacity:.55;cursor:default}
 .jalert-note{font-size:12px;color:var(--muted);margin:9px 0 0;line-height:1.5}
 .jnews{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:18px 0;max-width:560px}
+.jhire{font-size:13px;color:var(--text);margin:14px 0 18px;max-width:560px;line-height:1.55}
+.jhire a{color:var(--acc);font-weight:600;text-decoration:none;white-space:nowrap}
+.jhire a:hover{text-decoration:underline}
+.jhire span{color:var(--muted)}
 .jnews b{display:block;font-size:14.5px;color:var(--text)}
-.jnews .nbform{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+.jnews .nbform{display:flex;flex-direction:row;gap:8px;flex-wrap:wrap;margin:10px 0 0}
 .jnews .nbform input{flex:1 1 200px;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:9px;color:var(--text);font-family:'Noto Sans Mono',monospace;font-size:13px;padding:10px 12px}
 .jnews .nbform input:focus{outline:none;border-color:var(--acc)}
 .jnews .nbform button{background:var(--acc);border:0;border-radius:9px;color:#0A0A10;font-family:'Noto Sans Mono',monospace;font-size:12.5px;font-weight:700;padding:10px 16px;cursor:pointer}
@@ -1132,6 +1148,7 @@ function jobDetailHtml(j) {
     <div class="jdesc">${descBody(j.description)}</div>
     ${applyBtn}
     ${newsBox()}
+    ${hireLine('en', j.company)}
   </article>
 ${moreRoles(j)}
   <article style="max-width:760px">
@@ -1164,11 +1181,12 @@ const indexHtml = head(
     <div class="jstat"><div class="n">${salN}</div><div class="l">with disclosed salary</div></div>
   </div>
   ${newsBox()}
+  ${hireLine()}
 
   <div class="jlayout">
     ${sidebar(null)}
     <div class="jmain">
-      <div class="jbar"><span><b id="jcount">${all.length.toLocaleString('en-US')}</b> roles</span><span>newest first · refreshed ${TODAY} · <a href="/jobs/match/" style="color:var(--acc);text-decoration:none">match your CV</a> · <a href="/partner/" style="color:var(--acc);text-decoration:none">hiring? feature your roles</a> · <a href="/jobs/feed.xml" style="color:var(--acc);text-decoration:none">rss</a></span></div>
+      <div class="jbar"><span><b id="jcount">${all.length.toLocaleString('en-US')}</b> roles</span><span>newest first · refreshed ${TODAY} · <a href="/jobs/match/" style="color:var(--acc);text-decoration:none">match your CV</a> · <a href="/jobs/feed.xml" style="color:var(--acc);text-decoration:none">rss</a></span></div>
       <div class="joblist" id="jlist">
 ${all.slice(0, 80).map(jobCard).join('\n')}
       </div>
@@ -1245,6 +1263,7 @@ for (const [id, label] of [...DEPTS.map(d => [d[0], d[1]]), ['other', 'Other']])
   <h1>${label.toLowerCase()} <em>jobs</em> at neobanks</h1>
   <p class="meta"><b><span id="jcount">${rows.length}</span> live roles</b> at ${new Set(rows.map(r => r.company)).size} digital banks · ${DEPT_COPY[id] || ''} Refreshed ${TODAY}.</p>
   ${alertBox(`dept:${id}`, 'en', `Email me new ${esc(label.toLowerCase())} roles`) || newsBox()}
+  ${hireLine()}
   ${followLine(`/jobs/${id}/feed.xml`, `${label.toLowerCase()} roles`)}
   </article>
 
@@ -1328,6 +1347,7 @@ ${depts.map(([d, c]) => `    <a class="cocard" href="#${d}"><div><div class="n">
   </div>
   ${locs.length ? `<p class="meta"><b>Where:</b> ${locs.slice(0, 8).map(([l, c]) => `${esc(l)} (${c})`).join(' · ')}${locs.length > 8 ? ` · and ${locs.length - 8} more` : ''}</p>` : ''}
   ${alertBox(`co:${companySlug(co)}`, 'en', `Email me new roles at ${esc(co)}`) || newsBox()}
+  ${hireLine('en', co)}
   ${followLine(`${companyPath(co)}feed.xml`, `${esc(co)}`)}
   ${br ? `<p class="meta"><a href="/pt${companyPath(co)}" hreflang="pt-BR" lang="pt-BR">Ver esta página em português →</a></p>` : ''}
   </article>
@@ -1481,6 +1501,7 @@ ${depts.map(([d, c]) => `    <a class="cocard" href="#${d}"><div><div class="n">
   </div>
   ${locs.length ? `<p class="meta"><b>Onde:</b> ${locs.slice(0, 8).map(([l, c]) => `${esc(l)} (${c})`).join(' · ')}${locs.length > 8 ? ` · e mais ${locs.length - 8}` : ''}</p>` : ''}
   ${alertBox(`co:${companySlug(co)}`, 'pt', `Receba por e-mail as novas vagas do ${esc(co)}`) || newsBox('pt')}
+  ${hireLine('pt', co)}
   <p class="meta">Acompanhe as novas vagas do ${esc(co)}: <a href="${companyPath(co)}feed.xml">feed RSS</a>, para qualquer leitor de feeds ou serviço de feed por e-mail.</p>
   </article>
 
@@ -1518,6 +1539,7 @@ ${foot}`;
   <p class="meta"><b>${vagas(brRoles.length)}</b> em ${employers} empresas · direto das páginas oficiais de carreiras · atualizado em ${HOJE}.</p>
   <p>Todas as vagas abertas nos neobancos brasileiros acompanhados pelo neobankbeat, e as vagas baseadas no Brasil em neobancos de outros países. A candidatura é sempre feita no site da empresa; o neobankbeat é independente e não ganha nada com candidaturas.</p>
   ${alertBox('br', 'pt', 'Receba por e-mail as novas vagas em neobancos no Brasil') || newsBox('pt')}
+  ${hireLine('pt')}
   </article>
 
   <article>
