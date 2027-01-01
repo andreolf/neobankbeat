@@ -3,6 +3,15 @@
  "total": 395,
  "releases": [
   {
+   "date": "2027-01-02",
+   "tag": "fix",
+   "title": "Subscribing takes one step",
+   "body": "The newsletter boxes used to open Substack, where you had to press Subscribe again. Anyone who stopped there was not signed up. The boxes now hold the real form, so it happens on the page. We also corrected a line that said there is no paid tier: the newsletter is free, and paying to support it is optional.",
+   "links": [
+    "/report/"
+   ]
+  },
+  {
    "date": "2027-01-01",
    "tag": "fix",
    "title": "A clearer report page",

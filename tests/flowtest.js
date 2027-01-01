@@ -1365,7 +1365,7 @@ console.log('— flow 44: clicks and funnel steps are counted, without personal 
 {
   const {JSDOM}=require('jsdom'),path=require('path'),root=path.join(__dirname,'..');
   const src=fs.readFileSync(path.join(root,'track.js'),'utf8');
-  const sent=[];let io;
+  const sent=[],ios=[];
   const t=new JSDOM(`<header><a id="m" href="/partner/">partner</a></header><a id="o" href="/jobs/">jobs</a>
     <div data-sponsor="Acme"><a id="s" href="https://acme.test/">Acme</a></div>
     <form class="nbform"><input type="email" value="someone@example.com"></form>
@@ -1373,7 +1373,7 @@ console.log('— flow 44: clicks and funnel steps are counted, without personal 
     {runScripts:'outside-only',url:'https://www.neobankbeat.com/x/'});
   const tw=t.window,td=tw.document;
   tw.gtag=(k,n,p)=>sent.push([n,p]);
-  tw.IntersectionObserver=function(cb){io=this;this.n=[];this.observe=x=>this.n.push(x);this.unobserve=()=>{};this.fire=()=>cb(this.n.map(x=>({isIntersecting:true,target:x})))};
+  tw.IntersectionObserver=function(cb,o){ios.push(this);this.o=o||{};this.n=[];this.observe=x=>this.n.push(x);this.unobserve=()=>{};this.fire=()=>cb(this.n.map(x=>({isIntersecting:true,target:x})))};
   let clock=1e6;tw.Date.now=()=>clock;
   tw.eval(src);tw.eval(src);
   const names=()=>sent.map(x=>x[0]).join(',');
@@ -1385,7 +1385,15 @@ console.log('— flow 44: clicks and funnel steps are counted, without personal 
   sent.length=0;
   for(const i of ['pe','pc'])td.getElementById(i).dispatchEvent(new tw.FocusEvent('focusin',{bubbles:true}));
   ok(names()==='partner_start','starting the partner form is counted once');
-  sent.length=0;io.fire();
+  const near=ios.find(i=>i.o.rootMargin),seen=ios.find(i=>i.o.threshold);
+  td.querySelector('.nbform input').focus();near.fire();
+  ok(!!td.querySelector('.nbform'),'a form someone is typing in is left alone');
+  td.activeElement.blur();near.fire();
+  const fr=td.querySelector('.nbone iframe');
+  ok(!td.querySelector('.nbform')&&!!fr&&fr.src==='https://neobankbeat.substack.com/embed','the signup box becomes the one-step form');
+  ok(!/popups|top-navigation/.test(fr.getAttribute('sandbox')),'which cannot open other pages');
+  ok(td.querySelectorAll('.nbone').length===1,'once');
+  sent.length=0;seen.fire();
   ok(names().split(',').sort().join()==='signup_view,sponsor_view','a signup form and a sponsor coming on screen are counted');
   sent.length=0;
   tw.dispatchEvent(new tw.Event('pointermove'));ok(sent.length===0,'moving the mouse at once is not yet a real visit');

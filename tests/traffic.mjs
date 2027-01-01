@@ -526,7 +526,7 @@ async function clicks() {
     funnels: {
       visits: steps('session_start', 'real_visit'),
       jobs: steps('job_open', 'job_apply'),
-      newsletter: steps('signup_view', 'subscribe', 'report_subscribe'),
+      newsletter: steps('signup_view', 'signup_start', 'subscribe', 'report_subscribe'),
       partners: steps('partner_click', '/partner/ viewed', 'partner_start', 'partner_submit', 'partner_sent', 'partner_email_click'),
       sponsors: steps('sponsor_view', 'sponsor_click'),
     },
@@ -545,7 +545,7 @@ if (CLICKS) {
   table('companies and other sites', c.sites, line);
   for (const [k, s] of Object.entries(c.funnels)) table(`funnel: ${k} (times · people)`, s, (r) => `${String(num(r.n)).padStart(7)} · ${String(num(r.users)).padStart(5)}  ${r.key}`);
   if (c.sponsors.length) table('each sponsor (views · clicks)', c.sponsors, (r) => `${String(num(r.views)).padStart(7)} · ${String(num(r.clicks)).padStart(5)}  ${r.key}`);
-  console.log('\n(events added in January 2027 read 0 before then; job_apply also counted opened roles until then)');
+  console.log('\n(events added in January 2027 read 0 before then; job_apply also counted opened roles until then.\n since the one-step signup, subscribe only counts the no-script form: read new subscribers in Substack)');
   process.exit(0);
 }
 
