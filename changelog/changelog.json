@@ -4,6 +4,15 @@
  "releases": [
   {
    "date": "2027-01-01",
+   "tag": "fix",
+   "title": "A clearer report page",
+   "body": "The newsletter signup and the download now come first, and all six editions are shown with their covers. Until today the page still said \"inside the august edition\" and the homepage linked to July. That list now updates itself.",
+   "links": [
+    "/report/#editions"
+   ]
+  },
+  {
+   "date": "2027-01-01",
    "tag": "new",
    "title": "The State of Neobanks № 06 — January 2027",
    "body": "The January edition: 61 pages on 395 verified-active neobanks. There was no December edition, so it covers two months: 21 arrived and 8 left. New this time is a page on who owns the neobanks: 67 belong to a larger group, and seven sales from 2026 are listed with their buyers. Older sentences were corrected too. Earlier editions still held up Gnosis Pay and Payy as model crypto cards, and both have since closed.",

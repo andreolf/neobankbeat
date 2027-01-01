@@ -1414,6 +1414,22 @@ console.log('— flow 45: sponsored roles show only when they should');
   ok(Array.isArray(real)&&real.every(x=>x.role&&/^\d{4}-\d{2}-\d{2}$/.test(x.from)&&/^\d{4}-\d{2}-\d{2}$/.test(x.until)&&x.from<=x.until),'every entry in the list is complete');
 }
 
+console.log('— flow 46: the report page is about the newest edition and lists them all');
+{
+  const path=require('path'),root=path.join(__dirname,'..'),read=f=>fs.readFileSync(path.join(root,f),'utf8');
+  const eds=fs.readdirSync(path.join(root,'report')).filter(s=>/^\d{4}-\d{2}$/.test(s)).sort(),last=eds[eds.length-1],page=read('report/index.html');
+  const name=s=>new Date(s+'-01T00:00:00Z').toLocaleDateString('en-US',{month:'long',year:'numeric',timeZone:'UTC'});
+  ok(page.includes('<title>The State of Neobanks — '+name(last)),'the title names '+name(last));
+  const gone=eds.filter(s=>!page.includes('href="/report/'+s+'/"')||!fs.existsSync(path.join(root,'reports/dl-vq3x8k/state-of-neobanks-'+s+'.pdf'))||!fs.existsSync(path.join(root,'report/cover-'+s+'.png')));
+  ok(gone.length===0,'every edition is listed with its cover and PDF'+(gone.length?' (missing: '+gone.join(', ')+')':''));
+  const rest=page.replace(/<!-- editions:start[\s\S]*?<!-- editions:end -->/,'').toLowerCase();
+  const old=eds.slice(0,-1).filter(s=>rest.includes(s)||rest.includes(name(s).toLowerCase())||rest.includes(name(s).split(' ')[0].toLowerCase()+' edition'));
+  ok(old.length===0,'nothing else on the page names an older edition'+(old.length?' (found: '+old.join(', ')+')':''));
+  const pages=(read('reports/report-src.html').match(/id="pg-\d+"/g)||[]).length;
+  ok(page.includes(pages+'-page')&&page.includes('<div class="n">'+pages+'</div>'),'it states the real page count ('+pages+')');
+  ok(read('index.html').includes('href="/report/'+last+'/" data-latest-report'),'the homepage points to the newest edition');
+}
+
 console.log(passes+' passed, '+fails.length+' failed');
 if(fails.length){console.log('FAILED:',fails.join(' | '));process.exit(1)}
 console.log('ALL FLOWS PASS ✓');

@@ -69,6 +69,16 @@ body.bw #ssembed{filter:none}
 .faq dt{font-weight:700;margin-top:16px}
 .faq dd{color:var(--muted);margin:4px 0 0;font-size:15px}
 @media(max-width:860px){.rhero{grid-template-columns:1fr}.rcoverlink{position:static;max-width:330px;margin:0 auto}.rstats{grid-template-columns:repeat(2,1fr)}.chlist{columns:1}.ctarow{flex-direction:column}.cta-pri,.cta-sec{justify-content:center}}
+.eds{margin:44px 0 10px;scroll-margin-top:96px}
+@media(max-width:640px){#gate,.eds{scroll-margin-top:140px!important}}
+.edgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px;margin:18px 0 0;padding:0;list-style:none}
+.edgrid li{margin:0;padding:0;list-style:none;font-size:14px;line-height:1.45}
+.edgrid img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:9px}
+.edgrid b{display:block;margin-top:10px;color:var(--text)}
+.edgrid .sub{display:block;color:var(--dim);font-size:12.5px}
+.edgrid .act{display:flex;gap:14px;margin-top:6px;font-weight:600}
+.edgrid .act a{padding:4px 0}
+.edgrid .new{color:var(--acc);font-size:12px;font-weight:600}
 </style>
 
 <!-- crumbs -->
@@ -144,35 +154,17 @@ body.bw #ssembed{filter:none}
       <p class="meta">A 61-page, designed PDF on the industry as it actually exists: <b>395 verified-active neobanks</b>, measured across custody, licenses, cards, stablecoins, geography and niches. Every figure reproducible from the <a href="/data.json">open dataset</a>. New edition every month.</p>
 
       <div class="ctarow">
-        <a class="cta-pri" href="/report/2027-01/">read the opening chapters free →</a>
-        <a class="cta-sec" href="#gate">get the full PDF ↓</a>
+        <a class="cta-pri" href="#gate">get the PDF, free ↓</a>
+        <a class="cta-sec" href="/report/2027-01/">read the first chapters online →</a>
+        <a class="cta-sec" href="#editions">all editions ↓</a>
       </div>
 
       <div class="rstats">
-        <div class="rstat"><div class="n">60</div><div class="l">designed pages</div></div>
+        <div class="rstat"><div class="n">61</div><div class="l">designed pages</div></div>
         <div class="rstat"><div class="n">15</div><div class="l">chapters</div></div>
         <div class="rstat"><div class="n">15+</div><div class="l">original charts</div></div>
         <div class="rstat"><div class="n">395</div><div class="l">neobanks covered</div></div>
       </div>
-
-      <h2>inside the august edition</h2>
-      <ul class="chlist">
-        <li><b>01</b>The three waves: taxonomy of an industry</li>
-        <li><b>02</b>Founding waves — why the boom ended</li>
-        <li><b>03</b>A short history, 2009–2026 (and <a href="/graveyard/">the graveyard</a>)</li>
-        <li><b>04</b>The custody spectrum: who holds the money</li>
-        <li><b>05</b>Regulation: the license behind the landing page</li>
-        <li><b>06</b>Cards &amp; the anatomy of a "free" account</li>
-        <li><b>07</b>Stablecoins: the 2.6% that will define the decade</li>
-        <li><b>08</b>KYC, no-KYC and the agent-wallet frontier</li>
-        <li><b>09</b>Scale, and who owns the neobanks <span style="color:var(--acc)">new</span></li>
-        <li><b>10</b>Geography: seven regions, seven playbooks</li>
-        <li><b>11</b>The niche wave, fully mapped</li>
-        <li><b>12</b>Transparency &amp; the industry's broken paper trail</li>
-        <li><b>13</b>Future narratives: agentic commerce, stablecoin payroll, tokenized deposits</li>
-        <li><b>14</b>Outlook &amp; watchlist</li>
-        <li><b>15</b>Method, appendices &amp; the full 395-entity directory</li>
-      </ul>
     </article>
     <a class="rcoverlink" href="/report/2027-01/" aria-label="Read the opening chapters online">
       <img class="rcover" src="/report/cover-2027-01.png" alt="Cover of The State of Neobanks — January 2027 report" width="794" height="1123" loading="eager">
@@ -180,15 +172,15 @@ body.bw #ssembed{filter:none}
     </a>
   </div>
 
-  <div class="gate" id="gate">
+  <div class="gate" id="gate" style="scroll-margin-top:96px">
     <div class="lockedui">
       <span class="k">get the report — free</span>
-      <h2>Subscribe below — one step, no redirect</h2>
-      <p style="color:var(--muted);margin:0 0 12px">Pop your email in the box and hit subscribe, right here — no second tab. Your download starts the moment you do. No paid tier, no spam; the free newsletter is the only gate.</p>
+      <h2>Subscribe and the PDF downloads</h2>
+      <p style="color:var(--muted);margin:0 0 12px">Type your email and press subscribe. You get this report now, the next one when it is out, and one email a week about neobanks. Free, and you can unsubscribe anytime.</p>
       <div id="sswrap" style="max-width:480px;margin:0 auto;overflow:hidden">
         <iframe loading="lazy" sandbox="allow-scripts allow-same-origin allow-forms" src="https://neobankbeat.substack.com/embed" title="Subscribe to the neobankbeat newsletter" id="ssembed" style="width:100%;max-width:480px;height:150px;border:1px solid var(--line);border-radius:12px;background:#fff;display:block;margin:0 auto" frameborder="0" scrolling="no"></iframe>
       </div>
-      <p class="nbnote" style="margin-top:10px;text-align:center">free · via Substack · hit subscribe — your download starts as you finish</p>
+      <p class="nbnote" style="margin-top:10px;text-align:center">free · via Substack · the download starts when you finish</p>
       <button id="dlready" style="display:none;margin:12px auto 0;font-family:'Noto Sans Mono',monospace;font-size:14px;font-weight:700;background:var(--acc);color:#0A0A10;border:none;border-radius:10px;padding:13px 24px;cursor:pointer">✓ subscribed — download the report ↓</button>
       <p style="font-family:'Noto Sans Mono',monospace;font-size:12px;color:var(--dim);margin:8px 0 0;text-align:center">already subscribed, or the box didn't load? <a href="#" id="haveit">just download →</a> · <a href="/report/2027-01/">preview the chapters online</a></p>
     </div>
@@ -261,13 +253,47 @@ body.bw #ssembed{filter:none}
   })();
   </script>
 
+  <section id="editions" class="eds" aria-label="All editions">
+  <h2>all editions</h2>
+  <p>Every edition stays as it was published, so you can compare month with month. Read the first chapters online, or download any earlier PDF directly.</p>
+  <!-- editions:start (written by tests/build-report.mjs) -->
+  <ul class="edgrid">
+    <li><a href="/report/2027-01/" aria-label="Read January 2027 online"><img src="/report/cover-2027-01.png" alt="" width="794" height="1123" loading="lazy"></a><b>January 2027 <span class="new">new</span></b><span class="sub">№ 06 · 395 neobanks</span><span class="act"><a href="/report/2027-01/">read</a><a href="#gate">get PDF</a></span></li>
+    <li><a href="/report/2026-11/" aria-label="Read November 2026 online"><img src="/report/cover-2026-11.png" alt="" width="794" height="1123" loading="lazy"></a><b>November 2026</b><span class="sub">№ 05 · 382 neobanks</span><span class="act"><a href="/report/2026-11/">read</a><a href="/reports/dl-vq3x8k/state-of-neobanks-2026-11.pdf" rel="nofollow">PDF</a></span></li>
+    <li><a href="/report/2026-10/" aria-label="Read October 2026 online"><img src="/report/cover-2026-10.png" alt="" width="794" height="1123" loading="lazy"></a><b>October 2026</b><span class="sub">№ 04 · 385 neobanks</span><span class="act"><a href="/report/2026-10/">read</a><a href="/reports/dl-vq3x8k/state-of-neobanks-2026-10.pdf" rel="nofollow">PDF</a></span></li>
+    <li><a href="/report/2026-09/" aria-label="Read September 2026 online"><img src="/report/cover-2026-09.png" alt="" width="794" height="1123" loading="lazy"></a><b>September 2026</b><span class="sub">№ 03 · 381 neobanks</span><span class="act"><a href="/report/2026-09/">read</a><a href="/reports/dl-vq3x8k/state-of-neobanks-2026-09.pdf" rel="nofollow">PDF</a></span></li>
+    <li><a href="/report/2026-08/" aria-label="Read August 2026 online"><img src="/report/cover-2026-08.png" alt="" width="794" height="1123" loading="lazy"></a><b>August 2026</b><span class="sub">№ 02 · 379 neobanks</span><span class="act"><a href="/report/2026-08/">read</a><a href="/reports/dl-vq3x8k/state-of-neobanks-2026-08.pdf" rel="nofollow">PDF</a></span></li>
+    <li><a href="/report/2026-07/" aria-label="Read July 2026 online"><img src="/report/cover-2026-07.png" alt="" width="794" height="1123" loading="lazy"></a><b>July 2026</b><span class="sub">№ 01 · 357 neobanks</span><span class="act"><a href="/report/2026-07/">read</a><a href="/reports/dl-vq3x8k/state-of-neobanks-2026-07.pdf" rel="nofollow">PDF</a></span></li>
+  </ul>
+  <!-- editions:end -->
+  </section>
+
   <article>
+  <h2>inside this edition</h2>
+  <ul class="chlist">
+    <li><b>01</b>The three waves: taxonomy of an industry</li>
+    <li><b>02</b>Founding waves — why the boom ended</li>
+    <li><b>03</b>A short history, 2009–2026 (and <a href="/graveyard/">the graveyard</a>)</li>
+    <li><b>04</b>The custody spectrum: who holds the money</li>
+    <li><b>05</b>Regulation: the license behind the landing page</li>
+    <li><b>06</b>Cards &amp; the anatomy of a "free" account</li>
+    <li><b>07</b>Stablecoins: the 2.6% that will define the decade</li>
+    <li><b>08</b>KYC, no-KYC and the agent-wallet frontier</li>
+    <li><b>09</b>Scale, and who owns the neobanks <span style="color:var(--acc)">new</span></li>
+    <li><b>10</b>Geography: seven regions, seven playbooks</li>
+    <li><b>11</b>The niche wave, fully mapped</li>
+    <li><b>12</b>Transparency &amp; the industry's broken paper trail</li>
+    <li><b>13</b>Future narratives: agentic commerce, stablecoin payroll, tokenized deposits</li>
+    <li><b>14</b>Outlook &amp; watchlist</li>
+    <li><b>15</b>Method, appendices &amp; the full 395-entity directory</li>
+  </ul>
+
   <h2>why this report exists</h2>
-  <p>Most industry reports count announcements. This one counts survivors: the neobankbeat dataset is hand-verified, survivorship-filtered and open (MIT), so the report's core numbers — 35% licensed banks, 2.6% traditional-wave stablecoin adoption, 27% of the 2020s cohort self-custodial — can be checked by anyone with ten lines of code against <a href="/report/2027-01/data-snapshot.json">the 395-entity snapshot this edition was built from</a>. The live <a href="/data.json">data.json</a> has moved on since, which is the point of pinning the snapshot. October is edition № 06, reporting the same baseline metrics against September with month-over-month deltas — the series is now a longitudinal record of the industry.</p>
+  <p>Most industry reports count announcements. This one counts survivors: the neobankbeat dataset is hand-verified, survivorship-filtered and open (MIT), so the report's core numbers — 35% licensed banks, 2.6% traditional-wave stablecoin adoption, 27% of the 2020s cohort self-custodial — can be checked by anyone with ten lines of code against <a href="/report/2027-01/data-snapshot.json">the 395-entity snapshot this edition was built from</a>. The live <a href="/data.json">data.json</a> has moved on since, which is the point of pinning the snapshot. Each edition repeats the same measurements and compares them with the edition before.</p>
 
   <dl class="faq">
     <dt>Is it really free?</dt>
-    <dd>Yes. Subscribing to the (free) newsletter is the only gate. Paid tiers don't exist.</dd>
+    <dd>Yes. The newest PDF asks you to join the free newsletter. Earlier editions download without signing up, and there is no paid tier.</dd>
     <dt>Can I cite it?</dt>
     <dd>Freely, with attribution: "neobankbeat, The State of Neobanks — January 2027". Journalists and researchers can get the PDF directly — email neobanks@swissintech.com.</dd>
     <dt>Where does the data come from?</dt>
@@ -276,15 +302,6 @@ body.bw #ssembed{filter:none}
     <dd>Early February 2027, and monthly after that. Subscribers get each edition automatically.</dd>
   </dl>
 
-  <h2 style="margin-top:34px">Past editions</h2>
-  <p>Every edition is a pinned snapshot — its figures don't move after publication, so the series is a longitudinal record you can diff month to month.</p>
-  <ul class="chlist" style="columns:1;margin-top:12px">
-    <li><b>№ 05</b><a href="/report/2026-11/" style="color:var(--text)">The State of Neobanks — November 2026</a> <span style="color:var(--dim)">· 382 neobanks · <a href="/report/2026-11/">read online</a> · <a href="/reports/dl-vq3x8k/state-of-neobanks-2026-11.pdf" rel="nofollow">PDF</a></span></li>
-    <li><b>№ 04</b><a href="/report/2026-10/" style="color:var(--text)">The State of Neobanks — October 2026</a> <span style="color:var(--dim)">· 385 neobanks · <a href="/report/2026-10/">read online</a> · <a href="/reports/dl-vq3x8k/state-of-neobanks-2026-10.pdf" rel="nofollow">PDF</a></span></li>
-    <li><b>№ 03</b><a href="/report/2026-09/" style="color:var(--text)">The State of Neobanks — September 2026</a> <span style="color:var(--dim)">· 381 neobanks · <a href="/report/2026-09/">read online</a> · <a href="/reports/dl-vq3x8k/state-of-neobanks-2026-09.pdf" rel="nofollow">PDF</a></span></li>
-    <li><b>№ 02</b><a href="/report/2026-08/" style="color:var(--text)">The State of Neobanks — August 2026</a> <span style="color:var(--dim)">· 379 neobanks · <a href="/report/2026-08/">read online</a> · <a href="/reports/dl-vq3x8k/state-of-neobanks-2026-08.pdf" rel="nofollow">PDF</a></span></li>
-    <li><b>№ 01</b><a href="/report/2026-07/" style="color:var(--text)">The State of Neobanks — July 2026</a> <span style="color:var(--dim)">· 357 neobanks · <a href="/report/2026-07/">read online</a> · <a href="/reports/dl-vq3x8k/state-of-neobanks-2026-07.pdf" rel="nofollow">PDF</a></span></li>
-  </ul>
 
   <p style="margin-top:26px">Prefer the short version? The ten headline findings are summarised in the <a href="/blog/state-of-neobanks-2026/">blog post</a>.</p>
   </article>

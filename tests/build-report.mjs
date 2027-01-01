@@ -1354,6 +1354,26 @@ fs.mkdirSync(path.join(ROOT, 'report', ED_SLUG), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'report', ED_SLUG, 'index.html'), webHtml);
 console.log(`web edition written · report/${ED_SLUG}/`);
 
+/* the landing page's list of editions, and the homepage link to the newest.
+   Typed by hand they went stale: in January the page still said "inside the
+   august edition" and the homepage still sent people to July. */
+{
+  const long = s => `${monthName(s)} ${s.slice(0, 4)}`;
+  const cards = [...EDITIONS].reverse().map((s, i) => {
+    const count = JSON.parse(fs.readFileSync(path.join(ROOT, 'report', s, 'data-snapshot.json'), 'utf8')).entities.length;
+    const newest = i === 0;
+    return `    <li><a href="/report/${s}/" aria-label="Read ${long(s)} online"><img src="/report/cover-${s}.png" alt="" width="794" height="1123" loading="lazy"></a><b>${long(s)}${newest ? ' <span class="new">new</span>' : ''}</b><span class="sub">${edNo(EDITIONS.length - 1 - i)} · ${count} neobanks</span><span class="act"><a href="/report/${s}/">read</a>${newest ? '<a href="#gate">get PDF</a>' : `<a href="/reports/dl-vq3x8k/state-of-neobanks-${s}.pdf" rel="nofollow">PDF</a>`}</span></li>`;
+  }).join('\n');
+  const rep = (file, re, to) => {
+    const p = path.join(ROOT, file), t = fs.readFileSync(p, 'utf8');
+    if (!re.test(t)) { console.error(`✗ ${file}: the place for the editions is missing`); process.exit(1); }
+    fs.writeFileSync(p, t.replace(re, () => to));
+  };
+  rep('report/index.html', /<!-- editions:start[\s\S]*?<!-- editions:end -->/, `<!-- editions:start (written by tests/build-report.mjs) -->\n  <ul class="edgrid">\n${cards}\n  </ul>\n  <!-- editions:end -->`);
+  const last = EDITIONS[EDITIONS.length - 1];
+  rep('index.html', /<a href="[^"]*" data-latest-report>[^<]*<\/a>/, `<a href="/report/${last}/" data-latest-report>${long(last).toLowerCase()} · read online</a>`);
+}
+
 /* overflow checker: run headless Chrome --dump-dom on this file and grep <title> */
 const checkHtml = html.replace('</body>', `<script>
 window.addEventListener('load', () => setTimeout(() => {

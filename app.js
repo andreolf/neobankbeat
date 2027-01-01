@@ -2679,6 +2679,7 @@ render();
 /* ── library: best neobank reports + full-URL resources, footer-linked ── */
 (function buildLibrary(){
   const REPORTS=[
+["The State of Neobanks","neobankbeat (ours)","updated monthly","Our own report: every neobank we track, by licence, custody, cards, stablecoins and owner. First chapters free to read online.","https://www.neobankbeat.com/report/","landing","gated"],
 ["The New Economics of Neobanking","Simon-Kucher","2025","The neobank-dedicated benchmark: ~400 neobanks, 1.4B accounts, who actually makes money.","https://www.simon-kucher.com/en/insights/new-economics-neobanking","landing","gated"],
 ["Challenger Bank Index","Fincog","updated monthly","Tracks ~100 challengers on scale, growth and funding; the closest thing to a neobank league table.","https://fincog.nl/publications/5/challenger-bank-index","landing","gated"],
 ["Global Fintech: From Recovery to Resurgence","BCG × QED","2026","State of fintech revenues, profitability and the agentic-AI wave.","https://www.bcg.com/publications/2026/from-recovery-to-resurgence-in-global-fintech","landing",""],
