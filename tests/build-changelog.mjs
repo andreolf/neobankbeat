@@ -56,6 +56,9 @@ const plainOf = subj => (PLAIN.find(([re]) => re.test(subj)) || [])[1] || humani
    whole language). The dataset section below is generated; this list is
    maintained by hand. Newest first; dates are the ship (merge) date. */
 const RELEASES = [
+  { date: '2027-01-01', tag: 'data', title: 'Wirex is now self-custodial, and Oversee Pay joins',
+    body: 'A reader asked us to add Wirex One. Checking it showed our Wirex profile was out of date: Wirex closed its old app on 30 September and moved customers to Wirex One, where the wallet keys sit with the user and not with Wirex. The profile now says so, with the new terms and the wirex.one address. The cashback and yield on it are the company\'s own "up to" figures. The United States and Singapore are off the profile, because Wirex does not list them among its card countries. Oversee Pay is new: a dollar account for Pakistanis abroad, with account details in the US, UK, EU and UAE, run through regulated partners. Its card is announced but not out yet. Two other leads were checked and left out for now: Able Finance has no public site we could verify, and ZIG Finance sells yield products to apps and is not a neobank. 394 active becomes 395.',
+    links: [['/n/wirex/', 'Wirex'], ['/n/oversee-pay/', 'Oversee Pay']] },
   { date: '2027-01-01', tag: 'new', title: 'Sponsored roles on the jobs board',
     body: 'The jobs board can now show sponsored roles in a separate block above the list. They are always labelled, have an end date, and disappear when the employer closes them. The list below keeps its order.',
     links: [['/partner/#hiring', 'feature your roles']] },
